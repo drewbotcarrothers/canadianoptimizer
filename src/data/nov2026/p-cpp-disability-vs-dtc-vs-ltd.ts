@@ -155,6 +155,13 @@ const content = `<div class="container">
         <a href="/ebooks/government-benefits-guide/" class="cta-button">See the Government Benefits Guide</a>
     </div>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/dtc-retroactive-adjustment-canada/">Claiming the Disability Tax Credit retroactively</a></li>
+        <li><a href="/blog/cpp-post-retirement-disability-benefit-canada/">CPP Post-Retirement Disability Benefit</a></li>
+        <li><a href="/blog/odsp-ontario-disability-support-program-canada/">Ontario Disability Support Program (ODSP)</a></li>
+    </ul>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

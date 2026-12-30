@@ -198,6 +198,13 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/cpp-disability-vs-dtc-vs-ltd/">CPP disability vs the disability tax credit vs long-term disability</a> &middot; <a href="/blog/long-term-disability-benefits-taxable-canada/">Are long-term disability benefits taxable in Canada?</a> &middot; <a href="/blog/short-term-disability-vs-ei-sickness-canada/">Short-term disability vs EI sickness: which pays and when</a> &middot; <a href="/blog/cpp-childrens-benefit-canada/">CPP children's benefit: amounts, age limits and student rules</a> &middot; <a href="/blog/cpp-death-benefit-canada/">CPP death benefit: who gets it and how to apply</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/cpp-post-retirement-disability-benefit-canada/">CPP Post-Retirement Disability Benefit</a></li>
+        <li><a href="/blog/odsp-ontario-disability-support-program-canada/">Ontario Disability Support Program (ODSP)</a></li>
+        <li><a href="/blog/bc-disability-assistance-pwd-guide/">BC Disability Assistance (PWD)</a></li>
+    </ul>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

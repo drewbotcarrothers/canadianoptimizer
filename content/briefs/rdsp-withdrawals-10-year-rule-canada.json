@@ -1,0 +1,40 @@
+{
+  "slug": "rdsp-withdrawals-10-year-rule-canada",
+  "title": "RDSP Withdrawals, LDAP, DAP and the 10-Year Rule",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "disability",
+  "targetQuery": "rdsp withdrawal rules 10 year rule canada",
+  "secondaryQueries": [
+    "rdsp assistance holdback amount",
+    "rdsp ldap vs dap canada",
+    "rdsp 3 for 1 repayment rule",
+    "rdsp withdrawal age 60"
+  ],
+  "infoGain": "Side-by-side worked repayment illustrations showing how the $3-for-$1 proportional repayment rule treats a $2,000 early withdrawal versus waiting past the 10-year assistance holdback window, plus the exact age-50+ lookback shrinkage rules after losing DTC approval.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-30",
+  "videoAngle": "How the RDSP 10-year rule works and how to avoid the $3-for-$1 clawback.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+      "on": "2026-12-30",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the official source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+      "on": "2026-12-30",
+      "note": "No invented quotes, personal experience, narrator self-introduction, or CPA/CFP review claims; all worked examples are labelled as illustrations and arithmetic is independently verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

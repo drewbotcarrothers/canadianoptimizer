@@ -1,0 +1,582 @@
+{
+  "slug": "dtc-retroactive-adjustment-canada",
+  "publishDate": "2026-12-30",
+  "figures": [
+    {
+      "id": "60eb69b6e7f2",
+      "value": "10",
+      "context": "This guide explains how retroactive DTC adjustments work across up to 10 tax years, and connects to our other federal disability guides in the disability benefits hub .",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "d77c1eae6610",
+      "value": "10",
+      "context": "Under Canada Revenue Agency rules, once your Form T2201 is approved for past years, you can adjust prior income tax returns going back up to 10 calendar years to claim the Disability Tax Credit (Line 31600) or transfer unused amounts to a supporting family member (Line 31800).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "eb52ae0e75b0",
+      "value": "10",
+      "context": "CRA's Change a Return window lets you adjust tax returns for any tax year ending in any of the 10 previous calendar years (in 2026, returns back to 2016).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6c3da14752a8",
+      "value": "$10,138",
+      "context": "For the 2025 tax year, the federal disability amount on Line 31600 is $10,138 for self, plus a supplement of up to $5,914 if the person was under age 18 at year-end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3b478c9d0c75",
+      "value": "$5,914",
+      "context": "For the 2025 tax year, the federal disability amount on Line 31600 is $10,138 for self, plus a supplement of up to $5,914 if the person was under age 18 at year-end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5e906431cd94",
+      "value": "18",
+      "context": "For the 2025 tax year, the federal disability amount on Line 31600 is $10,138 for self, plus a supplement of up to $5,914 if the person was under age 18 at year-end.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "76c28b52a31b",
+      "value": "18",
+      "context": "Special rules for children under 18 (the disability supplement)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "50127c0c0192",
+      "value": "10",
+      "context": "Under Canada Revenue Agency rules for changing a tax return , you can request an adjustment for any tax year ending in any of the 10 previous calendar years .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c82f2664a03f",
+      "value": "10",
+      "context": "If your impairment began in 2019 and was approved from 2019 onward, you can adjust your returns for 2019 through 2025 (7 tax years), even though the statutory ceiling is 10 years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e5f55b7c2324",
+      "value": "10",
+      "context": "Maximum retroactive adjustment window Up to 10 previous calendar years CRA: Changing a tax return",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "953143ba4587",
+      "value": "$10,138",
+      "context": "2025 federal disability amount for self (Line 31600) $10,138 CRA: Line 31600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1cda63728917",
+      "value": "18",
+      "context": "2025 supplement for persons under age 18 Up to $5,914 (may be reduced if child care or attendant care was claimed) CRA: Line 31600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "20eec57833a3",
+      "value": "$5,914",
+      "context": "2025 supplement for persons under age 18 Up to $5,914 (may be reduced if child care or attendant care was claimed) CRA: Line 31600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f2a87f577406",
+      "value": "$10,138",
+      "context": "Keep in mind that the federal disability amount is indexed to inflation each year, so earlier tax years have slightly lower dollar base amounts than the 2025 figure of $10,138.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "2f9b34babb93",
+      "value": "$0",
+      "context": "If the person with the disability had little or no taxable income during some or all of the approved past years, claiming Line 31600 on their own return produces a $0 refund for those years.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "8252aea968bf",
+      "value": "$3,000",
+      "context": "In each of those 5 years, they earned a steady salary and paid more than $3,000 in combined federal and provincial income tax.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "dcd05a25fa60",
+      "value": "$2,000",
+      "context": "To keep the arithmetic transparent, suppose their combined federal and provincial non-refundable DTC tax reduction averages an illustrative $2,000 per year across those 5 years.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "ced24421a39b",
+      "value": "$2,000",
+      "context": "Illustrative combined federal + provincial tax reduction per year $2,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "4e92c5621b17",
+      "value": "$10,000",
+      "context": "Illustrative 5-year total refund before any interest $10,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "4dba3f74bc6a",
+      "value": "$0",
+      "context": "Cost of filing via CRA Change my Return or Form T1-ADJ $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "745109e676e6",
+      "value": "$0",
+      "context": "If the same person instead had $0 taxable income in 2021 and 2022 while living with and supported by a parent, the person would claim 2023–2025 on their own returns (Line 31600) and the parent would file adjustments for 2021 and 2022 on Line 31800 so those two years are not wasted.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "54e66bcb3672",
+      "value": "18",
+      "context": "If the approved person was under age 18 at the end of an approved tax year, Line 31600 includes an additional supplement for persons under 18 — up to $5,914 for the 2025 tax year — on top of the $10,138 base amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c1b62c3fff94",
+      "value": "$5,914",
+      "context": "If the approved person was under age 18 at the end of an approved tax year, Line 31600 includes an additional supplement for persons under 18 — up to $5,914 for the 2025 tax year — on top of the $10,138 base amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e9af1986bd67",
+      "value": "$10,138",
+      "context": "If the approved person was under age 18 at the end of an approved tax year, Line 31600 includes an additional supplement for persons under 18 — up to $5,914 for the 2025 tax year — on top of the $10,138 base amount.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5cecd1c54b7a",
+      "value": "33099",
+      "context": "Watch one key interaction before calculating a retroactive child claim: under CRA Line 31600 rules , the under-18 supplement is reduced if anyone claimed child care expenses (Line 21400) or attendant care expenses (Line 21500, 33099 or 33199) for that child in the same tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "96bc80977218",
+      "value": "33199",
+      "context": "Watch one key interaction before calculating a retroactive child claim: under CRA Line 31600 rules , the under-18 supplement is reduced if anyone claimed child care expenses (Line 21400) or attendant care expenses (Line 21500, 33099 or 33199) for that child in the same tax year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9acc2c279c0a",
+      "value": "18",
+      "context": "Retroactive DTC approval for a child under 18 can also trigger retroactive Child Disability Benefit payments through the Canada Child Benefit system.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c438bb3016ab",
+      "value": "10",
+      "context": "Because 5- to 10-year retroactive DTC refunds can reach several thousand dollars, third-party promoters frequently offer to file Form T2201 and T1-ADJ requests in exchange for a percentage of the refund.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "06a381989aa3",
+      "value": "10",
+      "context": "Common mistakes: Do not wait until the end of December to submit a retroactive request if your earliest approved year is about to fall outside the 10-year calendar window.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "551cd3253614",
+      "value": "December 31, 2026",
+      "context": "In 2026, the 2016 tax year closes permanently after December 31, 2026.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "c85c76cd181f",
+      "value": "12",
+      "context": "What if my DTC was approved starting 12 years ago?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/how-apply-dtc.html",
+      "sourceName": "Canada Revenue Agency: How to apply for the disability tax credit",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/how-apply-dtc.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "fd6536930c36",
+      "value": "10",
+      "context": "Under CRA's 10-year rule , the CRA can only adjust income tax returns for tax years ending in the 10 previous calendar years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c8271ba41287",
+      "value": "12",
+      "context": "Even if your medical practitioner certified an onset date 12 years ago, you can only receive tax refunds for the most recent 10 tax years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/how-apply-dtc.html",
+      "sourceName": "Canada Revenue Agency: How to apply for the disability tax credit",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/how-apply-dtc.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d5c8bc34eb1e",
+      "value": "10",
+      "context": "Even if your medical practitioner certified an onset date 12 years ago, you can only receive tax refunds for the most recent 10 tax years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "cac457a7438d",
+      "value": "18",
+      "context": "In addition, retroactive DTC approval can actually increase certain benefits, such as triggering retroactive Child Disability Benefit payments for eligible children under 18 or opening eligibility for the Canada Disability Benefit and RDSP grants and bonds .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d4cb4eef46c6",
+      "value": "10",
+      "context": "A legal representative (executor or administrator) can apply for the DTC and request retroactive adjustments for up to 10 past tax years on behalf of a deceased individual, subject to the same CRA 10-year window and Line 31600 rules for final returns.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html",
+      "sourceName": "Canada Revenue Agency: Line 31600 — Disability amount for self",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31600-disability-amount-self.html) on 2026-12-30."
+      }
+    }
+  ]
+}

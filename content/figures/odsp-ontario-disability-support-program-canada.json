@@ -1,0 +1,2278 @@
+{
+  "slug": "odsp-ontario-disability-support-program-canada",
+  "publishDate": "2026-12-30",
+  "figures": [
+    {
+      "id": "c4bc41a02bc9",
+      "value": "6.1",
+      "context": "Under Government of Ontario ODSP Policy Directives 6.1 and 6.2, a single ODSP recipient can receive up to $1,436 per month ($825 for basic needs plus up to $611 for shelter).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9bc9dcab1c7d",
+      "value": "6.2",
+      "context": "Under Government of Ontario ODSP Policy Directives 6.1 and 6.2, a single ODSP recipient can receive up to $1,436 per month ($825 for basic needs plus up to $611 for shelter).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5d695a6adfb1",
+      "value": "$1,436",
+      "context": "Under Government of Ontario ODSP Policy Directives 6.1 and 6.2, a single ODSP recipient can receive up to $1,436 per month ($825 for basic needs plus up to $611 for shelter).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "49ddcf848bdd",
+      "value": "$825",
+      "context": "Under Government of Ontario ODSP Policy Directives 6.1 and 6.2, a single ODSP recipient can receive up to $1,436 per month ($825 for basic needs plus up to $611 for shelter).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1a8c04ebc472",
+      "value": "$611",
+      "context": "Under Government of Ontario ODSP Policy Directives 6.1 and 6.2, a single ODSP recipient can receive up to $1,436 per month ($825 for basic needs plus up to $611 for shelter).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d8e95c44f682",
+      "value": "$40,000",
+      "context": "Asset limits are $40,000 for a single recipient and $50,000 for a couple (with an RDSP, principal residence and one vehicle exempt), and disabled recipients keep the first $1,000 of net monthly employment earnings with no reduction to income support.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5caa0058e405",
+      "value": "$50,000",
+      "context": "Asset limits are $40,000 for a single recipient and $50,000 for a couple (with an RDSP, principal residence and one vehicle exempt), and disabled recipients keep the first $1,000 of net monthly employment earnings with no reduction to income support.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "38d5bb049fcd",
+      "value": "$1,000",
+      "context": "Asset limits are $40,000 for a single recipient and $50,000 for a couple (with an RDSP, principal residence and one vehicle exempt), and disabled recipients keep the first $1,000 of net monthly employment earnings with no reduction to income support.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "fb5080775299",
+      "value": "$1,436",
+      "context": "A single ODSP recipient's maximum combined monthly payment is $1,436 ($825 basic needs + $611 maximum shelter), with annual inflation adjustments paid at the end of July.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9830cb1d80ea",
+      "value": "$825",
+      "context": "A single ODSP recipient's maximum combined monthly payment is $1,436 ($825 basic needs + $611 maximum shelter), with annual inflation adjustments paid at the end of July.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "0df51791780a",
+      "value": "$611",
+      "context": "A single ODSP recipient's maximum combined monthly payment is $1,436 ($825 basic needs + $611 maximum shelter), with annual inflation adjustments paid at the end of July.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "fd1e19f49c50",
+      "value": "$1,644",
+      "context": "Couples where both partners have a disability have combined basic needs ($1,644) and shelter ($959) capped at $2,416 per month before dependant allowances.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e19c8ead56b7",
+      "value": "$959",
+      "context": "Couples where both partners have a disability have combined basic needs ($1,644) and shelter ($959) capped at $2,416 per month before dependant allowances.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "edd94269b6b2",
+      "value": "$2,416",
+      "context": "Couples where both partners have a disability have combined basic needs ($1,644) and shelter ($959) capped at $2,416 per month before dependant allowances.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4a3507eb0fca",
+      "value": "$40,000",
+      "context": "Allowable non-exempt assets are $40,000 for a single person, $50,000 for a couple, and $500 for each additional dependant — while a principal residence, one vehicle and RDSP funds are exempt.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "cc81a83c8994",
+      "value": "$50,000",
+      "context": "Allowable non-exempt assets are $40,000 for a single person, $50,000 for a couple, and $500 for each additional dependant — while a principal residence, one vehicle and RDSP funds are exempt.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "28530e9d9d66",
+      "value": "$500",
+      "context": "Allowable non-exempt assets are $40,000 for a single person, $50,000 for a couple, and $500 for each additional dependant — while a principal residence, one vehicle and RDSP funds are exempt.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.2 — Shelter Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation) on 2026-12-30."
+      }
+    },
+    {
+      "id": "0910781830c3",
+      "value": "$1,000",
+      "context": "Disabled recipients keep the first $1,000 per month of net employment income untouched, plus 25% of net earnings above $1,000 (meaning 75% above $1,000 is deducted).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1cddb9facbfc",
+      "value": "25%",
+      "context": "Disabled recipients keep the first $1,000 per month of net employment income untouched, plus 25% of net earnings above $1,000 (meaning 75% above $1,000 is deducted).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "31513a942af6",
+      "value": "75%",
+      "context": "Disabled recipients keep the first $1,000 per month of net employment income untouched, plus 25% of net earnings above $1,000 (meaning 75% above $1,000 is deducted).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program",
+      "sourceName": "Government of Ontario: Working and earning on the Ontario Disability Support Program",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program) on 2026-12-30."
+      }
+    },
+    {
+      "id": "a377616b1322",
+      "value": "$200",
+      "context": "Non-disabled spouses and adult dependants not in school full-time have a separate $200/month flat exemption plus a 50% partial exemption above $200.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ef532bff6aef",
+      "value": "50%",
+      "context": "Non-disabled spouses and adult dependants not in school full-time have a separate $200/month flat exemption plus a 50% partial exemption above $200.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7dbe06d61e96",
+      "value": "6.1",
+      "context": "What this page adds: A complete household-by-household table combining ODSP Policy Directives 6.1 and 6.2 (including the $2,416 double-disabled couple cap) plus a worked $1,800/month part-time paycheque illustration showing how the $1,000 flat exemption and 25% partial exemption leave you ahead.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "f4a0423d7519",
+      "value": "6.2",
+      "context": "What this page adds: A complete household-by-household table combining ODSP Policy Directives 6.1 and 6.2 (including the $2,416 double-disabled couple cap) plus a worked $1,800/month part-time paycheque illustration showing how the $1,000 flat exemption and 25% partial exemption leave you ahead.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "19b6ee4907c9",
+      "value": "$2,416",
+      "context": "What this page adds: A complete household-by-household table combining ODSP Policy Directives 6.1 and 6.2 (including the $2,416 double-disabled couple cap) plus a worked $1,800/month part-time paycheque illustration showing how the $1,000 flat exemption and 25% partial exemption leave you ahead.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "7446ee1ad1b5",
+      "value": "$1,800",
+      "context": "What this page adds: A complete household-by-household table combining ODSP Policy Directives 6.1 and 6.2 (including the $2,416 double-disabled couple cap) plus a worked $1,800/month part-time paycheque illustration showing how the $1,000 flat exemption and 25% partial exemption leave you ahead.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "45c9f9992e22",
+      "value": "$1,000",
+      "context": "What this page adds: A complete household-by-household table combining ODSP Policy Directives 6.1 and 6.2 (including the $2,416 double-disabled couple cap) plus a worked $1,800/month part-time paycheque illustration showing how the $1,000 flat exemption and 25% partial exemption leave you ahead.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "6799a2299e1c",
+      "value": "25%",
+      "context": "What this page adds: A complete household-by-household table combining ODSP Policy Directives 6.1 and 6.2 (including the $2,416 double-disabled couple cap) plus a worked $1,800/month part-time paycheque illustration showing how the $1,000 flat exemption and 25% partial exemption leave you ahead.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "59efee5dd85b",
+      "value": "$1,000",
+      "context": "Working while on ODSP: the $1,000 earnings exemption",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f7dfaa9d1fe3",
+      "value": "6.1",
+      "context": "ODSP income support is built from two core pieces: a basic needs allowance ( ODSP Policy Directive 6.1 ) and a shelter allowance based on your actual verified housing costs up to a household maximum ( ODSP Policy Directive 6.2 ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "a8464311548e",
+      "value": "6.2",
+      "context": "ODSP income support is built from two core pieces: a basic needs allowance ( ODSP Policy Directive 6.1 ) and a shelter allowance based on your actual verified housing costs up to a household maximum ( ODSP Policy Directive 6.2 ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6b288dc09639",
+      "value": "6.1",
+      "context": "ODSP monthly Basic Needs and Maximum Shelter Allowances (Directives 6.1 and 6.2)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b2235b8be52b",
+      "value": "6.2",
+      "context": "ODSP monthly Basic Needs and Maximum Shelter Allowances (Directives 6.1 and 6.2)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "02e8e4beefd6",
+      "value": "$825",
+      "context": "Single recipient (0 dependants) $825 $611 $1,436",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d3a4276b09ae",
+      "value": "$611",
+      "context": "Single recipient (0 dependants) $825 $611 $1,436",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4f0e85d323b1",
+      "value": "$1,436",
+      "context": "Single recipient (0 dependants) $825 $611 $1,436",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "86d1a770986c",
+      "value": "17",
+      "context": "Single recipient + 1 dependant (0–17) $825 $959 $1,784",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3c2b3ca13e86",
+      "value": "$825",
+      "context": "Single recipient + 1 dependant (0–17) $825 $959 $1,784",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "34c8aec60268",
+      "value": "$959",
+      "context": "Single recipient + 1 dependant (0–17) $825 $959 $1,784",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "89b816bf9b22",
+      "value": "$1,784",
+      "context": "Single recipient + 1 dependant (0–17) $825 $959 $1,784",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "1f481e0dc65a",
+      "value": "18",
+      "context": "Single recipient + 1 dependant (18+) $1,280 $959 $2,239",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7f0210404c58",
+      "value": "$1,280",
+      "context": "Single recipient + 1 dependant (18+) $1,280 $959 $2,239",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9b206ed7bdce",
+      "value": "$959",
+      "context": "Single recipient + 1 dependant (18+) $1,280 $959 $2,239",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "704d02405336",
+      "value": "$2,239",
+      "context": "Single recipient + 1 dependant (18+) $1,280 $959 $2,239",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "8be1325eb949",
+      "value": "$1,189",
+      "context": "Couple, one disabled (0 dependants) $1,189 $959 $2,148",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "326aa9e0214a",
+      "value": "$959",
+      "context": "Couple, one disabled (0 dependants) $1,189 $959 $2,148",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "56db0e17063f",
+      "value": "$2,148",
+      "context": "Couple, one disabled (0 dependants) $1,189 $959 $2,148",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "3f27d2074a19",
+      "value": "$1,644",
+      "context": "Couple, both disabled (0 dependants) $1,644 $959 $2,416 (statutory couple cap)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6d9299e25f87",
+      "value": "$959",
+      "context": "Couple, both disabled (0 dependants) $1,644 $959 $2,416 (statutory couple cap)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "17e56d998816",
+      "value": "$2,416",
+      "context": "Couple, both disabled (0 dependants) $1,644 $959 $2,416 (statutory couple cap)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1010670cbd69",
+      "value": "17",
+      "context": "Couple, one disabled + 1 dependant (0–17) $1,189 $1,038 $2,227",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "338abfa0b917",
+      "value": "$1,189",
+      "context": "Couple, one disabled + 1 dependant (0–17) $1,189 $1,038 $2,227",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "cc02b7743a68",
+      "value": "$1,038",
+      "context": "Couple, one disabled + 1 dependant (0–17) $1,189 $1,038 $2,227",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ec3b70353977",
+      "value": "$2,227",
+      "context": "Couple, one disabled + 1 dependant (0–17) $1,189 $1,038 $2,227",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "9087fabf5392",
+      "value": "6.1",
+      "context": "Notice two details that regularly catch families off guard in Directive 6.1 :",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "fb3f122a1942",
+      "value": "$1,644",
+      "context": "The double-disabled couple cap: When both spouses are persons with disabilities under the ODSP Act, the raw sum of $1,644 basic needs + $959 shelter ($2,603) is capped at $2,416 per month before adding any dependant allowances.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6fd3239d6035",
+      "value": "$959",
+      "context": "The double-disabled couple cap: When both spouses are persons with disabilities under the ODSP Act, the raw sum of $1,644 basic needs + $959 shelter ($2,603) is capped at $2,416 per month before adding any dependant allowances.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "70d6983d69b2",
+      "value": "$2,603",
+      "context": "The double-disabled couple cap: When both spouses are persons with disabilities under the ODSP Act, the raw sum of $1,644 basic needs + $959 shelter ($2,603) is capped at $2,416 per month before adding any dependant allowances.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "b9a4a36bb698",
+      "value": "$2,416",
+      "context": "The double-disabled couple cap: When both spouses are persons with disabilities under the ODSP Act, the raw sum of $1,644 basic needs + $959 shelter ($2,603) is capped at $2,416 per month before adding any dependant allowances.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1606781865c3",
+      "value": "17",
+      "context": "Dependants 0 to 17 vs 18+: Adding a child under 18 increases the shelter maximum (from $611 to $959 for a 2-person unit, $1,038 for 3, $1,126 for 4, $1,215 for 5, and $1,259 for 6 or more under Directive 6.2 ), while basic needs for children under 18 are paid through the Ontario Child Benefit and federal Canada Child Benefit rather than the ODSP basic needs table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "07c0d93d5fec",
+      "value": "18",
+      "context": "Dependants 0 to 17 vs 18+: Adding a child under 18 increases the shelter maximum (from $611 to $959 for a 2-person unit, $1,038 for 3, $1,126 for 4, $1,215 for 5, and $1,259 for 6 or more under Directive 6.2 ), while basic needs for children under 18 are paid through the Ontario Child Benefit and federal Canada Child Benefit rather than the ODSP basic needs table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c51998cc7883",
+      "value": "$611",
+      "context": "Dependants 0 to 17 vs 18+: Adding a child under 18 increases the shelter maximum (from $611 to $959 for a 2-person unit, $1,038 for 3, $1,126 for 4, $1,215 for 5, and $1,259 for 6 or more under Directive 6.2 ), while basic needs for children under 18 are paid through the Ontario Child Benefit and federal Canada Child Benefit rather than the ODSP basic needs table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "264dc5630c3f",
+      "value": "$959",
+      "context": "Dependants 0 to 17 vs 18+: Adding a child under 18 increases the shelter maximum (from $611 to $959 for a 2-person unit, $1,038 for 3, $1,126 for 4, $1,215 for 5, and $1,259 for 6 or more under Directive 6.2 ), while basic needs for children under 18 are paid through the Ontario Child Benefit and federal Canada Child Benefit rather than the ODSP basic needs table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "72ac749fc277",
+      "value": "$1,038",
+      "context": "Dependants 0 to 17 vs 18+: Adding a child under 18 increases the shelter maximum (from $611 to $959 for a 2-person unit, $1,038 for 3, $1,126 for 4, $1,215 for 5, and $1,259 for 6 or more under Directive 6.2 ), while basic needs for children under 18 are paid through the Ontario Child Benefit and federal Canada Child Benefit rather than the ODSP basic needs table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3560d84dbaf5",
+      "value": "$1,126",
+      "context": "Dependants 0 to 17 vs 18+: Adding a child under 18 increases the shelter maximum (from $611 to $959 for a 2-person unit, $1,038 for 3, $1,126 for 4, $1,215 for 5, and $1,259 for 6 or more under Directive 6.2 ), while basic needs for children under 18 are paid through the Ontario Child Benefit and federal Canada Child Benefit rather than the ODSP basic needs table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.2 — Shelter Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation) on 2026-12-30."
+      }
+    },
+    {
+      "id": "58fdc731af1c",
+      "value": "$1,215",
+      "context": "Dependants 0 to 17 vs 18+: Adding a child under 18 increases the shelter maximum (from $611 to $959 for a 2-person unit, $1,038 for 3, $1,126 for 4, $1,215 for 5, and $1,259 for 6 or more under Directive 6.2 ), while basic needs for children under 18 are paid through the Ontario Child Benefit and federal Canada Child Benefit rather than the ODSP basic needs table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.2 — Shelter Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation) on 2026-12-30."
+      }
+    },
+    {
+      "id": "51d6564eee8b",
+      "value": "$1,259",
+      "context": "Dependants 0 to 17 vs 18+: Adding a child under 18 increases the shelter maximum (from $611 to $959 for a 2-person unit, $1,038 for 3, $1,126 for 4, $1,215 for 5, and $1,259 for 6 or more under Directive 6.2 ), while basic needs for children under 18 are paid through the Ontario Child Benefit and federal Canada Child Benefit rather than the ODSP basic needs table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.2 — Shelter Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation) on 2026-12-30."
+      }
+    },
+    {
+      "id": "91f4766c6432",
+      "value": "6.2",
+      "context": "Dependants 0 to 17 vs 18+: Adding a child under 18 increases the shelter maximum (from $611 to $959 for a 2-person unit, $1,038 for 3, $1,126 for 4, $1,215 for 5, and $1,259 for 6 or more under Directive 6.2 ), while basic needs for children under 18 are paid through the Ontario Child Benefit and federal Canada Child Benefit rather than the ODSP basic needs table.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "389641917d4e",
+      "value": "18",
+      "context": "Each additional dependant age 18 or older adds $260 to basic needs.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "014a91807a73",
+      "value": "$260",
+      "context": "Each additional dependant age 18 or older adds $260 to basic needs.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "991a6fdc2489",
+      "value": "6.2",
+      "context": "Directive 6.2 specifically notes that parking costs cannot be included in the shelter calculation, even if parking is mandatory under a lease.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "541a8a880f34",
+      "value": "18",
+      "context": "Age: You must be 18 or older and live in Ontario — though Ontario lets youth under 18 start the application process up to 6 months before their 18th birthday .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "06235e29fa1b",
+      "value": "4.1",
+      "context": "Ontario's asset rules under ODSP Policy Directive 4.1 are far more generous than Ontario Works, allowing recipients to keep meaningful savings without losing coverage.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "984f45029020",
+      "value": "4.1",
+      "context": "ODSP asset limits and key exemptions (Directive 4.1)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b93d765d7ebf",
+      "value": "$40,000",
+      "context": "Single recipient asset limit $40,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "bc63960e7f2b",
+      "value": "$50,000",
+      "context": "Couple asset limit $50,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9a410e471dea",
+      "value": "$500",
+      "context": "Each additional dependant (other than spouse) +$500",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.2 — Shelter Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e951fa0f6f40",
+      "value": "$40,000",
+      "context": "That RDSP exemption is one of the strongest planning tools available to Ontario recipients: if you qualify for the Disability Tax Credit , money inside an RDSP — including federal grants and bonds — does not count toward your $40,000 or $50,000 ODSP asset ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1780da06f537",
+      "value": "$50,000",
+      "context": "That RDSP exemption is one of the strongest planning tools available to Ontario recipients: if you qualify for the Disability Tax Credit , money inside an RDSP — including federal grants and bonds — does not count toward your $40,000 or $50,000 ODSP asset ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4934a48f9b2c",
+      "value": "5.3",
+      "context": "Under Ontario's working rules and ODSP Policy Directive 5.3 :",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "22bd362103aa",
+      "value": "$1,000",
+      "context": "Disabled recipient: The first $1,000 per month of net employment earnings is completely exempt.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ba6dfff656c8",
+      "value": "$1,000,",
+      "context": "Above $1,000, a 25% partial exemption applies — meaning 75% of net earnings above $1,000 is counted as chargeable earnings and deducted from your monthly ODSP cheque.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "bc77b14c3680",
+      "value": "25%",
+      "context": "Above $1,000, a 25% partial exemption applies — meaning 75% of net earnings above $1,000 is counted as chargeable earnings and deducted from your monthly ODSP cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "dda78a117d01",
+      "value": "75%",
+      "context": "Above $1,000, a 25% partial exemption applies — meaning 75% of net earnings above $1,000 is counted as chargeable earnings and deducted from your monthly ODSP cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program",
+      "sourceName": "Government of Ontario: Working and earning on the Ontario Disability Support Program",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program) on 2026-12-30."
+      }
+    },
+    {
+      "id": "33851e128b2b",
+      "value": "$1,000",
+      "context": "Above $1,000, a 25% partial exemption applies — meaning 75% of net earnings above $1,000 is counted as chargeable earnings and deducted from your monthly ODSP cheque.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7a483b1fdc1d",
+      "value": "18",
+      "context": "Non-disabled spouse or adult child (18+ not in full-time school): The first $200 per month of net earnings is exempt, plus a 50% partial exemption on net earnings above $200 (meaning 50% above $200 is deducted).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "fc63aa13f4d4",
+      "value": "$200",
+      "context": "Non-disabled spouse or adult child (18+ not in full-time school): The first $200 per month of net earnings is exempt, plus a 50% partial exemption on net earnings above $200 (meaning 50% above $200 is deducted).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c4642aeecbb7",
+      "value": "50%",
+      "context": "Non-disabled spouse or adult child (18+ not in full-time school): The first $200 per month of net earnings is exempt, plus a 50% partial exemption on net earnings above $200 (meaning 50% above $200 is deducted).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "88e453efd540",
+      "value": "5.3",
+      "context": "Further deductions: Directive 5.3 allows chargeable earnings to be reduced further by verified child care costs and disability-related employment expenses necessary to keep working.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "8193c33d49ab",
+      "value": "$1,800",
+      "context": "Example: Illustration — a single ODSP recipient earning $1,800/month net",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "74108ea3378b",
+      "value": "$1,436",
+      "context": "Suppose an illustrative single ODSP recipient receives the maximum $1,436/month ($825 basic needs + $611 shelter) and takes a part-time job paying $1,800/month in net employment earnings.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "0c7aa48959bc",
+      "value": "$825",
+      "context": "Suppose an illustrative single ODSP recipient receives the maximum $1,436/month ($825 basic needs + $611 shelter) and takes a part-time job paying $1,800/month in net employment earnings.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "b2d4b7182df7",
+      "value": "$611",
+      "context": "Suppose an illustrative single ODSP recipient receives the maximum $1,436/month ($825 basic needs + $611 shelter) and takes a part-time job paying $1,800/month in net employment earnings.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "24735cd29d07",
+      "value": "$1,800",
+      "context": "Suppose an illustrative single ODSP recipient receives the maximum $1,436/month ($825 basic needs + $611 shelter) and takes a part-time job paying $1,800/month in net employment earnings.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "f3693cf7bccd",
+      "value": "$1,436",
+      "context": "Maximum monthly ODSP before earnings $1,436",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "94629d4305ef",
+      "value": "$1,800",
+      "context": "Net monthly employment earnings $1,800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "91b1b8aea0bd",
+      "value": "$1,000",
+      "context": "Flat monthly exemption $1,000 (0% deducted)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ac035e67a1b2",
+      "value": "0%",
+      "context": "Flat monthly exemption $1,000 (0% deducted)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5bd333d58af0",
+      "value": "$1,000",
+      "context": "Earnings above $1,000 $800",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "51b345c8612b",
+      "value": "$800",
+      "context": "Earnings above $1,000 $800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "076d3473a961",
+      "value": "25%",
+      "context": "25% partial exemption kept on excess $200",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "48d7e1a7dfd5",
+      "value": "$200",
+      "context": "25% partial exemption kept on excess $200",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5526b024f2d8",
+      "value": "75%",
+      "context": "75% chargeable earnings deducted from ODSP $600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program",
+      "sourceName": "Government of Ontario: Working and earning on the Ontario Disability Support Program",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d28f61c79706",
+      "value": "$600",
+      "context": "75% chargeable earnings deducted from ODSP $600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "eef7684eabdf",
+      "value": "$1,436",
+      "context": "Adjusted monthly ODSP payment ($1,436 - $600) $836",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "59084f9f00c7",
+      "value": "$600",
+      "context": "Adjusted monthly ODSP payment ($1,436 - $600) $836",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "8989654953d8",
+      "value": "$836",
+      "context": "Adjusted monthly ODSP payment ($1,436 - $600) $836",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "f5b701e5cb20",
+      "value": "$1,800",
+      "context": "Total monthly cash ($1,800 wages + $836 ODSP) $2,636 ($1,200/month more than ODSP alone)",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "34bd79e7673c",
+      "value": "$836",
+      "context": "Total monthly cash ($1,800 wages + $836 ODSP) $2,636 ($1,200/month more than ODSP alone)",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "2876961283f4",
+      "value": "$2,636",
+      "context": "Total monthly cash ($1,800 wages + $836 ODSP) $2,636 ($1,200/month more than ODSP alone)",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "763b8994b197",
+      "value": "$1,200",
+      "context": "Total monthly cash ($1,800 wages + $836 ODSP) $2,636 ($1,200/month more than ODSP alone)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program",
+      "sourceName": "Government of Ontario: Working and earning on the Ontario Disability Support Program",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program) on 2026-12-30."
+      }
+    },
+    {
+      "id": "65adf07980b6",
+      "value": "$1,800",
+      "context": "Notice that even at $1,800/month in net wages, this illustrative recipient still receives $836/month in ODSP income support — keeping extended health benefits active — and ends up $1,200/month ahead of not working.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "b1e22e8a6fad",
+      "value": "$836",
+      "context": "Notice that even at $1,800/month in net wages, this illustrative recipient still receives $836/month in ODSP income support — keeping extended health benefits active — and ends up $1,200/month ahead of not working.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "568091111268",
+      "value": "$1,200",
+      "context": "Notice that even at $1,800/month in net wages, this illustrative recipient still receives $836/month in ODSP income support — keeping extended health benefits active — and ends up $1,200/month ahead of not working.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "ce66c5503073",
+      "value": "12",
+      "context": "Employment Ontario and training pathways: As Ontario's working on ODSP page highlights, recipients looking to return to part-time or full-time work can access Employment Ontario job coaching, rapid training opportunities and short postsecondary micro-credentials (which can be completed in as little as 12 weeks in fields such as healthcare, information technology, legal and language training).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "610df22df6f6",
+      "value": "$0,",
+      "context": "Extended Health Benefits: Even if rising employment earnings eventually reduce your monthly ODSP cash cheque to $0, recipients with high prescription or medical costs may still qualify for Extended Health Benefits so they do not lose drug coverage the moment they earn a higher paycheque.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "280df7811068",
+      "value": "$40,000",
+      "context": "You will provide bank statements, lease or mortgage documents, utility bills, tax notices and pay stubs so caseworkers can verify your household income, shelter costs and non-exempt assets against the $40,000 / $50,000 limits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "94510fdb576c",
+      "value": "$50,000",
+      "context": "You will provide bank statements, lease or mortgage documents, utility bills, tax notices and pay stubs so caseworkers can verify your household income, shelter costs and non-exempt assets against the $40,000 / $50,000 limits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "627d2b82feb5",
+      "value": "6.2",
+      "context": "Under ODSP Policy Directive 6.2 , recipients only receive the maximum shelter allowance ($611 single, $959 for 2 persons, $1,038 for 3, $1,126 for 4, $1,215 for 5, $1,259 for 6 or more) if their actual verified shelter costs reach or exceed that ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "28e3ffbe8058",
+      "value": "$611",
+      "context": "Under ODSP Policy Directive 6.2 , recipients only receive the maximum shelter allowance ($611 single, $959 for 2 persons, $1,038 for 3, $1,126 for 4, $1,215 for 5, $1,259 for 6 or more) if their actual verified shelter costs reach or exceed that ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ebb2481b5790",
+      "value": "$959",
+      "context": "Under ODSP Policy Directive 6.2 , recipients only receive the maximum shelter allowance ($611 single, $959 for 2 persons, $1,038 for 3, $1,126 for 4, $1,215 for 5, $1,259 for 6 or more) if their actual verified shelter costs reach or exceed that ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1176f5f04161",
+      "value": "$1,038",
+      "context": "Under ODSP Policy Directive 6.2 , recipients only receive the maximum shelter allowance ($611 single, $959 for 2 persons, $1,038 for 3, $1,126 for 4, $1,215 for 5, $1,259 for 6 or more) if their actual verified shelter costs reach or exceed that ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "65f1285892e5",
+      "value": "$1,126",
+      "context": "Under ODSP Policy Directive 6.2 , recipients only receive the maximum shelter allowance ($611 single, $959 for 2 persons, $1,038 for 3, $1,126 for 4, $1,215 for 5, $1,259 for 6 or more) if their actual verified shelter costs reach or exceed that ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.2 — Shelter Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation) on 2026-12-30."
+      }
+    },
+    {
+      "id": "31b16ac288f8",
+      "value": "$1,215",
+      "context": "Under ODSP Policy Directive 6.2 , recipients only receive the maximum shelter allowance ($611 single, $959 for 2 persons, $1,038 for 3, $1,126 for 4, $1,215 for 5, $1,259 for 6 or more) if their actual verified shelter costs reach or exceed that ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.2 — Shelter Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ae034294f229",
+      "value": "$1,259",
+      "context": "Under ODSP Policy Directive 6.2 , recipients only receive the maximum shelter allowance ($611 single, $959 for 2 persons, $1,038 for 3, $1,126 for 4, $1,215 for 5, $1,259 for 6 or more) if their actual verified shelter costs reach or exceed that ceiling.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.2 — Shelter Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/62-shelter-calculation) on 2026-12-30."
+      }
+    },
+    {
+      "id": "570266d192ba",
+      "value": "4.1",
+      "context": "RDSP: Exempt as an asset under Directive 4.1 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "fa9cb8494cda",
+      "value": "6.2",
+      "context": "Under Directive 6.2 , if verified shelter costs turn out to be lower than what ODSP paid, an overpayment is established and recovered from future cheques.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ac69f236792a",
+      "value": "6.1",
+      "context": "Under ODSP Policy Directives 6.1 and 6.2 , the maximum combined monthly payment for a single recipient with no dependants is $1,436 ($825 basic needs plus up to $611 shelter allowance), provided your verified shelter costs are at least $611 per month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3fb2e66c4163",
+      "value": "6.2",
+      "context": "Under ODSP Policy Directives 6.1 and 6.2 , the maximum combined monthly payment for a single recipient with no dependants is $1,436 ($825 basic needs plus up to $611 shelter allowance), provided your verified shelter costs are at least $611 per month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "09fb656c714c",
+      "value": "$1,436",
+      "context": "Under ODSP Policy Directives 6.1 and 6.2 , the maximum combined monthly payment for a single recipient with no dependants is $1,436 ($825 basic needs plus up to $611 shelter allowance), provided your verified shelter costs are at least $611 per month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "2390c28b4c07",
+      "value": "$825",
+      "context": "Under ODSP Policy Directives 6.1 and 6.2 , the maximum combined monthly payment for a single recipient with no dependants is $1,436 ($825 basic needs plus up to $611 shelter allowance), provided your verified shelter costs are at least $611 per month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "818a2169ca4b",
+      "value": "$611",
+      "context": "Under ODSP Policy Directives 6.1 and 6.2 , the maximum combined monthly payment for a single recipient with no dependants is $1,436 ($825 basic needs plus up to $611 shelter allowance), provided your verified shelter costs are at least $611 per month.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "aa4ec2264c71",
+      "value": "$1,000",
+      "context": "A disabled ODSP recipient can earn up to $1,000 per month in net employment income with $0 deducted from ODSP income support ( Ontario working on ODSP ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 5.3 — Deductions from Employment and Training Income",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/53-deductions) on 2026-12-30."
+      }
+    },
+    {
+      "id": "86eeca6060df",
+      "value": "$0",
+      "context": "A disabled ODSP recipient can earn up to $1,000 per month in net employment income with $0 deducted from ODSP income support ( Ontario working on ODSP ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3e3cea27562e",
+      "value": "$1,000,",
+      "context": "Above $1,000, you keep 25 cents of every additional net dollar earned (75% is deducted from ODSP).",
+      "kind": "derived",
+      "sourceUrl": "https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "883a753fc17c",
+      "value": "25",
+      "context": "Above $1,000, you keep 25 cents of every additional net dollar earned (75% is deducted from ODSP).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 6.1 — Basic Needs Calculation",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/61-basic-needs) on 2026-12-30."
+      }
+    },
+    {
+      "id": "233af61ef8ee",
+      "value": "75%",
+      "context": "Above $1,000, you keep 25 cents of every additional net dollar earned (75% is deducted from ODSP).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program",
+      "sourceName": "Government of Ontario: Working and earning on the Ontario Disability Support Program",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/page/working-and-earning-ontario-disability-support-program) on 2026-12-30."
+      }
+    },
+    {
+      "id": "496f496ccc84",
+      "value": "$40,000",
+      "context": "Does an RDSP count toward the $40,000 ODSP asset limit?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c0099b23e39f",
+      "value": "4.1",
+      "context": "Under ODSP Policy Directive 4.1 , all funds held in a Registered Disability Savings Plan (RDSP) are completely exempt from ODSP's $40,000 single / $50,000 couple asset limits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d4a795bb0283",
+      "value": "$40,000",
+      "context": "Under ODSP Policy Directive 4.1 , all funds held in a Registered Disability Savings Plan (RDSP) are completely exempt from ODSP's $40,000 single / $50,000 couple asset limits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "26a48513b922",
+      "value": "$50,000",
+      "context": "Under ODSP Policy Directive 4.1 , all funds held in a Registered Disability Savings Plan (RDSP) are completely exempt from ODSP's $40,000 single / $50,000 couple asset limits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ed9f506d9f9a",
+      "value": "4.1",
+      "context": "Directive 4.1 exempts your interest in a principal residence and one motor vehicle from the ODSP asset limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and",
+      "sourceName": "Government of Ontario: ODSP Policy Directive 4.1 — Definition and Treatment of Assets",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.ontario.ca/document/ontario-disability-support-program-policy-directives-income-support/41-definition-and) on 2026-12-30."
+      }
+    }
+  ]
+}

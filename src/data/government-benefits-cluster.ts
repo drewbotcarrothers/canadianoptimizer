@@ -1583,6 +1583,15 @@ export const governmentBenefitsClusterPosts: BenefitsPost[] = [
 
     <p><strong>Related:</strong> <a href="/blog/cpp-disability-vs-dtc-vs-ltd/">CPP disability vs the disability tax credit vs long-term disability</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/rdsp-withdrawals-10-year-rule-canada/">RDSP withdrawals and the 10-year rule</a></li>
+        <li><a href="/blog/dtc-retroactive-adjustment-canada/">Claiming the Disability Tax Credit retroactively</a></li>
+        <li><a href="/blog/cpp-post-retirement-disability-benefit-canada/">CPP Post-Retirement Disability Benefit</a></li>
+        <li><a href="/blog/odsp-ontario-disability-support-program-canada/">Ontario Disability Support Program (ODSP)</a></li>
+        <li><a href="/blog/bc-disability-assistance-pwd-guide/">BC Disability Assistance (PWD)</a></li>
+    </ul>
+
     ${footer(published)}
 
 </div>`

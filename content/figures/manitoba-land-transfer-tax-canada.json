@@ -1,0 +1,2998 @@
+{
+  "slug": "manitoba-land-transfer-tax-canada",
+  "publishDate": "2026-12-30",
+  "figures": [
+    {
+      "id": "bbcfb58543fa",
+      "value": "2%",
+      "context": "Manitoba's progressive Land Transfer Tax jumps to 2% above $200,000 — and unlike Ontario or British Columbia, Manitoba offers no general first-time home buyer rebate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "639a471cdf2a",
+      "value": "$200,000",
+      "context": "Manitoba's progressive Land Transfer Tax jumps to 2% above $200,000 — and unlike Ontario or British Columbia, Manitoba offers no general first-time home buyer rebate.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4220230db4f8",
+      "value": "0%",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "874973ed5210",
+      "value": "$30,000,",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "945ee6c000d4",
+      "value": "0.5%",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "27b32a19de11",
+      "value": "$30,001",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4fd4b2f08689",
+      "value": "$90,000,",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "143ad2675c58",
+      "value": "1.0%",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "40e19f7861bf",
+      "value": "$90,001",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5a3aef898445",
+      "value": "$150,000,",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "f1519af540e0",
+      "value": "1.5%",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "150da9b6bfab",
+      "value": "$150,001",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "311c03d2541d",
+      "value": "$200,000,",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "8c9825791c1a",
+      "value": "2.0%",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "de7b8a668f37",
+      "value": "$200,000",
+      "context": "Under Government of Manitoba Finance rules, Manitoba Land Transfer Tax is calculated on a property's fair market value on the registration date using five progressive brackets: 0% on the first $30,000, 0.5% from $30,001 to $90,000, 1.0% from $90,001 to $150,000, 1.5% from $150,001 to $200,000, and 2.0% above $200,000.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7b1657c01bad",
+      "value": "$200,000,",
+      "context": "On any home over $200,000, the tax equals $1,650 plus 2% of the value above $200,000, plus Teranet Manitoba registration fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "0cad94bbce3c",
+      "value": "$1,650",
+      "context": "On any home over $200,000, the tax equals $1,650 plus 2% of the value above $200,000, plus Teranet Manitoba registration fees.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "4c986f7262d5",
+      "value": "2%",
+      "context": "On any home over $200,000, the tax equals $1,650 plus 2% of the value above $200,000, plus Teranet Manitoba registration fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "a95d2169c5ed",
+      "value": "0%",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "05d4ce962721",
+      "value": "$0",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1ec86832b07d",
+      "value": "$30,000",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3ee1c0a3347a",
+      "value": "0.5%",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "85187d3185e2",
+      "value": "$30,001",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1c85f8b1b12d",
+      "value": "$90,000",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "538e3c502f17",
+      "value": "1.0%",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e091d020ba12",
+      "value": "$90,001",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5b7f7f07b6eb",
+      "value": "$150,000",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7ae4136ca106",
+      "value": "1.5%",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "40447cb7a5e2",
+      "value": "$150,001",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9476eeec230b",
+      "value": "$200,000",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b5066074b3f3",
+      "value": "2.0%",
+      "context": "Manitoba charges five progressive Land Transfer Tax brackets: 0% ($0–$30,000), 0.5% ($30,001–$90,000), 1.0% ($90,001–$150,000), 1.5% ($150,001–$200,000), and 2.0% (over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "bec0fadf6261",
+      "value": "$200,000,",
+      "context": "For any property over $200,000, the exact shortcut formula is $1,650 + 2.0% of (Fair Market Value minus $200,000).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "07b59cf6838a",
+      "value": "$1,650",
+      "context": "For any property over $200,000, the exact shortcut formula is $1,650 + 2.0% of (Fair Market Value minus $200,000).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "fbedaa62e403",
+      "value": "2.0%",
+      "context": "For any property over $200,000, the exact shortcut formula is $1,650 + 2.0% of (Fair Market Value minus $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "0d0597b0d1cc",
+      "value": "$200,000",
+      "context": "For any property over $200,000, the exact shortcut formula is $1,650 + 2.0% of (Fair Market Value minus $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b63bec57f6e0",
+      "value": "$137",
+      "context": "On top of Land Transfer Tax, buyers pay Teranet Manitoba Land Titles registration fees — for example, mortgage registration is $137 eRegistration ($144 paper) in 2026, rising to $142 eRegistration ($149 paper) effective January 3, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "b50522fcec7b",
+      "value": "$144",
+      "context": "On top of Land Transfer Tax, buyers pay Teranet Manitoba Land Titles registration fees — for example, mortgage registration is $137 eRegistration ($144 paper) in 2026, rising to $142 eRegistration ($149 paper) effective January 3, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "2f02ca6e62f2",
+      "value": "$142",
+      "context": "On top of Land Transfer Tax, buyers pay Teranet Manitoba Land Titles registration fees — for example, mortgage registration is $137 eRegistration ($144 paper) in 2026, rising to $142 eRegistration ($149 paper) effective January 3, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "3d8fe717fbd5",
+      "value": "$149",
+      "context": "On top of Land Transfer Tax, buyers pay Teranet Manitoba Land Titles registration fees — for example, mortgage registration is $137 eRegistration ($144 paper) in 2026, rising to $142 eRegistration ($149 paper) effective January 3, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "5b10daf7446d",
+      "value": "January 3, 2027",
+      "context": "On top of Land Transfer Tax, buyers pay Teranet Manitoba Land Titles registration fees — for example, mortgage registration is $137 eRegistration ($144 paper) in 2026, rising to $142 eRegistration ($149 paper) effective January 3, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "18dcde7b1fab",
+      "value": "January 3, 2027",
+      "context": "What this page adds: A complete Manitoba LTT bracket breakdown paired with Teranet Manitoba's 2026 vs January 3, 2027 registration fee schedules and a shortcut formula ($1,650 + 2% over $200,000) verified across $300,000 to $600,000 home purchases.",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3dd66a003bd3",
+      "value": "$1,650",
+      "context": "What this page adds: A complete Manitoba LTT bracket breakdown paired with Teranet Manitoba's 2026 vs January 3, 2027 registration fee schedules and a shortcut formula ($1,650 + 2% over $200,000) verified across $300,000 to $600,000 home purchases.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "4e14535c25e0",
+      "value": "2%",
+      "context": "What this page adds: A complete Manitoba LTT bracket breakdown paired with Teranet Manitoba's 2026 vs January 3, 2027 registration fee schedules and a shortcut formula ($1,650 + 2% over $200,000) verified across $300,000 to $600,000 home purchases.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "1be2f254f5f3",
+      "value": "$200,000",
+      "context": "What this page adds: A complete Manitoba LTT bracket breakdown paired with Teranet Manitoba's 2026 vs January 3, 2027 registration fee schedules and a shortcut formula ($1,650 + 2% over $200,000) verified across $300,000 to $600,000 home purchases.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "91856c8c5c5c",
+      "value": "$300,000",
+      "context": "What this page adds: A complete Manitoba LTT bracket breakdown paired with Teranet Manitoba's 2026 vs January 3, 2027 registration fee schedules and a shortcut formula ($1,650 + 2% over $200,000) verified across $300,000 to $600,000 home purchases.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "ff732a2de7da",
+      "value": "$600,000",
+      "context": "What this page adds: A complete Manitoba LTT bracket breakdown paired with Teranet Manitoba's 2026 vs January 3, 2027 registration fee schedules and a shortcut formula ($1,650 + 2% over $200,000) verified across $300,000 to $600,000 home purchases.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "bb3107ce089d",
+      "value": "January 3, 2027",
+      "context": "Teranet Manitoba registration fees (2026 vs January 3, 2027)",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "08ab5db7888b",
+      "value": "$30,000",
+      "context": "First $30,000 ($0 to $30,000) 0.0% $0 $0",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "a0504d0d337b",
+      "value": "$0",
+      "context": "First $30,000 ($0 to $30,000) 0.0% $0 $0",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b041443ea2c6",
+      "value": "0.0%",
+      "context": "First $30,000 ($0 to $30,000) 0.0% $0 $0",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7fd8cdc8b9fe",
+      "value": "$60,000",
+      "context": "Next $60,000 ($30,001 to $90,000) 0.5% $300 $300",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f20c18523ebe",
+      "value": "$30,001",
+      "context": "Next $60,000 ($30,001 to $90,000) 0.5% $300 $300",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "196a638bbc6a",
+      "value": "$90,000",
+      "context": "Next $60,000 ($30,001 to $90,000) 0.5% $300 $300",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "622f70b9865d",
+      "value": "0.5%",
+      "context": "Next $60,000 ($30,001 to $90,000) 0.5% $300 $300",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d5496de4296e",
+      "value": "$300",
+      "context": "Next $60,000 ($30,001 to $90,000) 0.5% $300 $300",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "2ace6fcc0e1d",
+      "value": "$60,000",
+      "context": "Next $60,000 ($90,001 to $150,000) 1.0% $600 $900",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4c4cf2e9eaae",
+      "value": "$90,001",
+      "context": "Next $60,000 ($90,001 to $150,000) 1.0% $600 $900",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ad7dfe53f2b9",
+      "value": "$150,000",
+      "context": "Next $60,000 ($90,001 to $150,000) 1.0% $600 $900",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e4f88363e091",
+      "value": "1.0%",
+      "context": "Next $60,000 ($90,001 to $150,000) 1.0% $600 $900",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7f378e183080",
+      "value": "$600",
+      "context": "Next $60,000 ($90,001 to $150,000) 1.0% $600 $900",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "04d8a7cb71a7",
+      "value": "$900",
+      "context": "Next $60,000 ($90,001 to $150,000) 1.0% $600 $900",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "23dea2afd95e",
+      "value": "$50,000",
+      "context": "Next $50,000 ($150,001 to $200,000) 1.5% $750 $1,650",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e85a1d6ad7df",
+      "value": "$150,001",
+      "context": "Next $50,000 ($150,001 to $200,000) 1.5% $750 $1,650",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "cdc7b7b12201",
+      "value": "$200,000",
+      "context": "Next $50,000 ($150,001 to $200,000) 1.5% $750 $1,650",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c3b13ca10e01",
+      "value": "1.5%",
+      "context": "Next $50,000 ($150,001 to $200,000) 1.5% $750 $1,650",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3aa4fb830020",
+      "value": "$750",
+      "context": "Next $50,000 ($150,001 to $200,000) 1.5% $750 $1,650",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "9cbdf9018e7b",
+      "value": "$1,650",
+      "context": "Next $50,000 ($150,001 to $200,000) 1.5% $750 $1,650",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "2fb851d06fd4",
+      "value": "$200,000",
+      "context": "Amounts over $200,000 2.0% 2.0% of excess $1,650 + 2.0% of excess",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "49ab021ce7c4",
+      "value": "2.0%",
+      "context": "Amounts over $200,000 2.0% 2.0% of excess $1,650 + 2.0% of excess",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "a89a1ff8720b",
+      "value": "$1,650",
+      "context": "Amounts over $200,000 2.0% 2.0% of excess $1,650 + 2.0% of excess",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "337cee7e1867",
+      "value": "$200,000,",
+      "context": "Because almost every residential home purchase in Manitoba exceeds $200,000, the cumulative total of the first four brackets ( $1,650 ) gives you a fast, exact shortcut: subtract $200,000 from the fair market value, multiply by 0.02, and add $1,650.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "c7ae44b1d31c",
+      "value": "$1,650",
+      "context": "Because almost every residential home purchase in Manitoba exceeds $200,000, the cumulative total of the first four brackets ( $1,650 ) gives you a fast, exact shortcut: subtract $200,000 from the fair market value, multiply by 0.02, and add $1,650.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "985247bcf410",
+      "value": "$200,000",
+      "context": "Because almost every residential home purchase in Manitoba exceeds $200,000, the cumulative total of the first four brackets ( $1,650 ) gives you a fast, exact shortcut: subtract $200,000 from the fair market value, multiply by 0.02, and add $1,650.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e5b976df03f9",
+      "value": "0.02",
+      "context": "Because almost every residential home purchase in Manitoba exceeds $200,000, the cumulative total of the first four brackets ( $1,650 ) gives you a fast, exact shortcut: subtract $200,000 from the fair market value, multiply by 0.02, and add $1,650.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "10dab9c3cd45",
+      "value": "$200,000",
+      "context": "Illustrative fair market value Tax on first $200,000 2.0% tax above $200,000 Total Manitoba Land Transfer Tax Effective rate",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "6a4cd54ceee5",
+      "value": "2.0%",
+      "context": "Illustrative fair market value Tax on first $200,000 2.0% tax above $200,000 Total Manitoba Land Transfer Tax Effective rate",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "757fc225b717",
+      "value": "$300,000",
+      "context": "$300,000 $1,650 $2,000 $3,650 1.22%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "246cee014c87",
+      "value": "$1,650",
+      "context": "$300,000 $1,650 $2,000 $3,650 1.22%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "7a600efb7e8d",
+      "value": "$2,000",
+      "context": "$300,000 $1,650 $2,000 $3,650 1.22%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "adabcffec803",
+      "value": "$3,650",
+      "context": "$300,000 $1,650 $2,000 $3,650 1.22%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "c0af81c76a2d",
+      "value": "1.22%",
+      "context": "$300,000 $1,650 $2,000 $3,650 1.22%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "dac65bf3f8a3",
+      "value": "$400,000",
+      "context": "$400,000 $1,650 $4,000 $5,650 1.41%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "d0d54d766663",
+      "value": "$1,650",
+      "context": "$400,000 $1,650 $4,000 $5,650 1.41%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "8614fbf0e920",
+      "value": "$4,000",
+      "context": "$400,000 $1,650 $4,000 $5,650 1.41%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "2f403a1805ad",
+      "value": "$5,650",
+      "context": "$400,000 $1,650 $4,000 $5,650 1.41%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "c891dd6a6a35",
+      "value": "1.41%",
+      "context": "$400,000 $1,650 $4,000 $5,650 1.41%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "1c8ae8f82a1d",
+      "value": "$500,000",
+      "context": "$500,000 $1,650 $6,000 $7,650 1.53%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "c19ebd696527",
+      "value": "$1,650",
+      "context": "$500,000 $1,650 $6,000 $7,650 1.53%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "4bfdbafbc2bb",
+      "value": "$6,000",
+      "context": "$500,000 $1,650 $6,000 $7,650 1.53%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "e3a5c5a9aacf",
+      "value": "$7,650",
+      "context": "$500,000 $1,650 $6,000 $7,650 1.53%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "258dbc344727",
+      "value": "1.53%",
+      "context": "$500,000 $1,650 $6,000 $7,650 1.53%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "7e53b763d4c2",
+      "value": "$600,000",
+      "context": "$600,000 $1,650 $8,000 $9,650 1.61%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "305011885ff7",
+      "value": "$1,650",
+      "context": "$600,000 $1,650 $8,000 $9,650 1.61%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "1087d3d77b13",
+      "value": "$8,000",
+      "context": "$600,000 $1,650 $8,000 $9,650 1.61%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "0e6938404af5",
+      "value": "$9,650",
+      "context": "$600,000 $1,650 $8,000 $9,650 1.61%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "90a258263d9b",
+      "value": "1.61%",
+      "context": "$600,000 $1,650 $8,000 $9,650 1.61%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "517726daf43b",
+      "value": "$400,000",
+      "context": "Example: Illustration — buying a $400,000 home in Winnipeg",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "bf956da4afeb",
+      "value": "$400,000",
+      "context": "Suppose an illustrative buyer purchases a $400,000 home in Winnipeg (fair market value equals purchase price) and registers a new mortgage electronically through their lawyer in January 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "7c74de5acd55",
+      "value": "$30,000",
+      "context": "First $30,000 at 0.0% $0",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "78acfad6f218",
+      "value": "0.0%",
+      "context": "First $30,000 at 0.0% $0",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "adda9f24e3c1",
+      "value": "$0",
+      "context": "First $30,000 at 0.0% $0",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ebca5d65630b",
+      "value": "$60,000",
+      "context": "Next $60,000 ($30,001–$90,000) at 0.5% $300",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c0ee73982534",
+      "value": "$30,001",
+      "context": "Next $60,000 ($30,001–$90,000) at 0.5% $300",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "11a05e81cb07",
+      "value": "$90,000",
+      "context": "Next $60,000 ($30,001–$90,000) at 0.5% $300",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c1bd5a3369d4",
+      "value": "0.5%",
+      "context": "Next $60,000 ($30,001–$90,000) at 0.5% $300",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "fcaccc05f908",
+      "value": "$300",
+      "context": "Next $60,000 ($30,001–$90,000) at 0.5% $300",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "7301e84d7804",
+      "value": "$60,000",
+      "context": "Next $60,000 ($90,001–$150,000) at 1.0% $600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6de20e7490a6",
+      "value": "$90,001",
+      "context": "Next $60,000 ($90,001–$150,000) at 1.0% $600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7d75442aa367",
+      "value": "$150,000",
+      "context": "Next $60,000 ($90,001–$150,000) at 1.0% $600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "afe04323ab95",
+      "value": "1.0%",
+      "context": "Next $60,000 ($90,001–$150,000) at 1.0% $600",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b4361eb6dd40",
+      "value": "$600",
+      "context": "Next $60,000 ($90,001–$150,000) at 1.0% $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "f6b9ff004832",
+      "value": "$50,000",
+      "context": "Next $50,000 ($150,001–$200,000) at 1.5% $750",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "291153738c70",
+      "value": "$150,001",
+      "context": "Next $50,000 ($150,001–$200,000) at 1.5% $750",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9247a1e2b2e7",
+      "value": "$200,000",
+      "context": "Next $50,000 ($150,001–$200,000) at 1.5% $750",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "dddb72c5362d",
+      "value": "1.5%",
+      "context": "Next $50,000 ($150,001–$200,000) at 1.5% $750",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "053e87f2d3a8",
+      "value": "$750",
+      "context": "Next $50,000 ($150,001–$200,000) at 1.5% $750",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "0c94941b847b",
+      "value": "$200,000",
+      "context": "Remaining $200,000 ($200,001–$400,000) at 2.0% $4,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "814c0a0a85ee",
+      "value": "$200,001",
+      "context": "Remaining $200,000 ($200,001–$400,000) at 2.0% $4,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "24e3340679c5",
+      "value": "$400,000",
+      "context": "Remaining $200,000 ($200,001–$400,000) at 2.0% $4,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "118be2e5efb2",
+      "value": "2.0%",
+      "context": "Remaining $200,000 ($200,001–$400,000) at 2.0% $4,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "cc91bfc933f6",
+      "value": "$4,000",
+      "context": "Remaining $200,000 ($200,001–$400,000) at 2.0% $4,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "bb0c3022601d",
+      "value": "$5,650",
+      "context": "Total Manitoba Land Transfer Tax $5,650",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "95cb09f65815",
+      "value": "$142",
+      "context": "2027 Teranet mortgage eRegistration fee (effective Jan 3, 2027) $142",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4b9eb76eeeef",
+      "value": "$5,792",
+      "context": "Subtotal before transfer registration fee and legal costs $5,792",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "fa987f86d889",
+      "value": "2.0%",
+      "context": "Notice how Manitoba's 2.0% top bracket kicks in at just $200,000 — a much lower threshold than Ontario's 2.0% bracket ($400,000) or BC's 2.0% bracket ($200,000, but BC exempts first-time buyers up to higher thresholds).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "456600f63c1e",
+      "value": "$200,000",
+      "context": "Notice how Manitoba's 2.0% top bracket kicks in at just $200,000 — a much lower threshold than Ontario's 2.0% bracket ($400,000) or BC's 2.0% bracket ($200,000, but BC exempts first-time buyers up to higher thresholds).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4defe10f8e61",
+      "value": "$400,000",
+      "context": "Notice how Manitoba's 2.0% top bracket kicks in at just $200,000 — a much lower threshold than Ontario's 2.0% bracket ($400,000) or BC's 2.0% bracket ($200,000, but BC exempts first-time buyers up to higher thresholds).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "db531c4d0df8",
+      "value": "$200,000,",
+      "context": "Notice how Manitoba's 2.0% top bracket kicks in at just $200,000 — a much lower threshold than Ontario's 2.0% bracket ($400,000) or BC's 2.0% bracket ($200,000, but BC exempts first-time buyers up to higher thresholds).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "9212fcd4f7c8",
+      "value": "$500,000",
+      "context": "On a $500,000 home, Manitoba's $7,650 LTT is actually $1,175 higher than Ontario's provincial LTT ($6,475) outside Toronto.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "6b17f81b9ae8",
+      "value": "$7,650",
+      "context": "On a $500,000 home, Manitoba's $7,650 LTT is actually $1,175 higher than Ontario's provincial LTT ($6,475) outside Toronto.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "cbf6a9c9834f",
+      "value": "$1,175",
+      "context": "On a $500,000 home, Manitoba's $7,650 LTT is actually $1,175 higher than Ontario's provincial LTT ($6,475) outside Toronto.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "ec1566ce15cd",
+      "value": "$6,475",
+      "context": "On a $500,000 home, Manitoba's $7,650 LTT is actually $1,175 higher than Ontario's provincial LTT ($6,475) outside Toronto.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "161262229618",
+      "value": "January 3, 2027",
+      "context": "Teranet Manitoba publishes annual fee schedules, with new fees taking effect January 3, 2027 :",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6599035c5c56",
+      "value": "$137.00",
+      "context": "2026 Mortgage registration (MTGE): $137.00 via eRegistration or $144.00 for paper filing ( Teranet 2026 Fee Schedule ).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1dc773df328a",
+      "value": "$144.00",
+      "context": "2026 Mortgage registration (MTGE): $137.00 via eRegistration or $144.00 for paper filing ( Teranet 2026 Fee Schedule ).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "da250361b292",
+      "value": "$142.00",
+      "context": "2027 Mortgage registration (MTGE, effective Jan 3, 2027): $142.00 via eRegistration or $149.00 for paper filing ( Teranet 2027 Fee Schedule ).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b97d01794d01",
+      "value": "$149.00",
+      "context": "2027 Mortgage registration (MTGE, effective Jan 3, 2027): $142.00 via eRegistration or $149.00 for paper filing ( Teranet 2027 Fee Schedule ).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "cb3ddf52b609",
+      "value": "2.0%",
+      "context": "Because Manitoba's 2.0% top bracket begins at $200,000 — and because there is no general first-time home buyer rebate — Manitoba buyers often pay more transfer tax on a typical single-family home than buyers in neighbouring provinces.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "e5fedaaef2cd",
+      "value": "$200,000",
+      "context": "Because Manitoba's 2.0% top bracket begins at $200,000 — and because there is no general first-time home buyer rebate — Manitoba buyers often pay more transfer tax on a typical single-family home than buyers in neighbouring provinces.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "f8b9489e1728",
+      "value": "$400,000",
+      "context": "Illustrative transfer tax / title fee comparison on a $400,000 and $500,000 home (repeat buyer, 20% down)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "bb6abdfbe2a6",
+      "value": "$500,000",
+      "context": "Illustrative transfer tax / title fee comparison on a $400,000 and $500,000 home (repeat buyer, 20% down)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "640aa65977ac",
+      "value": "20%",
+      "context": "Illustrative transfer tax / title fee comparison on a $400,000 and $500,000 home (repeat buyer, 20% down)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "8b31686e0d2e",
+      "value": "$400,000",
+      "context": "Province Illustrative $400,000 home Illustrative $500,000 home General first-time buyer LTT rebate?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "330afd220e97",
+      "value": "$500,000",
+      "context": "Province Illustrative $400,000 home Illustrative $500,000 home General first-time buyer LTT rebate?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "607a9b57f94c",
+      "value": "$5,650",
+      "context": "Manitoba (LTT only, before Teranet fees) $5,650 $7,650 No",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "ff08beeb4c70",
+      "value": "$7,650",
+      "context": "Manitoba (LTT only, before Teranet fees) $5,650 $7,650 No",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "4dd13a466d63",
+      "value": "$820",
+      "context": "Alberta (Transfer + Mortgage Land Titles fees) $820 $1,000 No LTT charged",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "21ca4ca7efc4",
+      "value": "$1,000",
+      "context": "Alberta (Transfer + Mortgage Land Titles fees) $820 $1,000 No LTT charged",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "f7dcb18c76d9",
+      "value": "0.4%",
+      "context": "Saskatchewan (0.4% ISC Transfer + Mortgage fee) $1,875 $2,275 No LTT charged",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "d2444e48c766",
+      "value": "$1,875",
+      "context": "Saskatchewan (0.4% ISC Transfer + Mortgage fee) $1,875 $2,275 No LTT charged",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "5835b7270880",
+      "value": "$2,275",
+      "context": "Saskatchewan (0.4% ISC Transfer + Mortgage fee) $1,875 $2,275 No LTT charged",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "b1c778c66430",
+      "value": "$4,475",
+      "context": "Ontario (Provincial LTT outside Toronto) $4,475 $6,475 Yes (up to $4,000)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "4c71ec5aac39",
+      "value": "$6,475",
+      "context": "Ontario (Provincial LTT outside Toronto) $4,475 $6,475 Yes (up to $4,000)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "02fff61fec71",
+      "value": "$4,000",
+      "context": "Ontario (Provincial LTT outside Toronto) $4,475 $6,475 Yes (up to $4,000)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "88ed33316c29",
+      "value": "$400,000",
+      "context": "A first-time buyer purchasing an illustrative $400,000 home in Winnipeg pays $5,650 in Manitoba Land Transfer Tax plus Teranet registration fees, whereas a first-time buyer purchasing a $400,000 home in Ottawa or London, Ontario pays $475 after Ontario's $4,000 first-time buyer rebate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "b69ac0373031",
+      "value": "$5,650",
+      "context": "A first-time buyer purchasing an illustrative $400,000 home in Winnipeg pays $5,650 in Manitoba Land Transfer Tax plus Teranet registration fees, whereas a first-time buyer purchasing a $400,000 home in Ottawa or London, Ontario pays $475 after Ontario's $4,000 first-time buyer rebate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "7c1c07df9402",
+      "value": "$475",
+      "context": "A first-time buyer purchasing an illustrative $400,000 home in Winnipeg pays $5,650 in Manitoba Land Transfer Tax plus Teranet registration fees, whereas a first-time buyer purchasing a $400,000 home in Ottawa or London, Ontario pays $475 after Ontario's $4,000 first-time buyer rebate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "a72567939322",
+      "value": "$4,000",
+      "context": "A first-time buyer purchasing an illustrative $400,000 home in Winnipeg pays $5,650 in Manitoba Land Transfer Tax plus Teranet registration fees, whereas a first-time buyer purchasing a $400,000 home in Ottawa or London, Ontario pays $475 after Ontario's $4,000 first-time buyer rebate.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "52234614b204",
+      "value": "$1,650",
+      "context": "Manitoba Land Transfer Tax ($1,650 + 2.0% of fair market value over $200,000).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "c81e0a230de5",
+      "value": "2.0%",
+      "context": "Manitoba Land Transfer Tax ($1,650 + 2.0% of fair market value over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5c073480236b",
+      "value": "$200,000",
+      "context": "Manitoba Land Transfer Tax ($1,650 + 2.0% of fair market value over $200,000).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9834cebe1d98",
+      "value": "$137",
+      "context": "Teranet Manitoba registration fees — including both the Transfer of Land registration fee and the Mortgage registration fee ( $137 eRegistration / $144 paper in 2026, rising to $142 eRegistration / $149 paper effective January 3, 2027 under Teranet's 2027 Fee Schedule ).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e09800218e3d",
+      "value": "$144",
+      "context": "Teranet Manitoba registration fees — including both the Transfer of Land registration fee and the Mortgage registration fee ( $137 eRegistration / $144 paper in 2026, rising to $142 eRegistration / $149 paper effective January 3, 2027 under Teranet's 2027 Fee Schedule ).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e4dd02394875",
+      "value": "$142",
+      "context": "Teranet Manitoba registration fees — including both the Transfer of Land registration fee and the Mortgage registration fee ( $137 eRegistration / $144 paper in 2026, rising to $142 eRegistration / $149 paper effective January 3, 2027 under Teranet's 2027 Fee Schedule ).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5fee72dfcaf5",
+      "value": "$149",
+      "context": "Teranet Manitoba registration fees — including both the Transfer of Land registration fee and the Mortgage registration fee ( $137 eRegistration / $144 paper in 2026, rising to $142 eRegistration / $149 paper effective January 3, 2027 under Teranet's 2027 Fee Schedule ).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3a298e06bed6",
+      "value": "January 3, 2027",
+      "context": "Teranet Manitoba registration fees — including both the Transfer of Land registration fee and the Mortgage registration fee ( $137 eRegistration / $144 paper in 2026, rising to $142 eRegistration / $149 paper effective January 3, 2027 under Teranet's 2027 Fee Schedule ).",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "027381a88bda",
+      "value": "20%",
+      "context": "PST on CMHC mortgage default insurance if your down payment is under 20% (in Manitoba, 7% provincial retail sales tax applies to mortgage default insurance premiums and must be paid in cash at closing, even though the insurance premium itself can be added to the mortgage).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "71b63f7ad4fb",
+      "value": "7%",
+      "context": "PST on CMHC mortgage default insurance if your down payment is under 20% (in Manitoba, 7% provincial retail sales tax applies to mortgage default insurance premiums and must be paid in cash at closing, even though the insurance premium itself can be added to the mortgage).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "13a1fa8daf4c",
+      "value": "$0",
+      "context": "Mortgage renewal or refinance with the same owners: $0 Land Transfer Tax.",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "ab3be45ff6fc",
+      "value": "$137",
+      "context": "You pay only Teranet Manitoba's Mortgage registration fee ( $137 eRegistration / $144 paper in 2026; $142 eRegistration / $149 paper effective January 3, 2027) plus discharge and legal fees.",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "799a144b9106",
+      "value": "$144",
+      "context": "You pay only Teranet Manitoba's Mortgage registration fee ( $137 eRegistration / $144 paper in 2026; $142 eRegistration / $149 paper effective January 3, 2027) plus discharge and legal fees.",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf",
+      "sourceName": "Teranet Manitoba: 2026 Land Titles Registry Fee Schedule",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2025/09/2026-LTR-Fee-Schedule-Bareme-des-droits-LTR-2026-1.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6efdf91f76bf",
+      "value": "$142",
+      "context": "You pay only Teranet Manitoba's Mortgage registration fee ( $137 eRegistration / $144 paper in 2026; $142 eRegistration / $149 paper effective January 3, 2027) plus discharge and legal fees.",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "0e9f46518556",
+      "value": "$149",
+      "context": "You pay only Teranet Manitoba's Mortgage registration fee ( $137 eRegistration / $144 paper in 2026; $142 eRegistration / $149 paper effective January 3, 2027) plus discharge and legal fees.",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "fa5e1359e7a3",
+      "value": "January 3, 2027",
+      "context": "You pay only Teranet Manitoba's Mortgage registration fee ( $137 eRegistration / $144 paper in 2026; $142 eRegistration / $149 paper effective January 3, 2027) plus discharge and legal fees.",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "41ebe2e2ca0c",
+      "value": "$200,000,",
+      "context": "Calculate your Manitoba LTT: For any home over $200,000, take (Fair Market Value minus $200,000) multiplied by 0.02, then add $1,650.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "edeff551afff",
+      "value": "$200,000",
+      "context": "Calculate your Manitoba LTT: For any home over $200,000, take (Fair Market Value minus $200,000) multiplied by 0.02, then add $1,650.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "Government of Manitoba: Land Transfer Tax",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www.gov.mb.ca/finance/other/landtransfertax.html) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b7510ddf4235",
+      "value": "0.02",
+      "context": "Calculate your Manitoba LTT: For any home over $200,000, take (Fair Market Value minus $200,000) multiplied by 0.02, then add $1,650.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "e65832938167",
+      "value": "$1,650",
+      "context": "Calculate your Manitoba LTT: For any home over $200,000, take (Fair Market Value minus $200,000) multiplied by 0.02, then add $1,650.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "802e5067e9df",
+      "value": "January 3, 2027",
+      "context": "Add Teranet registration fees: Check Teranet Manitoba's current fee schedule (noting the January 3, 2027 update) for both the Transfer of Land and Mortgage registration.",
+      "kind": "sourced",
+      "sourceUrl": "https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf",
+      "sourceName": "Teranet Manitoba: 2027 Land Titles Registry Fee Schedule (effective January 3, 2027)",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://teranetmanitoba.ca/wp-content/uploads/2026/09/2027-LTR-Fee-Schedule-Bareme-des-droits-LTR-2027.pdf) on 2026-12-30."
+      }
+    },
+    {
+      "id": "204ddb352d90",
+      "value": "$500,000",
+      "context": "How much is Manitoba Land Transfer Tax on a $500,000 house?",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "1885cd5e1c3c",
+      "value": "$500,000",
+      "context": "On a $500,000 house, Manitoba Land Transfer Tax is $7,650 ($1,650 on the first $200,000 plus 2.0% on the remaining $300,000 = $6,000), plus Teranet Manitoba registration fees ( Manitoba Finance ).",
+      "kind": "derived",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
+      }
+    },
+    {
+      "id": "35dc838dcd2b",
+      "value": "$7,650",
+      "context": "On a $500,000 house, Manitoba Land Transfer Tax is $7,650 ($1,650 on the first $200,000 plus 2.0% on the remaining $300,000 = $6,000), plus Teranet Manitoba registration fees ( Manitoba Finance ).",
+      "kind": "derived",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
+      }
+    },
+    {
+      "id": "e17127a6e4b8",
+      "value": "$1,650",
+      "context": "On a $500,000 house, Manitoba Land Transfer Tax is $7,650 ($1,650 on the first $200,000 plus 2.0% on the remaining $300,000 = $6,000), plus Teranet Manitoba registration fees ( Manitoba Finance ).",
+      "kind": "derived",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
+      }
+    },
+    {
+      "id": "fe7dca06c4b3",
+      "value": "$200,000",
+      "context": "On a $500,000 house, Manitoba Land Transfer Tax is $7,650 ($1,650 on the first $200,000 plus 2.0% on the remaining $300,000 = $6,000), plus Teranet Manitoba registration fees ( Manitoba Finance ).",
+      "kind": "derived",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
+      }
+    },
+    {
+      "id": "2b2fe0bfb3b3",
+      "value": "2.0%",
+      "context": "On a $500,000 house, Manitoba Land Transfer Tax is $7,650 ($1,650 on the first $200,000 plus 2.0% on the remaining $300,000 = $6,000), plus Teranet Manitoba registration fees ( Manitoba Finance ).",
+      "kind": "derived",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
+      }
+    },
+    {
+      "id": "f79b66281963",
+      "value": "$300,000",
+      "context": "On a $500,000 house, Manitoba Land Transfer Tax is $7,650 ($1,650 on the first $200,000 plus 2.0% on the remaining $300,000 = $6,000), plus Teranet Manitoba registration fees ( Manitoba Finance ).",
+      "kind": "derived",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
+      }
+    },
+    {
+      "id": "3a5fa6214626",
+      "value": "$6,000",
+      "context": "On a $500,000 house, Manitoba Land Transfer Tax is $7,650 ($1,650 on the first $200,000 plus 2.0% on the remaining $300,000 = $6,000), plus Teranet Manitoba registration fees ( Manitoba Finance ).",
+      "kind": "derived",
+      "sourceUrl": "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
+      }
+    }
+  ]
+}

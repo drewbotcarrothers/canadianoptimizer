@@ -50,6 +50,7 @@ import { batch20261225Posts } from './nov2026/batch-2026-12-25';
 import { batch20261226Posts } from './nov2026/batch-2026-12-26';
 import { batch20261228Posts } from './nov2026/batch-2026-12-28';
 import { batch20261229Posts } from './nov2026/batch-2026-12-29';
+import { batch20261230Posts } from './nov2026/batch-2026-12-30';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -22109,6 +22110,15 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 
     <p><strong>Related:</strong> <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax: rates, Toronto tax and refunds</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax: rates, exemptions and price cliffs</a> &middot; <a href="/blog/welcome-tax-quebec/">Quebec welcome tax: how the transfer duty is calculated</a> &middot; <a href="/blog/cost-of-selling-a-house-canada/">What the seller pays, which is not this purchase tax</a> &middot; <a href="/blog/downsizing-home-retirement-canada/">Land transfer tax on the smaller home after a downsize</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/alberta-land-title-registration-fees-canada/">Alberta Land Title registration fees</a></li>
+        <li><a href="/blog/manitoba-land-transfer-tax-canada/">Manitoba Land Transfer Tax</a></li>
+        <li><a href="/blog/nova-scotia-deed-transfer-tax-canada/">Nova Scotia Deed Transfer Tax</a></li>
+        <li><a href="/blog/saskatchewan-land-titles-transfer-fees-canada/">Saskatchewan Land Titles transfer fees</a></li>
+        <li><a href="/blog/new-brunswick-real-property-transfer-tax-canada/">New Brunswick Real Property Transfer Tax</a></li>
+    </ul>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about Canadian land transfer taxes and closing costs as of November 29, 2026. It is not legal, tax, or lending advice. Brackets, municipal rates, rebates, and foreign-buyer surtaxes change. The $700,000 and $800,000 figures are labelled examples using the rates linked above, with price equal to value. They are not an assessment of your home. Have the closing lawyer confirm cash to close for your property and your buyers.</p>
         <div class="footer-note">Published: September 17, 2026 | Updated: November 29, 2026 | Category: Real Estate | Author: Andrew</div>
@@ -24920,6 +24930,15 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 
     <p><strong>Related:</strong> <a href="/blog/cpp-disability-vs-dtc-vs-ltd/">CPP disability vs the disability tax credit vs long-term disability</a> &middot; <a href="/blog/home-accessibility-tax-credit-canada/">Home accessibility tax credit: what qualifies and what the cap is worth</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/rdsp-grants-bonds-canada/">RDSP grants and bonds: how to get the most government money</a> &middot; <a href="/blog/canada-caregiver-credit-canada/">Canada caregiver credit: who qualifies and how much you can claim</a> &middot; <a href="/blog/child-care-expense-deduction-canada/">Child care expense deduction: limits, who claims and what counts</a> &middot; <a href="/blog/ei-caregiving-benefits-canada/">EI caregiving benefits: compassionate care vs family caregiver</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/rdsp-withdrawals-10-year-rule-canada/">RDSP withdrawals and the 10-year rule</a></li>
+        <li><a href="/blog/dtc-retroactive-adjustment-canada/">Claiming the Disability Tax Credit retroactively</a></li>
+        <li><a href="/blog/cpp-post-retirement-disability-benefit-canada/">CPP Post-Retirement Disability Benefit</a></li>
+        <li><a href="/blog/odsp-ontario-disability-support-program-canada/">Ontario Disability Support Program (ODSP)</a></li>
+        <li><a href="/blog/bc-disability-assistance-pwd-guide/">BC Disability Assistance (PWD)</a></li>
+    </ul>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about the Disability Tax Credit and the RDSP it unlocks. It is not tax, medical, or legal advice, and it is not a statement that any condition qualifies. Form questions, therapy-hour tests, grant tables, and age cut-offs change. No grant dollar amount is stated here. Have the current T2201 completed by a qualified practitioner and confirm RDSP figures with the issuer and ESDC before you contribute or withdraw.</p>
         <div class="footer-note">Published: September 20, 2026 | Category: Government Benefits | Author: Andrew</div>
@@ -27550,6 +27569,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261226Posts,
   ...batch20261228Posts,
   ...batch20261229Posts,
+  ...batch20261230Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

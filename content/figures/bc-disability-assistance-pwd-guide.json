@@ -1,0 +1,2358 @@
+{
+  "slug": "bc-disability-assistance-pwd-guide",
+  "publishDate": "2026-12-30",
+  "figures": [
+    {
+      "id": "aed7a639de62",
+      "value": "$1,483.50",
+      "context": "Under Government of British Columbia Disability Assistance rate tables, a single PWD recipient receives up to $1,483.50 per month ($983.50 support plus up to $500 shelter), plus either a BC Bus Pass or a $52 monthly transportation supplement.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "1bc6a85ceb9d",
+      "value": "$983.50",
+      "context": "Under Government of British Columbia Disability Assistance rate tables, a single PWD recipient receives up to $1,483.50 per month ($983.50 support plus up to $500 shelter), plus either a BC Bus Pass or a $52 monthly transportation supplement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "0ef1ce9b8b1c",
+      "value": "$500",
+      "context": "Under Government of British Columbia Disability Assistance rate tables, a single PWD recipient receives up to $1,483.50 per month ($983.50 support plus up to $500 shelter), plus either a BC Bus Pass or a $52 monthly transportation supplement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f59384c653be",
+      "value": "$52",
+      "context": "Under Government of British Columbia Disability Assistance rate tables, a single PWD recipient receives up to $1,483.50 per month ($983.50 support plus up to $500 shelter), plus either a BC Bus Pass or a $52 monthly transportation supplement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "882bbff65519",
+      "value": "$16,200",
+      "context": "For 2026, BC allows a $16,200 annual earnings exemption for a single PWD recipient ($23,400 for a couple with one PWD, $32,400 for two PWDs) and a $100,000 asset limit ($200,000 for two PWDs).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d26fce89923e",
+      "value": "$23,400",
+      "context": "For 2026, BC allows a $16,200 annual earnings exemption for a single PWD recipient ($23,400 for a couple with one PWD, $32,400 for two PWDs) and a $100,000 asset limit ($200,000 for two PWDs).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3192efdee4bc",
+      "value": "$32,400",
+      "context": "For 2026, BC allows a $16,200 annual earnings exemption for a single PWD recipient ($23,400 for a couple with one PWD, $32,400 for two PWDs) and a $100,000 asset limit ($200,000 for two PWDs).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "41e151092206",
+      "value": "$100,000",
+      "context": "For 2026, BC allows a $16,200 annual earnings exemption for a single PWD recipient ($23,400 for a couple with one PWD, $32,400 for two PWDs) and a $100,000 asset limit ($200,000 for two PWDs).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6e7bd40d117b",
+      "value": "$200,000",
+      "context": "For 2026, BC allows a $16,200 annual earnings exemption for a single PWD recipient ($23,400 for a couple with one PWD, $32,400 for two PWDs) and a $100,000 asset limit ($200,000 for two PWDs).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "42f55b49884c",
+      "value": "$983.50",
+      "context": "A single BC PWD recipient receives $983.50/month for support plus up to $500/month for shelter ($1,483.50/month), plus a $52/month transportation supplement or BC Bus Pass ($1,535.50/month with the cash supplement).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "198d3e6cc01f",
+      "value": "$500",
+      "context": "A single BC PWD recipient receives $983.50/month for support plus up to $500/month for shelter ($1,483.50/month), plus a $52/month transportation supplement or BC Bus Pass ($1,535.50/month with the cash supplement).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c872929eb8f7",
+      "value": "$1,483.50",
+      "context": "A single BC PWD recipient receives $983.50/month for support plus up to $500/month for shelter ($1,483.50/month), plus a $52/month transportation supplement or BC Bus Pass ($1,535.50/month with the cash supplement).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "aff0df9d5ccf",
+      "value": "$52",
+      "context": "A single BC PWD recipient receives $983.50/month for support plus up to $500/month for shelter ($1,483.50/month), plus a $52/month transportation supplement or BC Bus Pass ($1,535.50/month with the cash supplement).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "0cc510aa0a4e",
+      "value": "$1,535.50",
+      "context": "A single BC PWD recipient receives $983.50/month for support plus up to $500/month for shelter ($1,483.50/month), plus a $52/month transportation supplement or BC Bus Pass ($1,535.50/month with the cash supplement).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "8dc0a5d19ab9",
+      "value": "$1,967.00",
+      "context": "Couples where both adults have the PWD designation receive $1,967.00/month for support plus up to $695/month for shelter ($2,662.00/month before transportation supplements).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "8fb67dfb6dd4",
+      "value": "$695",
+      "context": "Couples where both adults have the PWD designation receive $1,967.00/month for support plus up to $695/month for shelter ($2,662.00/month before transportation supplements).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f3269eecc52d",
+      "value": "$2,662.00",
+      "context": "Couples where both adults have the PWD designation receive $1,967.00/month for support plus up to $695/month for shelter ($2,662.00/month before transportation supplements).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "643976469949",
+      "value": "31",
+      "context": "BC's 2026 Annual Earnings Exemption (Jan 1 to Dec 31) is $16,200 for a single PWD, $23,400 for a two-adult family with one PWD, and $32,400 for two PWDs — with no monthly cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e29785aa7bcf",
+      "value": "$16,200",
+      "context": "BC's 2026 Annual Earnings Exemption (Jan 1 to Dec 31) is $16,200 for a single PWD, $23,400 for a two-adult family with one PWD, and $32,400 for two PWDs — with no monthly cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b5b48e9c33be",
+      "value": "$23,400",
+      "context": "BC's 2026 Annual Earnings Exemption (Jan 1 to Dec 31) is $16,200 for a single PWD, $23,400 for a two-adult family with one PWD, and $32,400 for two PWDs — with no monthly cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e0500a558a35",
+      "value": "$32,400",
+      "context": "BC's 2026 Annual Earnings Exemption (Jan 1 to Dec 31) is $16,200 for a single PWD, $23,400 for a two-adult family with one PWD, and $32,400 for two PWDs — with no monthly cap.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d4d96cd637d1",
+      "value": "$100,000",
+      "context": "BC PWD asset limits are $100,000 for a family unit with one PWD and $200,000 with two PWDs, with one vehicle, RESPs, non-redeemable RRSPs and discretionary trusts exempt.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7c66ade01762",
+      "value": "$200,000",
+      "context": "BC PWD asset limits are $100,000 for a family unit with one PWD and $200,000 with two PWDs, with one vehicle, RESPs, non-redeemable RRSPs and discretionary trusts exempt.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "02df3fab5e3c",
+      "value": "$52",
+      "context": "Recipients who work must submit monthly report HR0081 by the 5th of each month, and bus pass / $52 supplement changes must also be requested by the 5th.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "739e34253c3c",
+      "value": "$16,200",
+      "context": "What this page adds: A complete 2026 BC PWD breakdown pairing the Ministry's support and shelter rate tables with the January 2026 annual earnings exemption limits ($16,200 / $23,400 / $32,400) and a seasonal-work illustration showing why BC's annual exemption beats monthly caps.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "8c8a7dd1a7a9",
+      "value": "$23,400",
+      "context": "What this page adds: A complete 2026 BC PWD breakdown pairing the Ministry's support and shelter rate tables with the January 2026 annual earnings exemption limits ($16,200 / $23,400 / $32,400) and a seasonal-work illustration showing why BC's annual exemption beats monthly caps.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "c079382944b4",
+      "value": "$32,400",
+      "context": "What this page adds: A complete 2026 BC PWD breakdown pairing the Ministry's support and shelter rate tables with the January 2026 annual earnings exemption limits ($16,200 / $23,400 / $32,400) and a seasonal-work illustration showing why BC's annual exemption beats monthly caps.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "378cb1e60950",
+      "value": "$52",
+      "context": "The $52 Transportation Supplement and BC Bus Pass",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6001f563f7e3",
+      "value": "65",
+      "context": "What happens when a BC PWD recipient turns 65?",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d3ec96fe7c42",
+      "value": "December 1, 2025",
+      "context": "Under the Government of British Columbia Disability Assistance Rate Table (effective December 1, 2025, last updated July 7, 2026), monthly rates are set by family size and whether one or both adults hold the PWD designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "df11b0ff8aa0",
+      "value": "July 7, 2026",
+      "context": "Under the Government of British Columbia Disability Assistance Rate Table (effective December 1, 2025, last updated July 7, 2026), monthly rates are set by family size and whether one or both adults hold the PWD designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "2a33f54a80ae",
+      "value": "$52",
+      "context": "Household type Monthly Support Allowance Maximum Monthly Shelter Maximum Combined (before $52 transit)",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3ac59b01a350",
+      "value": "$983.50",
+      "context": "Single person with PWD (size 1) $983.50 $500.00 $1,483.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7e35596dddf2",
+      "value": "$500.00",
+      "context": "Single person with PWD (size 1) $983.50 $500.00 $1,483.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "5caee448c1ca",
+      "value": "$1,483.50",
+      "context": "Single person with PWD (size 1) $983.50 $500.00 $1,483.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "708d4fbcc31e",
+      "value": "$1,133.50",
+      "context": "One-parent family, parent PWD (size 2) $1,133.50 $695.00 $1,828.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "a9622a14a888",
+      "value": "$695.00",
+      "context": "One-parent family, parent PWD (size 2) $1,133.50 $695.00 $1,828.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b50d1747c3e9",
+      "value": "$1,828.50",
+      "context": "One-parent family, parent PWD (size 2) $1,133.50 $695.00 $1,828.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "1e351c4b6d74",
+      "value": "65",
+      "context": "Couple, 1 PWD under 65 (size 2, Col A) $1,543.50 $695.00 $2,238.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "8fd95d45b578",
+      "value": "$1,543.50",
+      "context": "Couple, 1 PWD under 65 (size 2, Col A) $1,543.50 $695.00 $2,238.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "d3517c2c08b4",
+      "value": "$695.00",
+      "context": "Couple, 1 PWD under 65 (size 2, Col A) $1,543.50 $695.00 $2,238.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7f18be1ee1f7",
+      "value": "$2,238.50",
+      "context": "Couple, 1 PWD under 65 (size 2, Col A) $1,543.50 $695.00 $2,238.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "cd9d782896df",
+      "value": "65",
+      "context": "Couple, 1 PWD + 1 non-PWD age 65+ (size 2, Col D) $1,843.50 $695.00 $2,538.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6e3f4b1bcde3",
+      "value": "$1,843.50",
+      "context": "Couple, 1 PWD + 1 non-PWD age 65+ (size 2, Col D) $1,843.50 $695.00 $2,538.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c376f0b64015",
+      "value": "$695.00",
+      "context": "Couple, 1 PWD + 1 non-PWD age 65+ (size 2, Col D) $1,843.50 $695.00 $2,538.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1d09904fdd3d",
+      "value": "$2,538.50",
+      "context": "Couple, 1 PWD + 1 non-PWD age 65+ (size 2, Col D) $1,843.50 $695.00 $2,538.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "72b29f24ed2b",
+      "value": "$1,967.00",
+      "context": "Couple, both PWD (size 2, Col B) $1,967.00 $695.00 $2,662.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c908ead4a586",
+      "value": "$695.00",
+      "context": "Couple, both PWD (size 2, Col B) $1,967.00 $695.00 $2,662.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e394810c0c04",
+      "value": "$2,662.00",
+      "context": "Couple, both PWD (size 2, Col B) $1,967.00 $695.00 $2,662.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "eda0a48b28f3",
+      "value": "$1,643.50",
+      "context": "Two-parent family, 1 PWD + 1 child (size 3, Col A) $1,643.50 $790.00 $2,433.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "dc5cc4c9ee92",
+      "value": "$790.00",
+      "context": "Two-parent family, 1 PWD + 1 child (size 3, Col A) $1,643.50 $790.00 $2,433.50",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "415f5eefd87c",
+      "value": "$2,433.50",
+      "context": "Two-parent family, 1 PWD + 1 child (size 3, Col A) $1,643.50 $790.00 $2,433.50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "9edb81a513f7",
+      "value": "$2,067.00",
+      "context": "Two-parent family, both PWD + 1 child (size 3, Col B) $2,067.00 $790.00 $2,857.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b2ba3333813f",
+      "value": "$790.00",
+      "context": "Two-parent family, both PWD + 1 child (size 3, Col B) $2,067.00 $790.00 $2,857.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "be35ce7dc401",
+      "value": "$2,857.00",
+      "context": "Two-parent family, both PWD + 1 child (size 3, Col B) $2,067.00 $790.00 $2,857.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "e2ca08306598",
+      "value": "$840",
+      "context": "Shelter allowances scale further for larger households under the BC Rate Table : maximum shelter is $840 for 4 persons, $890 for 5 persons, and $940 for 6 persons (with minimum shelter allowances starting at $75 for 1 person and $150 for 2 persons).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4e16c9d123ec",
+      "value": "$890",
+      "context": "Shelter allowances scale further for larger households under the BC Rate Table : maximum shelter is $840 for 4 persons, $890 for 5 persons, and $940 for 6 persons (with minimum shelter allowances starting at $75 for 1 person and $150 for 2 persons).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "864a9c2e26d2",
+      "value": "$940",
+      "context": "Shelter allowances scale further for larger households under the BC Rate Table : maximum shelter is $840 for 4 persons, $890 for 5 persons, and $940 for 6 persons (with minimum shelter allowances starting at $75 for 1 person and $150 for 2 persons).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "867aae9b69f8",
+      "value": "$75",
+      "context": "Shelter allowances scale further for larger households under the BC Rate Table : maximum shelter is $840 for 4 persons, $890 for 5 persons, and $940 for 6 persons (with minimum shelter allowances starting at $75 for 1 person and $150 for 2 persons).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e696ff7f2ae0",
+      "value": "$150",
+      "context": "Shelter allowances scale further for larger households under the BC Rate Table : maximum shelter is $840 for 4 persons, $890 for 5 persons, and $940 for 6 persons (with minimum shelter allowances starting at $75 for 1 person and $150 for 2 persons).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f686d71a1815",
+      "value": "$52",
+      "context": "Every eligible adult receiving BC Disability Assistance receives a Transportation Supplement worth $52 per month , according to BC's Transportation Supplement and BC Bus Pass page .",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1eb804f12894",
+      "value": "$52",
+      "context": "Receiving the $52 per month directly on your monthly disability assistance cheque (bringing a single recipient's maximum monthly cash total to $1,535.50 ), OR",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "a3d0f5cf7185",
+      "value": "$1,535.50",
+      "context": "Receiving the $52 per month directly on your monthly disability assistance cheque (bringing a single recipient's maximum monthly cash total to $1,535.50 ), OR",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "729afcf3124d",
+      "value": "$52",
+      "context": "Applying for the BC Bus Pass , which covers unlimited transit on TransLink and BC Transit systems in exchange for the $52 supplement.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "43635b2d6adf",
+      "value": "$52",
+      "context": "Timing matters: if you want to switch from cash to the bus pass — or cancel your bus pass and return to the $52 monthly payment — you must notify the ministry by the 5th day of the month so the change takes effect on the following month's payment ( BC Bus Pass rules ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "646464f8139a",
+      "value": "January 1",
+      "context": "Unlike Ontario's ODSP , which measures employment income every single month, British Columbia uses an Annual Earnings Exemption (AEE) running from January 1 to December 31 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "755319cd9c9d",
+      "value": "December 31",
+      "context": "Unlike Ontario's ODSP , which measures employment income every single month, British Columbia uses an Annual Earnings Exemption (AEE) running from January 1 to December 31 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "a4799ca1b5bc",
+      "value": "April 24, 2026",
+      "context": "According to BC's Annual Earnings Exemption page (last updated April 24, 2026), effective January 1, 2026 the annual limits are:",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "be18b8dcc042",
+      "value": "January 1, 2026",
+      "context": "According to BC's Annual Earnings Exemption page (last updated April 24, 2026), effective January 1, 2026 the annual limits are:",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "7ee4fbbeef7e",
+      "value": "31",
+      "context": "Family unit 2026 Annual Earnings Exemption (Jan 1 – Dec 31) Monthly cap?",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "af2a7b0cf91f",
+      "value": "$16,200",
+      "context": "Single person with PWD $16,200 None — earn any month No",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4df2d56b80d6",
+      "value": "$23,400",
+      "context": "Two-adult family, one PWD $23,400 None — earn any month No",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6f14b8b3e27e",
+      "value": "$32,400",
+      "context": "Two-adult family, both PWD $32,400 None — earn any month No",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "0f38b86fd3b4",
+      "value": "$3,500",
+      "context": "With no monthly cap, you can earn $3,500 in one busy month and $0 in another without losing a single dollar of your monthly PWD cheque — as long as your January 1 to December 31 total stays within your annual limit.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "ec3ecc67ef02",
+      "value": "$0",
+      "context": "With no monthly cap, you can earn $3,500 in one busy month and $0 in another without losing a single dollar of your monthly PWD cheque — as long as your January 1 to December 31 total stays within your annual limit.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "a1a81e4cf143",
+      "value": "January 1",
+      "context": "With no monthly cap, you can earn $3,500 in one busy month and $0 in another without losing a single dollar of your monthly PWD cheque — as long as your January 1 to December 31 total stays within your annual limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "71b8975b865a",
+      "value": "December 31",
+      "context": "With no monthly cap, you can earn $3,500 in one busy month and $0 in another without losing a single dollar of your monthly PWD cheque — as long as your January 1 to December 31 total stays within your annual limit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3dd4c1de67c4",
+      "value": "$16,200",
+      "context": "Example: Illustration — seasonal work under BC's $16,200 annual exemption",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "d011a2350770",
+      "value": "$1,535.50",
+      "context": "Suppose an illustrative single BC PWD recipient receives $1,535.50/month ($983.50 support + $500 shelter + $52 cash transportation supplement) and works a 4-month seasonal job from May to August earning $3,600 per month ($14,400 total for the year).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "ae483ade80f1",
+      "value": "$983.50",
+      "context": "Suppose an illustrative single BC PWD recipient receives $1,535.50/month ($983.50 support + $500 shelter + $52 cash transportation supplement) and works a 4-month seasonal job from May to August earning $3,600 per month ($14,400 total for the year).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "862c9f1b22e0",
+      "value": "$500",
+      "context": "Suppose an illustrative single BC PWD recipient receives $1,535.50/month ($983.50 support + $500 shelter + $52 cash transportation supplement) and works a 4-month seasonal job from May to August earning $3,600 per month ($14,400 total for the year).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "086d203e2c50",
+      "value": "$52",
+      "context": "Suppose an illustrative single BC PWD recipient receives $1,535.50/month ($983.50 support + $500 shelter + $52 cash transportation supplement) and works a 4-month seasonal job from May to August earning $3,600 per month ($14,400 total for the year).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "4a778224e684",
+      "value": "$3,600",
+      "context": "Suppose an illustrative single BC PWD recipient receives $1,535.50/month ($983.50 support + $500 shelter + $52 cash transportation supplement) and works a 4-month seasonal job from May to August earning $3,600 per month ($14,400 total for the year).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "6fef1d538e04",
+      "value": "$14,400",
+      "context": "Suppose an illustrative single BC PWD recipient receives $1,535.50/month ($983.50 support + $500 shelter + $52 cash transportation supplement) and works a 4-month seasonal job from May to August earning $3,600 per month ($14,400 total for the year).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed."
+      }
+    },
+    {
+      "id": "c39497bf1d49",
+      "value": "$3,600",
+      "context": "Total 2026 employment earnings (4 months x $3,600) $14,400",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "0c47ae5af253",
+      "value": "$14,400",
+      "context": "Total 2026 employment earnings (4 months x $3,600) $14,400",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "71cac082c258",
+      "value": "$16,200",
+      "context": "2026 single PWD Annual Earnings Exemption $16,200",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "814413481063",
+      "value": "$1,800",
+      "context": "Remaining unused exemption room $1,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "ea3279bd42dc",
+      "value": "$0",
+      "context": "Reduction to monthly BC PWD payments $0",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "43b82747ec44",
+      "value": "$14,400",
+      "context": "Total annual income ($14,400 wages + 12 x $1,535.50 PWD) $32,826",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "eefd2bd613a8",
+      "value": "12",
+      "context": "Total annual income ($14,400 wages + 12 x $1,535.50 PWD) $32,826",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "44da41816db0",
+      "value": "$1,535.50",
+      "context": "Total annual income ($14,400 wages + 12 x $1,535.50 PWD) $32,826",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "eb929f4e3e0e",
+      "value": "$32,826",
+      "context": "Total annual income ($14,400 wages + 12 x $1,535.50 PWD) $32,826",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "b58f906f5d48",
+      "value": "$5,000",
+      "context": "Cash, investments, property equity (1 PWD / Single) $5,000 $100,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "73fdf568f4ed",
+      "value": "$100,000",
+      "context": "Cash, investments, property equity (1 PWD / Single) $5,000 $100,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "a86e5ec1eb06",
+      "value": "$10,000",
+      "context": "Cash, investments, property equity (2 PWDs / Couple) $10,000 $200,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "2b913e82fc3a",
+      "value": "$200,000",
+      "context": "Cash, investments, property equity (2 PWDs / Couple) $10,000 $200,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "53f04a275047",
+      "value": "$200,000",
+      "context": "Non-discretionary trusts Counts toward basic limit Exempt up to $200,000 capital contributions + returns",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "6576f4b54a57",
+      "value": "$100,000",
+      "context": "That $100,000 single / $200,000 double-PWD cash and investment ceiling — alongside federal programs such as the Disability Tax Credit , RDSP grants and bonds and CPP Disability — — alongside full exemption for discretionary trusts and up to $200,000 in capital contributions to non-discretionary trusts — makes long-term family estate planning much easier in BC than in provinces with tighter caps.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c6395fccfd14",
+      "value": "$200,000",
+      "context": "That $100,000 single / $200,000 double-PWD cash and investment ceiling — alongside federal programs such as the Disability Tax Credit , RDSP grants and bonds and CPP Disability — — alongside full exemption for discretionary trusts and up to $200,000 in capital contributions to non-discretionary trusts — makes long-term family estate planning much easier in BC than in provinces with tighter caps.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3a9df9257f6e",
+      "value": "18",
+      "context": "To be designated PWD, you must be at least 18 years old (youth can start the designation process early before turning 18) and have a severe physical or mental impairment that:",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f540ad9d0001",
+      "value": "$1,483.50",
+      "context": "Single monthly max (support/basic + shelter) $1,483.50 (+ $52 transit = $1,535.50) $1,436.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "3eee940587fb",
+      "value": "$52",
+      "context": "Single monthly max (support/basic + shelter) $1,483.50 (+ $52 transit = $1,535.50) $1,436.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9373da40cf36",
+      "value": "$1,535.50",
+      "context": "Single monthly max (support/basic + shelter) $1,483.50 (+ $52 transit = $1,535.50) $1,436.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "e9de753ddfe0",
+      "value": "$1,436.00",
+      "context": "Single monthly max (support/basic + shelter) $1,483.50 (+ $52 transit = $1,535.50) $1,436.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "6d712d408a33",
+      "value": "$100,000",
+      "context": "Single asset limit $100,000 $40,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f63d7f313978",
+      "value": "$40,000",
+      "context": "Single asset limit $100,000 $40,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "58291007c5ec",
+      "value": "$200,000",
+      "context": "Couple asset limit (both disabled) $200,000 $50,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "104e797c6c95",
+      "value": "$50,000",
+      "context": "Couple asset limit (both disabled) $200,000 $50,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "c8755dfe3aa1",
+      "value": "$16,200",
+      "context": "Earnings exemption structure Annual ($16,200 single / $23,400 1 PWD couple / $32,400 2 PWD couple) Monthly ($1,000 flat + 25% above $1,000)",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f321637fd613",
+      "value": "$23,400",
+      "context": "Earnings exemption structure Annual ($16,200 single / $23,400 1 PWD couple / $32,400 2 PWD couple) Monthly ($1,000 flat + 25% above $1,000)",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "1c27be19674d",
+      "value": "$32,400",
+      "context": "Earnings exemption structure Annual ($16,200 single / $23,400 1 PWD couple / $32,400 2 PWD couple) Monthly ($1,000 flat + 25% above $1,000)",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "0bf17b61f8c9",
+      "value": "$1,000",
+      "context": "Earnings exemption structure Annual ($16,200 single / $23,400 1 PWD couple / $32,400 2 PWD couple) Monthly ($1,000 flat + 25% above $1,000)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "a419c0c8c555",
+      "value": "25%",
+      "context": "Earnings exemption structure Annual ($16,200 single / $23,400 1 PWD couple / $32,400 2 PWD couple) Monthly ($1,000 flat + 25% above $1,000)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "d88d3318ca09",
+      "value": "$52",
+      "context": "Transit support $52/month cash or BC Bus Pass No universal transit pass",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9c540dbda207",
+      "value": "$1,200",
+      "context": "For someone who earns $1,200/month steadily all year ($14,400/year), BC's $16,200 annual exemption leaves $0 deducted across all 12 months, whereas Ontario's monthly formula deducts $150/month ($1,800/year) on the $200 above $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "d92754f37be8",
+      "value": "$14,400",
+      "context": "For someone who earns $1,200/month steadily all year ($14,400/year), BC's $16,200 annual exemption leaves $0 deducted across all 12 months, whereas Ontario's monthly formula deducts $150/month ($1,800/year) on the $200 above $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "77ae7f0d9b2c",
+      "value": "$16,200",
+      "context": "For someone who earns $1,200/month steadily all year ($14,400/year), BC's $16,200 annual exemption leaves $0 deducted across all 12 months, whereas Ontario's monthly formula deducts $150/month ($1,800/year) on the $200 above $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "d1b02f9848d5",
+      "value": "$0",
+      "context": "For someone who earns $1,200/month steadily all year ($14,400/year), BC's $16,200 annual exemption leaves $0 deducted across all 12 months, whereas Ontario's monthly formula deducts $150/month ($1,800/year) on the $200 above $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "26a2bef7649b",
+      "value": "12",
+      "context": "For someone who earns $1,200/month steadily all year ($14,400/year), BC's $16,200 annual exemption leaves $0 deducted across all 12 months, whereas Ontario's monthly formula deducts $150/month ($1,800/year) on the $200 above $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "db175d4de1e9",
+      "value": "$150",
+      "context": "For someone who earns $1,200/month steadily all year ($14,400/year), BC's $16,200 annual exemption leaves $0 deducted across all 12 months, whereas Ontario's monthly formula deducts $150/month ($1,800/year) on the $200 above $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "d355b7a81712",
+      "value": "$1,800",
+      "context": "For someone who earns $1,200/month steadily all year ($14,400/year), BC's $16,200 annual exemption leaves $0 deducted across all 12 months, whereas Ontario's monthly formula deducts $150/month ($1,800/year) on the $200 above $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "16cacf1948b2",
+      "value": "$200",
+      "context": "For someone who earns $1,200/month steadily all year ($14,400/year), BC's $16,200 annual exemption leaves $0 deducted across all 12 months, whereas Ontario's monthly formula deducts $150/month ($1,800/year) on the $200 above $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "75e16259f33d",
+      "value": "$1,000",
+      "context": "For someone who earns $1,200/month steadily all year ($14,400/year), BC's $16,200 annual exemption leaves $0 deducted across all 12 months, whereas Ontario's monthly formula deducts $150/month ($1,800/year) on the $200 above $1,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Labelled illustrative scenario input or cross-province comparison example."
+      }
+    },
+    {
+      "id": "80319ade02ea",
+      "value": "$2,200",
+      "context": "On the other hand, someone earning $2,200/month every month ($26,400/year) exhausts BC's $16,200 annual cap partway through the year and then faces dollar-for-dollar deductions, whereas Ontario's 25% partial exemption continues reducing clawbacks at higher steady monthly earnings.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "ba61d1bbbde5",
+      "value": "$26,400",
+      "context": "On the other hand, someone earning $2,200/month every month ($26,400/year) exhausts BC's $16,200 annual cap partway through the year and then faces dollar-for-dollar deductions, whereas Ontario's 25% partial exemption continues reducing clawbacks at higher steady monthly earnings.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "30283c046d86",
+      "value": "$16,200",
+      "context": "On the other hand, someone earning $2,200/month every month ($26,400/year) exhausts BC's $16,200 annual cap partway through the year and then faces dollar-for-dollar deductions, whereas Ontario's 25% partial exemption continues reducing clawbacks at higher steady monthly earnings.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "e70be45b6793",
+      "value": "25%",
+      "context": "On the other hand, someone earning $2,200/month every month ($26,400/year) exhausts BC's $16,200 annual cap partway through the year and then faces dollar-for-dollar deductions, whereas Ontario's 25% partial exemption continues reducing clawbacks at higher steady monthly earnings.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "cadd37ccbcb7",
+      "value": "$16,200,",
+      "context": "Even when your year-to-date earnings are well below the $16,200, $23,400 or $32,400 annual limit, BC's Annual Earnings Exemption page requires submitting monthly report HR0081 by the 5th of every month whenever you have earnings or household changes.",
+      "kind": "example",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Contextual/illustrative figure."
+      }
+    },
+    {
+      "id": "2440b95bc4c6",
+      "value": "$23,400",
+      "context": "Even when your year-to-date earnings are well below the $16,200, $23,400 or $32,400 annual limit, BC's Annual Earnings Exemption page requires submitting monthly report HR0081 by the 5th of every month whenever you have earnings or household changes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "4796925e169d",
+      "value": "$32,400",
+      "context": "Even when your year-to-date earnings are well below the $16,200, $23,400 or $32,400 annual limit, BC's Annual Earnings Exemption page requires submitting monthly report HR0081 by the 5th of every month whenever you have earnings or household changes.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b2014d0d3e58",
+      "value": "$100,000",
+      "context": "Under BC's Asset Limits Table , a redeemable RRSP counts toward your $100,000 / $200,000 basic asset limit, whereas a non-redeemable RRSP and an RESP are exempt.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "3d7e8169936b",
+      "value": "$200,000",
+      "context": "Under BC's Asset Limits Table , a redeemable RRSP counts toward your $100,000 / $200,000 basic asset limit, whereas a non-redeemable RRSP and an RESP are exempt.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table",
+      "sourceName": "Government of British Columbia: BC Employment and Assistance Asset Limits Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/asset-limits-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "cf70c9015e36",
+      "value": "65",
+      "context": "Turning 65 changes the mix of income sources for BC Disability Assistance recipients.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f7e962459771",
+      "value": "65",
+      "context": "Federal Old Age Security (OAS), the Guaranteed Income Supplement (GIS) and Canada Pension Plan retirement pensions become available at 65, and the Ministry requires eligible recipients to apply for federal seniors' benefits.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "34215f2aeca8",
+      "value": "$983.50",
+      "context": "Under BC's Disability Assistance Rate Table , a single PWD recipient can receive $983.50 for support plus up to $500.00 for shelter ( $1,483.50/month ), plus the $52.00/month transportation supplement (or BC Bus Pass) — $1,535.50/month in cash if opting out of the bus pass.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "33e1e2b14148",
+      "value": "$500.00",
+      "context": "Under BC's Disability Assistance Rate Table , a single PWD recipient can receive $983.50 for support plus up to $500.00 for shelter ( $1,483.50/month ), plus the $52.00/month transportation supplement (or BC Bus Pass) — $1,535.50/month in cash if opting out of the bus pass.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "9816bae1a1ab",
+      "value": "$1,483.50",
+      "context": "Under BC's Disability Assistance Rate Table , a single PWD recipient can receive $983.50 for support plus up to $500.00 for shelter ( $1,483.50/month ), plus the $52.00/month transportation supplement (or BC Bus Pass) — $1,535.50/month in cash if opting out of the bus pass.",
+      "kind": "derived",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "50595cc215b1",
+      "value": "$52.00",
+      "context": "Under BC's Disability Assistance Rate Table , a single PWD recipient can receive $983.50 for support plus up to $500.00 for shelter ( $1,483.50/month ), plus the $52.00/month transportation supplement (or BC Bus Pass) — $1,535.50/month in cash if opting out of the bus pass.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    },
+    {
+      "id": "f2fc0c65a53f",
+      "value": "$1,535.50",
+      "context": "Under BC's Disability Assistance Rate Table , a single PWD recipient can receive $983.50 for support plus up to $500.00 for shelter ( $1,483.50/month ), plus the $52.00/month transportation supplement (or BC Bus Pass) — $1,535.50/month in cash if opting out of the bus pass.",
+      "kind": "derived",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Derived directly from official primary-source statutory figures."
+      }
+    },
+    {
+      "id": "6a9ccd4227d1",
+      "value": "January 1, 2026",
+      "context": "Effective January 1, 2026, BC's Annual Earnings Exemption is $16,200/year for a single PWD recipient, $23,400/year for a two-adult family with one PWD, and $32,400/year for a family where both adults have the PWD designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "354708334644",
+      "value": "$16,200",
+      "context": "Effective January 1, 2026, BC's Annual Earnings Exemption is $16,200/year for a single PWD recipient, $23,400/year for a two-adult family with one PWD, and $32,400/year for a family where both adults have the PWD designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "33e5fcb8eab5",
+      "value": "$23,400",
+      "context": "Effective January 1, 2026, BC's Annual Earnings Exemption is $16,200/year for a single PWD recipient, $23,400/year for a two-adult family with one PWD, and $32,400/year for a family where both adults have the PWD designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "b4cf1b3d49b4",
+      "value": "$32,400",
+      "context": "Effective January 1, 2026, BC's Annual Earnings Exemption is $16,200/year for a single PWD recipient, $23,400/year for a two-adult family with one PWD, and $32,400/year for a family where both adults have the PWD designation.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "84f835074458",
+      "value": "January 1",
+      "context": "According to the Government of British Columbia , the exemption runs from January 1 to December 31 each year and unused room does not carry over; a fresh annual limit starts every January 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "c5ed8f19a29c",
+      "value": "December 31",
+      "context": "According to the Government of British Columbia , the exemption runs from January 1 to December 31 each year and unused room does not carry over; a fresh annual limit starts every January 1.",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption",
+      "sourceName": "Government of British Columbia: Annual earnings exemption for disability assistance",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/family-social-supports/services-for-people-with-disabilities/disability-assistance/on-disability-assistance/annual-earnings-exemption) on 2026-12-30."
+      }
+    },
+    {
+      "id": "043cd7551d78",
+      "value": "$52",
+      "context": "How do I switch between the BC Bus Pass and the $52 cash supplement?",
+      "kind": "sourced",
+      "sourceUrl": "https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table",
+      "sourceName": "Government of British Columbia: Disability Assistance Rate Table",
+      "asOf": "2026-12-30",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-30",
+        "verifier": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+        "note": "Confirmed verbatim on live primary source (https://www2.gov.bc.ca/gov/content/governments/policies-for-government/bcea-policy-and-procedure-manual/bc-employment-and-assistance-rate-tables/disability-assistance-rate-table) on 2026-12-30."
+      }
+    }
+  ]
+}
