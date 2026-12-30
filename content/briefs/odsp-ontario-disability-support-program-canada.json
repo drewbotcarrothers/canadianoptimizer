@@ -1,0 +1,40 @@
+{
+  "slug": "odsp-ontario-disability-support-program-canada",
+  "title": "ODSP in Ontario: Monthly Rates, Asset Limits & Work Rules",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "disability",
+  "targetQuery": "odsp rates asset limits working rules ontario",
+  "secondaryQueries": [
+    "odsp maximum monthly amount single 2026",
+    "odsp 1000 earnings exemption calculation",
+    "odsp asset limit 40000 50000",
+    "odsp basic needs shelter allowance"
+  ],
+  "infoGain": "A complete household-by-household table combining ODSP Policy Directives 6.1 and 6.2 (including the $2,416 double-disabled couple cap) plus a worked $1,800/month part-time paycheque illustration showing how the $1,000 flat exemption and 25% partial exemption leave you ahead.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-30",
+  "videoAngle": "ODSP rates, asset limits and how the $1,000 monthly earnings exemption works.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+      "on": "2026-12-30",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the official source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+      "on": "2026-12-30",
+      "note": "No invented quotes, personal experience, narrator self-introduction, or CPA/CFP review claims; all worked examples are labelled as illustrations and arithmetic is independently verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

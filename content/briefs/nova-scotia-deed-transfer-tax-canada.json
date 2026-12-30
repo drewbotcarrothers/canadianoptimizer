@@ -1,0 +1,40 @@
+{
+  "slug": "nova-scotia-deed-transfer-tax-canada",
+  "title": "Nova Scotia Deed Transfer Tax: Municipal & 10% Non-Resident",
+  "family": "core",
+  "category": "real-estate",
+  "subcategory": "closing-costs-transfer-tax",
+  "targetQuery": "nova scotia deed transfer tax rates non resident",
+  "secondaryQueries": [
+    "halifax deed transfer tax 1.5 percent",
+    "nova scotia non resident deed transfer tax 10 percent",
+    "nova scotia deed transfer tax changes 2026",
+    "nova scotia deed transfer tax municipalities"
+  ],
+  "infoGain": "Combines Service Nova Scotia's July 2026 municipal rate table with the August 7, 2026 provincial non-resident tax rule updates (10% rate, 1-year proof-of-residency window, 2-year refund window and willed-property exemption) plus resident vs non-resident worked examples.",
+  "ebook": "tax-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-30",
+  "videoAngle": "Nova Scotia Deed Transfer Tax: 1.5% in Halifax vs the 10% non-resident tax and August 2026 updates.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+      "on": "2026-12-30",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the official source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+      "on": "2026-12-30",
+      "note": "No invented quotes, personal experience, narrator self-introduction, or CPA/CFP review claims; all worked examples are labelled as illustrations and arithmetic is independently verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

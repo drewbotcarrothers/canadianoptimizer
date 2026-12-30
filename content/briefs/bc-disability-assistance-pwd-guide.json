@@ -1,0 +1,40 @@
+{
+  "slug": "bc-disability-assistance-pwd-guide",
+  "title": "BC Disability Assistance (PWD): 2026 Rates, Assets & Work",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "disability",
+  "targetQuery": "bc disability assistance pwd rates earnings exemption",
+  "secondaryQueries": [
+    "bc pwd monthly rate 2026",
+    "bc disability annual earnings exemption 16200",
+    "bc pwd asset limit 100000",
+    "bc disability bus pass 52"
+  ],
+  "infoGain": "A complete 2026 BC PWD breakdown pairing the Ministry's support and shelter rate tables with the January 2026 annual earnings exemption limits ($16,200 / $23,400 / $32,400) and a seasonal-work illustration showing why BC's annual exemption beats monthly caps.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-30",
+  "videoAngle": "BC PWD rates, the $16,200 annual earnings exemption and $100,000 asset limit explained.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+      "on": "2026-12-30",
+      "note": "Opening paragraph and each question H2/FAQ open with a direct answer naming the official source and rule or figure."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh source checker 2026-12-30 (independent fresh-fetch pass)",
+      "on": "2026-12-30",
+      "note": "No invented quotes, personal experience, narrator self-introduction, or CPA/CFP review claims; all worked examples are labelled as illustrations and arithmetic is independently verified."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

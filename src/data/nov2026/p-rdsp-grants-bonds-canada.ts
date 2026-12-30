@@ -202,6 +202,14 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/disability-tax-credit-canada-guide/">Disability tax credit: the T2201 approval, refusals and what it opens</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/rdsp-withdrawals-10-year-rule-canada/">RDSP withdrawals and the 10-year rule</a></li>
+        <li><a href="/blog/dtc-retroactive-adjustment-canada/">Claiming the Disability Tax Credit retroactively</a></li>
+        <li><a href="/blog/odsp-ontario-disability-support-program-canada/">Ontario Disability Support Program (ODSP)</a></li>
+        <li><a href="/blog/bc-disability-assistance-pwd-guide/">BC Disability Assistance (PWD)</a></li>
+    </ul>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

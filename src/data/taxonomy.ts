@@ -699,8 +699,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the national guide to land transfer tax and closing costs, which compares the provinces. Province pages are added where each province's own rules and numbers justify a separate page, each with a worked example from the province's own rates.",
       "Budget closing costs before you make an offer; the first-time buyers hub shows where they fit in the order of operations.",
     ],
-    decisions: ["How much land transfer tax will I pay?", "How much is Ontario and Toronto land transfer tax?", "What does BC's property transfer tax cost, and what exemptions apply?", "How is the welcome tax in Quebec calculated?", "Do I qualify for a first-time buyer rebate?", "Does my city add its own tax?", "What other closing costs should I budget?"],
-    startHere: ["land-transfer-tax-closing-costs-canada", "land-transfer-tax-ontario", "property-transfer-tax-bc", "welcome-tax-quebec"],
+    decisions: ["How much land transfer tax will I pay?", "How much is Ontario and Toronto land transfer tax?", "What does BC's property transfer tax cost, and what exemptions apply?", "How is the welcome tax in Quebec calculated?", "Do I qualify for a first-time buyer rebate?", "Does my city add its own tax?", "What other closing costs should I budget?", "What Land Titles fees do home buyers pay in Alberta?", "How is Manitoba Land Transfer Tax calculated?", "What are Nova Scotia's municipal and 10% non-resident Deed Transfer Tax rates?", "How much are Saskatchewan ISC title transfer and mortgage fees?", "How does New Brunswick's 1% Real Property Transfer Tax work?"],
+    startHere: ["land-transfer-tax-closing-costs-canada", "land-transfer-tax-ontario", "property-transfer-tax-bc", "welcome-tax-quebec", "alberta-land-title-registration-fees-canada", "manitoba-land-transfer-tax-canada", "nova-scotia-deed-transfer-tax-canada", "saskatchewan-land-titles-transfer-fees-canada", "new-brunswick-real-property-transfer-tax-canada"],
   },
   "real-estate/landlords-rental": {
     intro: [
@@ -1053,8 +1053,8 @@ export const HUB_CONTENT: Record<string, HubContent> = {
       "Start with the disability tax credit guide, which explains Form T2201 and transfers, then the Canada Disability Benefit guide. Eligibility rules and amounts link to Canada.ca for the period named.",
       "Disability insurance through work or privately is covered in the Insurance hub for disability and critical illness.",
     ],
-    decisions: ["How do CPP disability, the disability tax credit and long-term disability differ?", "Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Who qualifies for the CPP disability benefit, and how much is it?", "How much RDSP grant and bond can I get?"],
-    startHere: ["cpp-disability-vs-dtc-vs-ltd", "cpp-disability-benefit-canada", "disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada"],
+    decisions: ["How do CPP disability, the disability tax credit and long-term disability differ?", "Do I qualify for the disability tax credit?", "How do I complete Form T2201?", "Am I eligible for the Canada Disability Benefit?", "Who qualifies for the CPP disability benefit, and how much is it?", "How much RDSP grant and bond can I get?", "How do RDSP withdrawals and the 10-year rule work?", "How far back can I claim the Disability Tax Credit retroactively?", "What is the CPP Post-Retirement Disability Benefit?", "How much does ODSP pay and how does the $1,000 earnings exemption work?", "What are BC Disability Assistance (PWD) rates and annual earnings exemptions?"],
+    startHere: ["cpp-disability-vs-dtc-vs-ltd", "cpp-disability-benefit-canada", "disability-tax-credit-canada-guide", "canada-disability-benefit-guide", "rdsp-grants-bonds-canada", "rdsp-withdrawals-10-year-rule-canada", "dtc-retroactive-adjustment-canada", "cpp-post-retirement-disability-benefit-canada", "odsp-ontario-disability-support-program-canada", "bc-disability-assistance-pwd-guide"],
   },
   "government-benefits/employment-insurance": {
     intro: [

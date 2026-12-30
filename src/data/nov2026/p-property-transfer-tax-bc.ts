@@ -164,6 +164,13 @@ const content = `<div class="container">
         <li><a href="/blog/home-buyers-plan-hbp-guide/">Home Buyers' Plan guide</a></li>
     </ul>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/alberta-land-title-registration-fees-canada/">Alberta Land Title registration fees</a></li>
+        <li><a href="/blog/manitoba-land-transfer-tax-canada/">Manitoba Land Transfer Tax</a></li>
+        <li><a href="/blog/saskatchewan-land-titles-transfer-fees-canada/">Saskatchewan Land Titles transfer fees</a></li>
+    </ul>
+
     ${batchFooter(D, 'Real Estate', disclaimer)}
 
 </div>`;

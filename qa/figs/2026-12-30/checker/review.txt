@@ -1,0 +1,14 @@
+Independent Source Check Report — Batch 2026-12-30
+Verifier: fresh source checker 2026-12-30 (independent fresh-fetch pass)
+Unique primary-source URLs fetched fresh: 34 (all HTTP 200)
+
+rdsp-withdrawals-10-year-rule-canada: PASS | sourced=65 derived=3 example=38
+dtc-retroactive-adjustment-canada: PASS | sourced=27 derived=0 example=9
+cpp-post-retirement-disability-benefit-canada: PASS | sourced=70 derived=2 example=16
+odsp-ontario-disability-support-program-canada: PASS | sourced=114 derived=10 example=18
+bc-disability-assistance-pwd-guide: PASS | sourced=93 derived=29 example=25
+alberta-land-title-registration-fees-canada: PASS | sourced=95 derived=11 example=77
+manitoba-land-transfer-tax-canada: PASS | sourced=86 derived=39 example=62
+nova-scotia-deed-transfer-tax-canada: PASS | sourced=60 derived=3 example=43
+saskatchewan-land-titles-transfer-fees-canada: PASS | sourced=151 derived=15 example=93
+new-brunswick-real-property-transfer-tax-canada: PASS | sourced=39 derived=4 example=50

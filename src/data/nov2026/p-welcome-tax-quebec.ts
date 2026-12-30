@@ -168,6 +168,13 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/quebec-abatement-canada/">Quebec abatement: why Quebec residents pay less federal tax</a> &middot; <a href="/blog/land-transfer-tax-ontario/">Ontario land transfer tax</a> &middot; <a href="/blog/property-transfer-tax-bc/">BC property transfer tax</a> &middot; <a href="/blog/basic-personal-amount-canada/">Basic personal amount, which is not this transfer duty</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/nova-scotia-deed-transfer-tax-canada/">Nova Scotia Deed Transfer Tax</a></li>
+        <li><a href="/blog/new-brunswick-real-property-transfer-tax-canada/">New Brunswick Real Property Transfer Tax</a></li>
+        <li><a href="/blog/alberta-land-title-registration-fees-canada/">Alberta Land Title registration fees</a></li>
+    </ul>
+
     ${batchFooter(D, 'Real Estate', disclaimer)}
 
 </div>`;
