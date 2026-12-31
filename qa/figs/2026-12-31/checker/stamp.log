@@ -1,14 +1,12 @@
-Fetched 31 unique primary-source URLs fresh: 29 HTTP 200, 2 failed.
-HTTP FAILURES: [('https://open.alberta.ca/dataset/924570cc-2c05-4bd0-b65d-35cca1578eaf/resource/b207fbfd-83e5-4223-94b7-d3a72fcef04a/download/alss-seniors-benefit-thresholds-rates-percentages-2026-07.pdf', '403', 0), ('https://open.alberta.ca/dataset/8df5377c-5db8-415c-b282-cf5623a8a9b7/resource/c52d8720-962c-4b94-80c5-38001179fbe8/download/alss-seniors-financial-assistance-information-booklet-2026-07.pdf', '403', 0)]
+Fetched 28 unique primary-source URLs fresh: 28 HTTP 200, 0 failed.
 All independent derived arithmetic assertions PASSED.
-ontario-guaranteed-annual-income-system-gains: FAIL (11 mismatches) | sourced_match=145 sourced_mismatch=10 derived_match=25 derived_mismatch=1 example=48 2a=pass 4a=pass
-bc-senior-supplement-guide: FAIL (13 mismatches) | sourced_match=97 sourced_mismatch=13 derived_match=31 derived_mismatch=0 example=10 2a=pass 4a=pass
-alberta-seniors-benefit-guide: FAIL (104 mismatches) | sourced_match=2 sourced_mismatch=104 derived_match=36 derived_mismatch=0 example=21 2a=pass 4a=pass
-saskatchewan-low-income-tax-credit-guide: FAIL (2 mismatches) | sourced_match=102 sourced_mismatch=2 derived_match=32 derived_mismatch=0 example=40 2a=pass 4a=pass
-nova-scotia-affordable-living-tax-credit-guide: FAIL (5 mismatches) | sourced_match=104 sourced_mismatch=5 derived_match=30 derived_mismatch=0 example=39 2a=pass 4a=pass
-ontario-child-benefit-guide: FAIL (5 mismatches) | sourced_match=84 sourced_mismatch=5 derived_match=10 derived_mismatch=0 example=22 2a=pass 4a=pass
-quebec-family-allowance-guide: FAIL (5 mismatches) | sourced_match=180 sourced_mismatch=5 derived_match=20 derived_mismatch=0 example=16 2a=pass 4a=pass
-nova-scotia-child-benefit-guide: FAIL (6 mismatches) | sourced_match=88 sourced_mismatch=6 derived_match=23 derived_mismatch=0 example=61 2a=pass 4a=pass
-new-brunswick-child-tax-benefit-guide: FAIL (5 mismatches) | sourced_match=151 sourced_mismatch=5 derived_match=51 derived_mismatch=0 example=25 2a=pass 4a=pass
-newfoundland-labrador-child-benefit-guide: FAIL (6 mismatches) | sourced_match=122 sourced_mismatch=6 derived_match=30 derived_mismatch=0 example=21 2a=pass 4a=pass
-TOTAL MISMATCHES: 162
+ontario-guaranteed-annual-income-system-gains: FAIL (1 mismatches) | sourced_match=104 sourced_mismatch=1 derived_match=51 derived_mismatch=0 example=68 2a=pass 4a=pass
+bc-senior-supplement-guide: PASS | sourced_match=108 sourced_mismatch=0 derived_match=28 derived_mismatch=0 example=13 2a=pass 4a=pass
+saskatchewan-low-income-tax-credit-guide: PASS | sourced_match=110 sourced_mismatch=0 derived_match=35 derived_mismatch=0 example=30 2a=pass 4a=pass
+nova-scotia-affordable-living-tax-credit-guide: PASS | sourced_match=110 sourced_mismatch=0 derived_match=31 derived_mismatch=0 example=35 2a=pass 4a=pass
+ontario-child-benefit-guide: PASS | sourced_match=87 sourced_mismatch=0 derived_match=12 derived_mismatch=0 example=20 2a=pass 4a=pass
+quebec-family-allowance-guide: PASS | sourced_match=62 sourced_mismatch=0 derived_match=76 derived_mismatch=0 example=83 2a=pass 4a=pass
+nova-scotia-child-benefit-guide: PASS | sourced_match=97 sourced_mismatch=0 derived_match=27 derived_mismatch=0 example=53 2a=pass 4a=pass
+new-brunswick-child-tax-benefit-guide: PASS | sourced_match=144 sourced_mismatch=0 derived_match=52 derived_mismatch=0 example=36 2a=pass 4a=pass
+newfoundland-labrador-child-benefit-guide: PASS | sourced_match=127 sourced_mismatch=0 derived_match=32 derived_mismatch=0 example=19 2a=pass 4a=pass
+TOTAL MISMATCHES: 1

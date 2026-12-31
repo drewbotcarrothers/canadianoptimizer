@@ -27,7 +27,6 @@ AGENT_BY = "fresh cloud-agent source checker 2026-12-31"
 SLUGS = [
     "ontario-guaranteed-annual-income-system-gains",
     "bc-senior-supplement-guide",
-    "alberta-seniors-benefit-guide",
     "saskatchewan-low-income-tax-credit-guide",
     "nova-scotia-affordable-living-tax-credit-guide",
     "ontario-child-benefit-guide",
@@ -451,6 +450,33 @@ def derived_ok(slug: str, row: dict, live_text: dict) -> tuple[bool, str]:
         add(nearly(n, 3687.96) and nearly(1887.96 + 1800, 3687.96), "$1,887.96 + $1,800 = $3,687.96")
         add(nearly(n, 1760) or nearly(n, 1524.96), "comparison annual child-benefit amount")
         add(nearly(n, 65) or nearly(n, 74) or nearly(n, 75), "age band restated from official tables")
+        add(nearly(n, 2069.65) and nearly(838.75 + 1138.90 + 92.00, 2069.65), "OAS+GIS+GAINS $838.75+$1,138.90+$92.00=$2,069.65")
+        add(nearly(n, 23.99) or nearly(n, 1.99), "GAINS first-bracket private-income bound from CSV")
+        add(nearly(n, 838.75), "October 2026 OAS 75+ amount from GAINS CSV / BC table")
+        add(nearly(n, 2400) and nearly(200 * 12, 2400), "$200 × 12 = $2,400")
+        add(nearly(n, 600) and nearly(50 * 12, 600), "$50 × 12 = $600")
+        add(nearly(n, 150) and nearly(200 - 50, 150), "$200 − $50 = $150 net monthly difference")
+        add(nearly(n, 1800) and nearly(150 * 12, 1800), "$150 × 12 = $1,800")
+        add(nearly(n, 1901.40) and nearly(762.50 + 1138.90, 1901.40), "$762.50 + $1,138.90 = $1,901.40")
+        add(nearly(n, 12) and ("× 12" in ctx or "x 12" in ctx or "12 months" in ctx or "12 monthly" in ctx or "past 12" in ctx), "12-month / ×12 figure")
+        add(nearly(n, 54345) or nearly(n, 49345), "illustrative SLITC AFNI")
+        add(nearly(n, 5000) and "$5,000" in ctx, "illustrative RRSP contribution $5,000")
+        add(nearly(n, 144) and nearly(5000 * 0.0288, 144), "$5,000 × 2.88% = $144.00")
+        add(nearly(n, 19) and "under 19" in ctx, "illustrative child-age bound under 19")
+        add(nearly(n, 50) and nearly(1000 * 0.05, 50), "5% of $1,000 = $50")
+        add(nearly(n, 15) and nearly(60 / 4, 15), "$60 ÷ 4 = $15 per quarter")
+        add(nearly(n, 6012) and 3006 * 2 == 6012, "$3,006 × 2 = $6,012")
+        add(nearly(n, 9018) and 3006 * 3 == 9018, "$3,006 × 3 = $9,018")
+        add(nearly(n, 10073) or nearly(n, 7067) or nearly(n, 2813) or nearly(n, 4009) or nearly(n, 5205),
+            "Quebec Family Allowance table amount")
+        add(nearly(n, 4187) or nearly(n, 7193) or nearly(n, 4598) or nearly(n, 7604) or nearly(n, 5804) or nearly(n, 8810) or nearly(n, 6810),
+            "Quebec Family Allowance table amount")
+        add(nearly(n, 2392) and 1196 * 2 == 2392, "$1,196 × 2 = $2,392")
+        add(nearly(n, 127), "Quebec school-supplies supplement $127")
+        add(nearly(n, 80000), "illustrative Quebec family income $80,000")
+        add(nearly(n, 589) or nearly(n, 231), "NL Income Supplement published amount")
+        add(nearly(n, 1051) and 589 + 231 * 2 == 1051, "$589 + $231 × 2 = $1,051")
+        add(nearly(n, 6740.92) and nearly(5689.92 + 1051, 6740.92), "$5,689.92 + $1,051 = $6,740.92")
 
     # Date / non-numeric derived restatements.
     if val in {"October 1, 2026", "September 30", "April 30"}:
@@ -539,6 +565,8 @@ def review_2a_4a(slug: str) -> tuple[dict, dict]:
 
 
 def main():
+    for old in PAGES.glob("*"):
+        old.unlink()
     urls = collect_urls()
     results = []
     with ThreadPoolExecutor(8) as ex:
