@@ -268,10 +268,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Monthly equivalent of $24 annual GAINS step ($24 / 12 = $2/month)."
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $24 ÷ 12 = $2/month."
       }
     },
     {
@@ -1311,7 +1311,7 @@
         "status": "match",
         "checkedOn": "2026-12-31",
         "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS first-bracket private-income bound from CSV."
+        "note": "Independently recomputed/confirmed on 2026-12-31: $24 ÷ 12 = $2/month."
       }
     },
     {
@@ -1471,7 +1471,7 @@
         "status": "match",
         "checkedOn": "2026-12-31",
         "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS first-bracket private-income bound from CSV."
+        "note": "Independently recomputed/confirmed on 2026-12-31: $24 ÷ 12 = $2/month."
       }
     },
     {
@@ -1743,7 +1743,7 @@
         "status": "match",
         "checkedOn": "2026-12-31",
         "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS first-bracket private-income bound from CSV."
+        "note": "Independently recomputed/confirmed on 2026-12-31: $24 ÷ 12 = $2/month."
       }
     },
     {

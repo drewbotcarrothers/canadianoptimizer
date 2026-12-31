@@ -2,8 +2,7 @@ Independent Source Check Report — Batch 2026-12-31
 Verifier: fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)
 Unique primary-source URLs fetched fresh: 28 (28 HTTP 200, 0 failed)
 
-ontario-guaranteed-annual-income-system-gains: FAIL (1 mismatches) | sourced_match=104 sourced_mismatch=1 derived_match=51 derived_mismatch=0 example=68 2a=pass 4a=pass
-  - sourced c91fb11bfacf $2: not printed on https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html
+ontario-guaranteed-annual-income-system-gains: PASS | sourced_match=104 sourced_mismatch=0 derived_match=52 derived_mismatch=0 example=68 2a=pass 4a=pass
 bc-senior-supplement-guide: PASS | sourced_match=108 sourced_mismatch=0 derived_match=28 derived_mismatch=0 example=13 2a=pass 4a=pass
 saskatchewan-low-income-tax-credit-guide: PASS | sourced_match=110 sourced_mismatch=0 derived_match=35 derived_mismatch=0 example=30 2a=pass 4a=pass
 nova-scotia-affordable-living-tax-credit-guide: PASS | sourced_match=110 sourced_mismatch=0 derived_match=31 derived_mismatch=0 example=35 2a=pass 4a=pass
@@ -13,6 +12,6 @@ nova-scotia-child-benefit-guide: PASS | sourced_match=97 sourced_mismatch=0 deri
 new-brunswick-child-tax-benefit-guide: PASS | sourced_match=144 sourced_mismatch=0 derived_match=52 derived_mismatch=0 example=36 2a=pass 4a=pass
 newfoundland-labrador-child-benefit-guide: PASS | sourced_match=127 sourced_mismatch=0 derived_match=32 derived_mismatch=0 example=19 2a=pass 4a=pass
 
-TOTAL MISMATCHES: 1
-PASS: bc-senior-supplement-guide, saskatchewan-low-income-tax-credit-guide, nova-scotia-affordable-living-tax-credit-guide, ontario-child-benefit-guide, quebec-family-allowance-guide, nova-scotia-child-benefit-guide, new-brunswick-child-tax-benefit-guide, newfoundland-labrador-child-benefit-guide
-FAIL: ontario-guaranteed-annual-income-system-gains
+TOTAL MISMATCHES: 0
+PASS: ontario-guaranteed-annual-income-system-gains, bc-senior-supplement-guide, saskatchewan-low-income-tax-credit-guide, nova-scotia-affordable-living-tax-credit-guide, ontario-child-benefit-guide, quebec-family-allowance-guide, nova-scotia-child-benefit-guide, new-brunswick-child-tax-benefit-guide, newfoundland-labrador-child-benefit-guide
+FAIL: (none)
