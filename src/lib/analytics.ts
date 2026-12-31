@@ -78,6 +78,81 @@ export function trackAffiliateClick(params: {
   });
 }
 
+export function incomeBand(income: number): string {
+  if (income < 50_000) return 'under_50k';
+  if (income < 75_000) return '50k_75k';
+  if (income < 100_000) return '75k_100k';
+  if (income < 150_000) return '100k_150k';
+  if (income < 200_000) return '150k_200k';
+  return '200k_plus';
+}
+
+export function trackHomeCalculatorInteract(params: {
+  control: 'province' | 'income_input' | 'income_preset' | 'rrsp_toggle';
+  province: string;
+  income: number;
+  rrsp?: number;
+}): void {
+  trackEvent('home_calculator_interact', {
+    control: params.control,
+    province: params.province,
+    income_band: incomeBand(params.income),
+    rrsp_amount: params.rrsp,
+    page_path: currentPagePath(),
+  });
+}
+
+export function trackHomeTabSwitch(params: {
+  tab_group: 'goal_router' | 'editorial_hub' | 'ebook_spotlight';
+  tab_name: string;
+  province?: string;
+}): void {
+  trackEvent('home_tab_switch', {
+    tab_group: params.tab_group,
+    tab_name: params.tab_name,
+    province: params.province,
+    page_path: currentPagePath(),
+  });
+}
+
+export function trackHomeSectionClick(params: {
+  section: string;
+  label: string;
+  target_url: string;
+  province?: string;
+}): void {
+  trackEvent('home_section_click', {
+    section: params.section,
+    label: clipParam(params.label, 80),
+    target_url: clipParam(params.target_url, 120),
+    province: params.province,
+    page_path: currentPagePath(),
+  });
+}
+
+export function trackScrollMilestone(params: {
+  percent_scrolled: 25 | 50 | 75 | 90;
+  page_path?: string;
+}): void {
+  trackEvent('scroll_milestone', {
+    percent_scrolled: params.percent_scrolled,
+    page_path: params.page_path ?? currentPagePath(),
+  });
+}
+
+export function trackSiteSearchSelect(params: {
+  search_term: string;
+  result_type: string;
+  result_url: string;
+}): void {
+  trackEvent('site_search_select', {
+    search_term: clipParam(params.search_term, 60),
+    result_type: params.result_type,
+    result_url: clipParam(params.result_url, 120),
+    page_path: currentPagePath(),
+  });
+}
+
 export function isStripeCheckoutUrl(href: string): boolean {
   try {
     const base = typeof window !== 'undefined' ? window.location.href : 'https://canadianoptimizer.com';

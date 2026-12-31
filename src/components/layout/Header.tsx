@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { SearchIndexItem } from '@/app/search-index.json/route';
+import { trackSiteSearchSelect } from '@/lib/analytics';
 
 const NAV_LINKS = [
   { name: 'Calculators', href: '/calculators/' },
@@ -113,14 +114,26 @@ export default function Header() {
     const clean = searchQuery.trim();
     if (!clean) return;
     if (activeIndex >= 0 && results[activeIndex]) {
+      const selected = results[activeIndex];
+      trackSiteSearchSelect({
+        search_term: clean,
+        result_type: selected.type,
+        result_url: selected.url,
+      });
       setIsSearchOpen(false);
       setIsMenuOpen(false);
-      router.push(results[activeIndex].url);
+      router.push(selected.url);
       return;
     }
+    const fallbackUrl = `/blog/?q=${encodeURIComponent(clean)}`;
+    trackSiteSearchSelect({
+      search_term: clean,
+      result_type: 'blog_query',
+      result_url: fallbackUrl,
+    });
     setIsSearchOpen(false);
     setIsMenuOpen(false);
-    router.push(`/blog/?q=${encodeURIComponent(clean)}`);
+    router.push(fallbackUrl);
   };
 
   const handleSearchKeyDown = (event: React.KeyboardEvent<HTMLInputElement>) => {
@@ -254,6 +267,11 @@ export default function Header() {
                         <Link
                           href={item.url}
                           onClick={() => {
+                            trackSiteSearchSelect({
+                              search_term: searchQuery.trim(),
+                              result_type: item.type,
+                              result_url: item.url,
+                            });
                             setIsSearchOpen(false);
                             setSearchQuery('');
                           }}
@@ -281,7 +299,14 @@ export default function Header() {
                   <div className="bg-light-slate px-4 py-2.5 border-t border-gray-100">
                     <Link
                       href={`/blog/?q=${encodeURIComponent(searchQuery.trim())}`}
-                      onClick={() => setIsSearchOpen(false)}
+                      onClick={() => {
+                        trackSiteSearchSelect({
+                          search_term: searchQuery.trim(),
+                          result_type: 'blog_query',
+                          result_url: `/blog/?q=${encodeURIComponent(searchQuery.trim())}`,
+                        });
+                        setIsSearchOpen(false);
+                      }}
                       className="text-xs font-semibold text-canadian-red hover:underline"
                     >
                       View all results for &ldquo;{searchQuery.trim()}&rdquo; &rarr;
@@ -358,6 +383,11 @@ export default function Header() {
                   <Link
                     href={item.url}
                     onClick={() => {
+                      trackSiteSearchSelect({
+                        search_term: searchQuery.trim(),
+                        result_type: item.type,
+                        result_url: item.url,
+                      });
                       setIsMenuOpen(false);
                       setSearchQuery('');
                     }}
