@@ -137,6 +137,15 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/bc-family-benefit-guide/">B.C. family benefit: 2026–27 amounts, thresholds and payments</a> &middot; <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta child and family benefit: amounts and how it is paid</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why a Canada child benefit payment changes</a> &middot; <a href="/blog/provincial-benefits-programs-canada/">Provincial benefits: a map of tests, not a directory</a> &middot; <a href="/blog/cpp-childrens-benefit-canada/">CPP children's benefit: amounts, age limits and student rules</a> &middot; <a href="/blog/ccb-shared-custody-canada/">Canada child benefit and shared custody</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/ontario-child-benefit-guide/">Ontario Child Benefit: 2026–27 amounts and threshold</a></li>
+        <li><a href="/blog/quebec-family-allowance-guide/">Quebec Family Allowance (Allocation famille)</a></li>
+        <li><a href="/blog/nova-scotia-child-benefit-guide/">Nova Scotia Child Benefit: 2026–27 rates</a></li>
+        <li><a href="/blog/new-brunswick-child-tax-benefit-guide/">New Brunswick Child Tax Benefit & NBWIS</a></li>
+        <li><a href="/blog/newfoundland-labrador-child-benefit-guide/">Newfoundland & Labrador Child Benefit & ECNS</a></li>
+    </ul>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

@@ -167,6 +167,15 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/benefits-for-newcomers-canada/">Government benefits for newcomers to Canada: what to apply for in year one</a> &middot; <a href="/blog/resp-grants-cesg-clb-canada/">RESP grants explained: CESG, the Canada Learning Bond and provincial grants</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes: what changes, and when</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit: who gets it and how much it pays</a> &middot; <a href="/blog/bc-family-benefit-guide/">B.C. family benefit: 2026–27 amounts, thresholds and payments</a> &middot; <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta child and family benefit: amounts and how it is paid</a> &middot; <a href="/blog/ccb-shared-custody-canada/">Canada child benefit and shared custody</a> &middot; <a href="/blog/ccb-for-newcomers-canada/">Canada child benefit for newcomers</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/ontario-child-benefit-guide/">Ontario Child Benefit: 2026–27 amounts and threshold</a></li>
+        <li><a href="/blog/quebec-family-allowance-guide/">Quebec Family Allowance (Allocation famille)</a></li>
+        <li><a href="/blog/nova-scotia-child-benefit-guide/">Nova Scotia Child Benefit: 2026–27 rates</a></li>
+        <li><a href="/blog/new-brunswick-child-tax-benefit-guide/">New Brunswick Child Tax Benefit & NBWIS</a></li>
+        <li><a href="/blog/newfoundland-labrador-child-benefit-guide/">Newfoundland & Labrador Child Benefit & ECNS</a></li>
+    </ul>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

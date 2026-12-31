@@ -156,6 +156,14 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/quebec-solidarity-tax-credit/">Quebec solidarity tax credit: who qualifies and how much you get</a> &middot; <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and the sales tax credit explained</a> &middot; <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta child and family benefit: amounts and how it is paid</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/bc-senior-supplement-guide/">BC Senior's Supplement: 2026 rates and eligibility</a></li>
+        <li><a href="/blog/alberta-seniors-benefit-guide/">Alberta Seniors Benefit: 2026–27 thresholds and formula</a></li>
+        <li><a href="/blog/saskatchewan-low-income-tax-credit-guide/">Saskatchewan Low-Income Tax Credit (SLITC)</a></li>
+        <li><a href="/blog/nova-scotia-affordable-living-tax-credit-guide/">Nova Scotia Affordable Living Tax Credit (NSALTC)</a></li>
+    </ul>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;
