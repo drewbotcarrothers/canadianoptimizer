@@ -19,16 +19,16 @@
   "videoAngle": "Nova Scotia Child Benefit 2026–27 amounts ($127.08/month/child), $26,000–$34,000 phase-out and 2027 dates.",
   "agentChecks": {
     "2a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "Opening paragraph answers the query directly (65 words). Question H2s and FAQ items open with answer paragraphs."
     },
     "4a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "No invented quotes, fabricated first-person experience, fake tests, or reviewed-by claims; examples are labelled illustrations."
     },
     "6a": {
       "pass": null,

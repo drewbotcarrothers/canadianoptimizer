@@ -19,16 +19,16 @@
   "videoAngle": "New Brunswick Child Tax Benefit, Working Income Supplement phase-in/out and $100 July School Supplement explained.",
   "agentChecks": {
     "2a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "Opening paragraph answers the query directly (67 words). Question H2s and FAQ items open with answer paragraphs."
     },
     "4a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "No invented quotes, fabricated first-person experience, fake tests, or reviewed-by claims; examples are labelled illustrations."
     },
     "6a": {
       "pass": null,

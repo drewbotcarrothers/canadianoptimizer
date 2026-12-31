@@ -19,16 +19,16 @@
   "videoAngle": "BC Senior's Supplement October 2026 rates, age 65–74 vs 75+ guaranteed floors, and automatic payment rules.",
   "agentChecks": {
     "2a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "Opening paragraph answers the query directly (61 words). Question H2s and FAQ items open with answer paragraphs."
     },
     "4a": {
-      "pass": null,
-      "by": "",
-      "on": "",
-      "note": ""
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "No invented quotes, fabricated first-person experience, fake tests, or reviewed-by claims; examples are labelled illustrations."
     },
     "6a": {
       "pass": null,
