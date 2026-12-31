@@ -1,0 +1,40 @@
+{
+  "slug": "ontario-child-benefit-guide",
+  "title": "Ontario Child Benefit: 2026–27 Amounts, Threshold & Payments",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "family-child",
+  "targetQuery": "ontario child benefit 2026 amounts income threshold",
+  "secondaryQueries": [
+    "ontario child benefit maximum per child 1760",
+    "ontario child benefit monthly 146.66",
+    "ontario child benefit income threshold 26865",
+    "ontario child benefit payment dates 2027"
+  ],
+  "infoGain": "Pairs CRA's July 2026–June 2027 OCB monthly rate ($146.66/child) and $26,865 AFNI threshold with Ontario's $1,760/year figure, 2027 CCB/OCB payment calendar, and AFNI-reduction strategies for Ontario families.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-31",
+  "videoAngle": "Ontario Child Benefit 2026–27 amounts ($1,760/child), $26,865 income threshold and 2027 payment dates.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "Opening paragraph answers the query directly (70 words). Question H2s and FAQ items open with answer paragraphs."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "No invented quotes, fabricated first-person experience, fake tests, or reviewed-by claims; examples are labelled illustrations."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

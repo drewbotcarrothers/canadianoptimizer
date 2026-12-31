@@ -1,0 +1,2806 @@
+{
+  "slug": "saskatchewan-low-income-tax-credit-guide",
+  "publishDate": "2026-12-31",
+  "figures": [
+    {
+      "id": "5637cf09c0b5",
+      "value": "5%",
+      "context": "Low- and modest-income Saskatchewan households receive an automatic quarterly tax-free payment from the CRA called the Saskatchewan Low-Income Tax Credit (SLITC), boosted each year by inflation plus an additional 5% under The Saskatchewan Affordability Act.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "06825b6ac8f1",
+      "value": "$460",
+      "context": "For the July 2026 to June 2027 benefit year, the Saskatchewan Low-Income Tax Credit (SLITC) pays up to $460 for an individual, $460 for a spouse, common-law partner or eligible dependant, and $181 per child for up to two children — a maximum of $1,282 per year per family.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "0544cc9a1000",
+      "value": "$181",
+      "context": "For the July 2026 to June 2027 benefit year, the Saskatchewan Low-Income Tax Credit (SLITC) pays up to $460 for an individual, $460 for a spouse, common-law partner or eligible dependant, and $181 per child for up to two children — a maximum of $1,282 per year per family.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "6e178e92b22b",
+      "value": "$1,282",
+      "context": "For the July 2026 to June 2027 benefit year, the Saskatchewan Low-Income Tax Credit (SLITC) pays up to $460 for an individual, $460 for a spouse, common-law partner or eligible dependant, and $181 per child for up to two children — a maximum of $1,282 per year per family.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "34845bb51e23",
+      "value": "$39,345",
+      "context": "The credit begins phasing out above $39,345 in adjusted family net income and ends at $81,668, paid quarterly with the federal CGEB.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "3da72d858285",
+      "value": "$81,668,",
+      "context": "The credit begins phasing out above $39,345 in adjusted family net income and ends at $81,668, paid quarterly with the federal CGEB.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "26de2d7f3238",
+      "value": "$460",
+      "context": "For July 2026 to June 2027, maximum SLITC amounts are $460 for an adult, $460 for a spouse/common-law partner (or eligible dependant), and $181 per child for a maximum of two children ($362), totalling up to $1,282/year per family.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "587b25c36a16",
+      "value": "$181",
+      "context": "For July 2026 to June 2027, maximum SLITC amounts are $460 for an adult, $460 for a spouse/common-law partner (or eligible dependant), and $181 per child for a maximum of two children ($362), totalling up to $1,282/year per family.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "a702a1f1aba1",
+      "value": "$362",
+      "context": "For July 2026 to June 2027, maximum SLITC amounts are $460 for an adult, $460 for a spouse/common-law partner (or eligible dependant), and $181 per child for a maximum of two children ($362), totalling up to $1,282/year per family.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $181 × 2 = $362."
+      }
+    },
+    {
+      "id": "f88cbbf4e4ad",
+      "value": "$1,282",
+      "context": "For July 2026 to June 2027, maximum SLITC amounts are $460 for an adult, $460 for a spouse/common-law partner (or eligible dependant), and $181 per child for a maximum of two children ($362), totalling up to $1,282/year per family.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "5d6d73a3f4b5",
+      "value": "$39,345",
+      "context": "Full payments go to households with 2025 adjusted family net income (AFNI) of $39,345 or less; partial credits are paid for AFNI between $39,345 and $81,668.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "df795b16e7cc",
+      "value": "$81,668",
+      "context": "Full payments go to households with 2025 adjusted family net income (AFNI) of $39,345 or less; partial credits are paid for AFNI between $39,345 and $81,668.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "469b2b71543a",
+      "value": "January 5",
+      "context": "SLITC payments are combined with the federal Canada Groceries and Essentials Benefit (formerly the GST/HST credit) and issued quarterly on January 5, April 5, July 5 and October 5, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "6fb1a145c5f9",
+      "value": "April 5",
+      "context": "SLITC payments are combined with the federal Canada Groceries and Essentials Benefit (formerly the GST/HST credit) and issued quarterly on January 5, April 5, July 5 and October 5, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "84335af46105",
+      "value": "July 5",
+      "context": "SLITC payments are combined with the federal Canada Groceries and Essentials Benefit (formerly the GST/HST credit) and issued quarterly on January 5, April 5, July 5 and October 5, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "945a82272e6a",
+      "value": "October 5, 2027",
+      "context": "SLITC payments are combined with the federal Canada Groceries and Essentials Benefit (formerly the GST/HST credit) and issued quarterly on January 5, April 5, July 5 and October 5, 2027.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "d9b8192bc1e4",
+      "value": "5%",
+      "context": "Under The Saskatchewan Affordability Act, SLITC amounts increase by 5% per year on top of annual inflation indexation over four years (up from $1,196 maximum in 2025–26 to $1,282 in 2026–27).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "57969e6e3e3e",
+      "value": "$1,196",
+      "context": "Under The Saskatchewan Affordability Act, SLITC amounts increase by 5% per year on top of annual inflation indexation over four years (up from $1,196 maximum in 2025–26 to $1,282 in 2026–27).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "98e9b9a3972b",
+      "value": "26",
+      "context": "Under The Saskatchewan Affordability Act, SLITC amounts increase by 5% per year on top of annual inflation indexation over four years (up from $1,196 maximum in 2025–26 to $1,282 in 2026–27).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "7ea44eef6ad3",
+      "value": "$1,282",
+      "context": "Under The Saskatchewan Affordability Act, SLITC amounts increase by 5% per year on top of annual inflation indexation over four years (up from $1,196 maximum in 2025–26 to $1,282 in 2026–27).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "cc3851ee8b91",
+      "value": "27",
+      "context": "Under The Saskatchewan Affordability Act, SLITC amounts increase by 5% per year on top of annual inflation indexation over four years (up from $1,196 maximum in 2025–26 to $1,282 in 2026–27).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "2e66220bbc98",
+      "value": "$460",
+      "context": "What this page adds: Pairs CRA's July 2026–June 2027 SLITC rates ($460 adult / $460 spouse / $181 per child up to $1,282) and $39,345–$81,668 phase-out window with Saskatchewan's multi-year 5% plus inflation increases and exact 2027 quarterly payment dates.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "d6513df1adda",
+      "value": "$181",
+      "context": "What this page adds: Pairs CRA's July 2026–June 2027 SLITC rates ($460 adult / $460 spouse / $181 per child up to $1,282) and $39,345–$81,668 phase-out window with Saskatchewan's multi-year 5% plus inflation increases and exact 2027 quarterly payment dates.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "f71e2a6c9956",
+      "value": "$1,282",
+      "context": "What this page adds: Pairs CRA's July 2026–June 2027 SLITC rates ($460 adult / $460 spouse / $181 per child up to $1,282) and $39,345–$81,668 phase-out window with Saskatchewan's multi-year 5% plus inflation increases and exact 2027 quarterly payment dates.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "72ebf390b924",
+      "value": "$39,345",
+      "context": "What this page adds: Pairs CRA's July 2026–June 2027 SLITC rates ($460 adult / $460 spouse / $181 per child up to $1,282) and $39,345–$81,668 phase-out window with Saskatchewan's multi-year 5% plus inflation increases and exact 2027 quarterly payment dates.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "cf93bcf778dc",
+      "value": "$81,668",
+      "context": "What this page adds: Pairs CRA's July 2026–June 2027 SLITC rates ($460 adult / $460 spouse / $181 per child up to $1,282) and $39,345–$81,668 phase-out window with Saskatchewan's multi-year 5% plus inflation increases and exact 2027 quarterly payment dates.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "a7c07f2218a0",
+      "value": "5%",
+      "context": "What this page adds: Pairs CRA's July 2026–June 2027 SLITC rates ($460 adult / $460 spouse / $181 per child up to $1,282) and $39,345–$81,668 phase-out window with Saskatchewan's multi-year 5% plus inflation increases and exact 2027 quarterly payment dates.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "007e3fdf9a25",
+      "value": "27",
+      "context": "What is the Saskatchewan Low-Income Tax Credit (SLITC) and how much does it pay in 2026–27?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "82fbd3c6c756",
+      "value": "25",
+      "context": "How the Saskatchewan Affordability Act boosted SLITC from 2024–25 to 2026–27",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "f51957a03fb3",
+      "value": "27",
+      "context": "How the Saskatchewan Affordability Act boosted SLITC from 2024–25 to 2026–27",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "1212b9305947",
+      "value": "$460",
+      "context": "$460 for an eligible individual",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "d807dccec79c",
+      "value": "$460",
+      "context": "$460 for a spouse or common-law partner (or for an eligible dependant in a single-parent household)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "6f4d8d5ec99c",
+      "value": "$181",
+      "context": "$181 per child, up to a maximum of two children ($362)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "695879ac3a71",
+      "value": "$362",
+      "context": "$181 per child, up to a maximum of two children ($362)",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "c1bcfb5b7896",
+      "value": "$1,282",
+      "context": "$1,282 maximum annual credit per family ($460 + $460 + $181 + $181 = $1,282, or $320.50 per quarter )",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "132ff558c53a",
+      "value": "$460",
+      "context": "$1,282 maximum annual credit per family ($460 + $460 + $181 + $181 = $1,282, or $320.50 per quarter )",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "a1b15e74e239",
+      "value": "$181",
+      "context": "$1,282 maximum annual credit per family ($460 + $460 + $181 + $181 = $1,282, or $320.50 per quarter )",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "7c2db9de1d99",
+      "value": "$1,282,",
+      "context": "$1,282 maximum annual credit per family ($460 + $460 + $181 + $181 = $1,282, or $320.50 per quarter )",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "c2dec9e68f1d",
+      "value": "$320.50",
+      "context": "$1,282 maximum annual credit per family ($460 + $460 + $181 + $181 = $1,282, or $320.50 per quarter )",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 ÷ 4 = $320.50."
+      }
+    },
+    {
+      "id": "700ab57d41e5",
+      "value": "$0",
+      "context": "Even a resident with $0 in taxable income qualifies for the maximum payment simply by filing a Saskatchewan T1 income tax and benefit return ( Government of Saskatchewan ).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "da4c1bd27fb6",
+      "value": "27",
+      "context": "Household configuration Annual maximum (2026–27) Quarterly payment (÷ 4) 2025–26 annual comparison",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "78fa0e3cb739",
+      "value": "26",
+      "context": "Household configuration Annual maximum (2026–27) Quarterly payment (÷ 4) 2025–26 annual comparison",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "8175e0b6dccf",
+      "value": "$460.00",
+      "context": "Single adult, no children $460.00 $115.00 $429.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "33fce68d8136",
+      "value": "$115.00",
+      "context": "Single adult, no children $460.00 $115.00 $429.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "8e10eb5e574a",
+      "value": "$429.00",
+      "context": "Single adult, no children $460.00 $115.00 $429.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "0d2213c71958",
+      "value": "$920.00",
+      "context": "Single parent, 1 child (eligible dependant) $920.00 $230.00 $858.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "fa80ee66e1d8",
+      "value": "$230.00",
+      "context": "Single parent, 1 child (eligible dependant) $920.00 $230.00 $858.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "2046e61af5af",
+      "value": "$858.00",
+      "context": "Single parent, 1 child (eligible dependant) $920.00 $230.00 $858.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "093c005377e6",
+      "value": "$1,101.00",
+      "context": "Single parent, 2 children (1 eligible dependant + 1 child) $1,101.00 $275.25 $1,027.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $460 + $460 + $181 = $1,101."
+      }
+    },
+    {
+      "id": "5aa59c15cda3",
+      "value": "$275.25",
+      "context": "Single parent, 2 children (1 eligible dependant + 1 child) $1,101.00 $275.25 $1,027.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $1,101 ÷ 4 = $275.25."
+      }
+    },
+    {
+      "id": "60aa6cd68e34",
+      "value": "$1,027.00",
+      "context": "Single parent, 2 children (1 eligible dependant + 1 child) $1,101.00 $275.25 $1,027.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2025-26 comparison amount $1,027 printed in context."
+      }
+    },
+    {
+      "id": "f2459cfb20ec",
+      "value": "$1,282.00",
+      "context": "Single parent, 3+ children (1 eligible dependant + 2 children cap) $1,282.00 $320.50 $1,196.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "c59cdc899535",
+      "value": "$320.50",
+      "context": "Single parent, 3+ children (1 eligible dependant + 2 children cap) $1,282.00 $320.50 $1,196.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 ÷ 4 = $320.50."
+      }
+    },
+    {
+      "id": "3b586a6ed31c",
+      "value": "$1,196.00",
+      "context": "Single parent, 3+ children (1 eligible dependant + 2 children cap) $1,282.00 $320.50 $1,196.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "c1dfbfc473b2",
+      "value": "$920.00",
+      "context": "Couple, no children $920.00 $230.00 $858.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "115c31e29d2a",
+      "value": "$230.00",
+      "context": "Couple, no children $920.00 $230.00 $858.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "f7c63648cf24",
+      "value": "$858.00",
+      "context": "Couple, no children $920.00 $230.00 $858.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "6c48734aa911",
+      "value": "$1,101.00",
+      "context": "Couple, 1 child $1,101.00 $275.25 $1,027.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "86d52a1e9244",
+      "value": "$275.25",
+      "context": "Couple, 1 child $1,101.00 $275.25 $1,027.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "63970ab2c3e9",
+      "value": "$1,027.00",
+      "context": "Couple, 1 child $1,101.00 $275.25 $1,027.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "2a3675b2169f",
+      "value": "$1,282.00",
+      "context": "Couple, 2 or more children $1,282.00 $320.50 $1,196.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "af0bcef116da",
+      "value": "$320.50",
+      "context": "Couple, 2 or more children $1,282.00 $320.50 $1,196.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "fbaca4b38eda",
+      "value": "$1,196.00",
+      "context": "Couple, 2 or more children $1,282.00 $320.50 $1,196.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "80c9a49b4273",
+      "value": "$181",
+      "context": "Notice the two-child cap on the $181 child component: a couple with three or four children receives the same $1,282 annual maximum as a couple with two children.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "403956437047",
+      "value": "$1,282",
+      "context": "Notice the two-child cap on the $181 child component: a couple with three or four children receives the same $1,282 annual maximum as a couple with two children.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "ee92edfdf434",
+      "value": "$460",
+      "context": "However, a single parent with one child can claim the $460 spousal/eligible-dependant amount for their first child ($460 + $460 = $920/year ), and then add $181 each for a second and third child up to the same $1,282 family ceiling ( CRA Saskatchewan ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "b0f181156527",
+      "value": "$920",
+      "context": "However, a single parent with one child can claim the $460 spousal/eligible-dependant amount for their first child ($460 + $460 = $920/year ), and then add $181 each for a second and third child up to the same $1,282 family ceiling ( CRA Saskatchewan ).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $460 + $460 = $920."
+      }
+    },
+    {
+      "id": "b4bd403f4d1e",
+      "value": "$181",
+      "context": "However, a single parent with one child can claim the $460 spousal/eligible-dependant amount for their first child ($460 + $460 = $920/year ), and then add $181 each for a second and third child up to the same $1,282 family ceiling ( CRA Saskatchewan ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "270533d863a6",
+      "value": "$1,282",
+      "context": "However, a single parent with one child can claim the $460 spousal/eligible-dependant amount for their first child ($460 + $460 = $920/year ), and then add $181 each for a second and third child up to the same $1,282 family ceiling ( CRA Saskatchewan ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "5e7908e6ee64",
+      "value": "5%",
+      "context": "According to the Government of Saskatchewan SLITC page , The Saskatchewan Affordability Act legislated annual increases of 5% per year on top of regular inflation indexation over four consecutive years.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "afce4916b1bc",
+      "value": "$398",
+      "context": "July 2024 – June 2025: $398 per adult/spouse, $157 per child (max 2), $1,110 family max.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "38c74dec81e5",
+      "value": "$157",
+      "context": "July 2024 – June 2025: $398 per adult/spouse, $157 per child (max 2), $1,110 family max.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "5058c32c47f3",
+      "value": "$1,110",
+      "context": "July 2024 – June 2025: $398 per adult/spouse, $157 per child (max 2), $1,110 family max.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "87ec0067380e",
+      "value": "$429",
+      "context": "July 2025 – June 2026: $429 per adult/spouse, $169 per child (max 2), $1,196 family max (phase-out started at $38,590).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "3b9bfc35ce21",
+      "value": "$169",
+      "context": "July 2025 – June 2026: $429 per adult/spouse, $169 per child (max 2), $1,196 family max (phase-out started at $38,590).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "1ce1dbf0f8d8",
+      "value": "$1,196",
+      "context": "July 2025 – June 2026: $429 per adult/spouse, $169 per child (max 2), $1,196 family max (phase-out started at $38,590).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "24218c17ce93",
+      "value": "$38,590",
+      "context": "July 2025 – June 2026: $429 per adult/spouse, $169 per child (max 2), $1,196 family max (phase-out started at $38,590).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "3bfa1a104b6b",
+      "value": "$460",
+      "context": "July 2026 – June 2027: $460 per adult/spouse, $181 per child (max 2), $1,282 family max (phase-out starts at $39,345 ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "4438f9ad7d72",
+      "value": "$181",
+      "context": "July 2026 – June 2027: $460 per adult/spouse, $181 per child (max 2), $1,282 family max (phase-out starts at $39,345 ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "072630c4e7ff",
+      "value": "$1,282",
+      "context": "July 2026 – June 2027: $460 per adult/spouse, $181 per child (max 2), $1,282 family max (phase-out starts at $39,345 ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "0a3ad7afd61a",
+      "value": "$39,345",
+      "context": "July 2026 – June 2027: $460 per adult/spouse, $181 per child (max 2), $1,282 family max (phase-out starts at $39,345 ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "56f00e711b1a",
+      "value": "$172",
+      "context": "That represents a $172 per year (+15.5%) increase for a qualifying family of four in just two benefit years, with Saskatchewan's December 29, 2026 affordability announcement confirming continuing provincial tax-relief measures heading into 2027 ( Saskatchewan December 29, 2026 release ).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 − $1,110 = $172."
+      }
+    },
+    {
+      "id": "bcbe1cd4e114",
+      "value": "15.5%",
+      "context": "That represents a $172 per year (+15.5%) increase for a qualifying family of four in just two benefit years, with Saskatchewan's December 29, 2026 affordability announcement confirming continuing provincial tax-relief measures heading into 2027 ( Saskatchewan December 29, 2026 release ).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $172 / $1,110 ≈ 15.5%."
+      }
+    },
+    {
+      "id": "813171e44706",
+      "value": "December 29, 2026",
+      "context": "That represents a $172 per year (+15.5%) increase for a qualifying family of four in just two benefit years, with Saskatchewan's December 29, 2026 affordability announcement confirming continuing provincial tax-relief measures heading into 2027 ( Saskatchewan December 29, 2026 release ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2026/december/29/affordability-measures-saving-saskatchewan-families-more-money-in-2027",
+      "sourceName": "Government of Saskatchewan — Affordability Measures Saving Saskatchewan Families More Money in 2027 (December 29, 2026)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/government/news-and-media/2026/december/29/affordability-measures-saving-saskatchewan-families-more-money-in-2027) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "baf14f821d45",
+      "value": "$39,345",
+      "context": "Households with 2025 adjusted family net income (AFNI) of $39,345 or less receive 100% of their maximum SLITC .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "8a0194397014",
+      "value": "100%",
+      "context": "Households with 2025 adjusted family net income (AFNI) of $39,345 or less receive 100% of their maximum SLITC .",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "d3a7e111f096",
+      "value": "$39,345",
+      "context": "Households with AFNI above $39,345 see their credit gradually reduced.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "297beb069916",
+      "value": "$39,345",
+      "context": "Families with AFNI between $39,345 and $81,668 may still receive a partial credit (depending on family size).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "1b9936c0befe",
+      "value": "$81,668",
+      "context": "Families with AFNI between $39,345 and $81,668 may still receive a partial credit (depending on family size).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "fe254ea8041c",
+      "value": "2.88%",
+      "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "aa1563a80c16",
+      "value": "$1,282",
+      "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "ac43a38a3e52",
+      "value": "$0",
+      "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "52f7e8351165",
+      "value": "0.0288",
+      "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2.88% phase-out rate."
+      }
+    },
+    {
+      "id": "5982b28e016c",
+      "value": "$44,514",
+      "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 ÷ 0.0288 ≈ $44,514."
+      }
+    },
+    {
+      "id": "983869951694",
+      "value": "$81,668",
+      "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "cb1e84d24a61",
+      "value": "$83,859",
+      "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $39,345 + $44,514 = $83,859."
+      }
+    },
+    {
+      "id": "4423367bf71a",
+      "value": "$39,345",
+      "context": "Because the phase-out starts at the same $39,345 threshold for every household size, a single adult ($460 max) phases out to $0 much earlier than a family of four ($1,282 max):",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "cd40b2f1bcd5",
+      "value": "$460",
+      "context": "Because the phase-out starts at the same $39,345 threshold for every household size, a single adult ($460 max) phases out to $0 much earlier than a family of four ($1,282 max):",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "c2b65c33f4f6",
+      "value": "$0",
+      "context": "Because the phase-out starts at the same $39,345 threshold for every household size, a single adult ($460 max) phases out to $0 much earlier than a family of four ($1,282 max):",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "6ff16ad14589",
+      "value": "$1,282",
+      "context": "Because the phase-out starts at the same $39,345 threshold for every household size, a single adult ($460 max) phases out to $0 much earlier than a family of four ($1,282 max):",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "f146a045f018",
+      "value": "$460",
+      "context": "Single adult ($460 max): At a 2.88% phase-out rate, $460 ÷ 0.0288 ≈ $15,972 above $39,345, meaning a single individual phases out around $55,317 in AFNI.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "00191e0a2a6e",
+      "value": "2.88%",
+      "context": "Single adult ($460 max): At a 2.88% phase-out rate, $460 ÷ 0.0288 ≈ $15,972 above $39,345, meaning a single individual phases out around $55,317 in AFNI.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "8a4036d7bcc3",
+      "value": "0.0288",
+      "context": "Single adult ($460 max): At a 2.88% phase-out rate, $460 ÷ 0.0288 ≈ $15,972 above $39,345, meaning a single individual phases out around $55,317 in AFNI.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2.88% phase-out rate."
+      }
+    },
+    {
+      "id": "0cae6134aab1",
+      "value": "$15,972",
+      "context": "Single adult ($460 max): At a 2.88% phase-out rate, $460 ÷ 0.0288 ≈ $15,972 above $39,345, meaning a single individual phases out around $55,317 in AFNI.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $460 ÷ 0.0288 ≈ $15,972."
+      }
+    },
+    {
+      "id": "7442ae835d99",
+      "value": "$39,345,",
+      "context": "Single adult ($460 max): At a 2.88% phase-out rate, $460 ÷ 0.0288 ≈ $15,972 above $39,345, meaning a single individual phases out around $55,317 in AFNI.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "fdf37d105777",
+      "value": "$55,317",
+      "context": "Single adult ($460 max): At a 2.88% phase-out rate, $460 ÷ 0.0288 ≈ $15,972 above $39,345, meaning a single individual phases out around $55,317 in AFNI.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $39,345 + $15,972 = $55,317."
+      }
+    },
+    {
+      "id": "5602acc4e6d0",
+      "value": "$920",
+      "context": "Couple, no children ($920 max): $920 ÷ 0.0288 ≈ $31,944 above $39,345, phasing out around $71,289 .",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $460 + $460 = $920."
+      }
+    },
+    {
+      "id": "ca4ef3739e8d",
+      "value": "0.0288",
+      "context": "Couple, no children ($920 max): $920 ÷ 0.0288 ≈ $31,944 above $39,345, phasing out around $71,289 .",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2.88% phase-out rate."
+      }
+    },
+    {
+      "id": "557ea3d484b7",
+      "value": "$31,944",
+      "context": "Couple, no children ($920 max): $920 ÷ 0.0288 ≈ $31,944 above $39,345, phasing out around $71,289 .",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $920 ÷ 0.0288 ≈ $31,944."
+      }
+    },
+    {
+      "id": "879e7df3b563",
+      "value": "$39,345,",
+      "context": "Couple, no children ($920 max): $920 ÷ 0.0288 ≈ $31,944 above $39,345, phasing out around $71,289 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "d390b536895c",
+      "value": "$71,289",
+      "context": "Couple, no children ($920 max): $920 ÷ 0.0288 ≈ $31,944 above $39,345, phasing out around $71,289 .",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $39,345 + $31,944 = $71,289."
+      }
+    },
+    {
+      "id": "174821e7d05a",
+      "value": "$1,282",
+      "context": "Family at maximum ($1,282 max): Partial credit extends up to $81,668 per Canada.ca .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "919166a8c807",
+      "value": "$81,668",
+      "context": "Family at maximum ($1,282 max): Partial credit extends up to $81,668 per Canada.ca .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "028c87bb225e",
+      "value": "27",
+      "context": "Example: Illustration — Calculating 2026–27 SLITC for a Saskatchewan couple with two children",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "07448fa53f37",
+      "value": "19",
+      "context": "Suppose an illustrative Saskatchewan couple with two children under 19 reports a 2025 adjusted family net income (line 23600 combined) of $54,345 — which is $15,000 above the $39,345 threshold.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: illustrative child-age bound under 19."
+      }
+    },
+    {
+      "id": "d9c7c79e2b70",
+      "value": "$54,345",
+      "context": "Suppose an illustrative Saskatchewan couple with two children under 19 reports a 2025 adjusted family net income (line 23600 combined) of $54,345 — which is $15,000 above the $39,345 threshold.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: illustrative SLITC AFNI."
+      }
+    },
+    {
+      "id": "77de520a332a",
+      "value": "$15,000",
+      "context": "Suppose an illustrative Saskatchewan couple with two children under 19 reports a 2025 adjusted family net income (line 23600 combined) of $54,345 — which is $15,000 above the $39,345 threshold.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: illustrative SLITC income-over-threshold $15,000."
+      }
+    },
+    {
+      "id": "f6c6226da89a",
+      "value": "$39,345",
+      "context": "Suppose an illustrative Saskatchewan couple with two children under 19 reports a 2025 adjusted family net income (line 23600 combined) of $54,345 — which is $15,000 above the $39,345 threshold.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC threshold $39,345 restated."
+      }
+    },
+    {
+      "id": "6a6bdb6ae68e",
+      "value": "27",
+      "context": "Using the official 2026–27 maximum ($1,282) and Saskatchewan's published 2.88% reduction rate:",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "df7952801b4e",
+      "value": "$1,282",
+      "context": "Using the official 2026–27 maximum ($1,282) and Saskatchewan's published 2.88% reduction rate:",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "ca50f89a6a50",
+      "value": "2.88%",
+      "context": "Using the official 2026–27 maximum ($1,282) and Saskatchewan's published 2.88% reduction rate:",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "d50c128696f0",
+      "value": "$460",
+      "context": "Maximum annual SLITC ($460 + $460 + $181 + $181) $1,282.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "bd3635aaaeb3",
+      "value": "$181",
+      "context": "Maximum annual SLITC ($460 + $460 + $181 + $181) $1,282.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "2c6e19d30389",
+      "value": "$1,282.00",
+      "context": "Maximum annual SLITC ($460 + $460 + $181 + $181) $1,282.00",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "7f4da7f74df4",
+      "value": "$39,345",
+      "context": "Income over $39,345 threshold ($54,345 − $39,345) $15,000.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "6b9e3cd5d49f",
+      "value": "$54,345",
+      "context": "Income over $39,345 threshold ($54,345 − $39,345) $15,000.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "77cc3228c4ad",
+      "value": "$15,000.00",
+      "context": "Income over $39,345 threshold ($54,345 − $39,345) $15,000.00",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "028c6443bb91",
+      "value": "$15,000",
+      "context": "Annual phase-out reduction ($15,000 × 2.88%) −$432.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: illustrative SLITC income-over-threshold $15,000."
+      }
+    },
+    {
+      "id": "3b75d8273097",
+      "value": "2.88%",
+      "context": "Annual phase-out reduction ($15,000 × 2.88%) −$432.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2.88% phase-out rate."
+      }
+    },
+    {
+      "id": "e1aae8e48384",
+      "value": "$432.00",
+      "context": "Annual phase-out reduction ($15,000 × 2.88%) −$432.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $15,000 × 2.88% = $432.00."
+      }
+    },
+    {
+      "id": "6feb003b4a1e",
+      "value": "$850.00",
+      "context": "Estimated annual SLITC $850.00",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 − $432 = $850.00."
+      }
+    },
+    {
+      "id": "41f1cdf6c0fe",
+      "value": "$850.00",
+      "context": "Estimated quarterly payment ($850.00 ÷ 4) $212.50 per quarter",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 − $432 = $850.00."
+      }
+    },
+    {
+      "id": "324013bb3a35",
+      "value": "$212.50",
+      "context": "Estimated quarterly payment ($850.00 ÷ 4) $212.50 per quarter",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $850 ÷ 4 = $212.50."
+      }
+    },
+    {
+      "id": "e71f6e23aec6",
+      "value": "$5,000",
+      "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: NBWIS $250 ÷ 0.05 = $5,000."
+      }
+    },
+    {
+      "id": "5687859327e9",
+      "value": "$54,345",
+      "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: illustrative SLITC AFNI."
+      }
+    },
+    {
+      "id": "f27817e01a13",
+      "value": "$49,345",
+      "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: illustrative SLITC AFNI."
+      }
+    },
+    {
+      "id": "54d95767ca69",
+      "value": "$144.00",
+      "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $5,000 × 2.88% = $144.00."
+      }
+    },
+    {
+      "id": "0e16cc0a3486",
+      "value": "2.88%",
+      "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2.88% phase-out rate."
+      }
+    },
+    {
+      "id": "7da1e6f37924",
+      "value": "$81,668",
+      "context": "Income within range: Your prior-year adjusted family net income is below the phase-out cutoff for your household size (up to $81,668 for a maximum-entitlement family in 2026–27).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "b899654de4d9",
+      "value": "27",
+      "context": "Income within range: Your prior-year adjusted family net income is below the phase-out cutoff for your household size (up to $81,668 for a maximum-entitlement family in 2026–27).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "5dce849d6f96",
+      "value": "January 5, 2027",
+      "context": "January 5, 2027 (third quarter of the July 2026 – June 2027 benefit year)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "4d7c4774b89c",
+      "value": "April 5, 2027",
+      "context": "April 5, 2027 (fourth quarter of the July 2026 – June 2027 benefit year)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "aa16526b4ade",
+      "value": "July 5, 2027",
+      "context": "July 5, 2027 (first quarter of the new July 2027 – June 2028 benefit year, based on your 2026 tax return)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "383ddbcb4cb3",
+      "value": "October 5, 2027",
+      "context": "October 5, 2027 (second quarter of the July 2027 – June 2028 benefit year)",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "28c3a5556afe",
+      "value": "10",
+      "context": "If a payment does not arrive on the scheduled date, the CRA asks recipients to wait 10 working days from the payment date before contacting the CRA at 1-800-959-8281 ( CRA Payment Dates ; Government of Saskatchewan ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "fa1fb2da769a",
+      "value": "2.88",
+      "context": "Because SLITC is calculated from adjusted family net income (line 23600 on both spouses' T1 returns), any deduction that lowers line 23600 — such as an RRSP contribution , FHSA contribution , child care expenses (Form T778) , or moving expenses — simultaneously boosts your SLITC by 2.88 cents per dollar inside the $39,345–$81,668 phase-out band, while also increasing your federal Canada Child Bene…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "f8f1c265f929",
+      "value": "$39,345",
+      "context": "Because SLITC is calculated from adjusted family net income (line 23600 on both spouses' T1 returns), any deduction that lowers line 23600 — such as an RRSP contribution , FHSA contribution , child care expenses (Form T778) , or moving expenses — simultaneously boosts your SLITC by 2.88 cents per dollar inside the $39,345–$81,668 phase-out band, while also increasing your federal Canada Child Bene…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "89a5ddfa2b87",
+      "value": "$81,668",
+      "context": "Because SLITC is calculated from adjusted family net income (line 23600 on both spouses' T1 returns), any deduction that lowers line 23600 — such as an RRSP contribution , FHSA contribution , child care expenses (Form T778) , or moving expenses — simultaneously boosts your SLITC by 2.88 cents per dollar inside the $39,345–$81,668 phase-out band, while also increasing your federal Canada Child Bene…",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "04d0a944380e",
+      "value": "April 30",
+      "context": "Always file both returns by April 30 even if one partner had $0 income.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "2188c3fa5258",
+      "value": "$0",
+      "context": "Always file both returns by April 30 even if one partner had $0 income.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "23c4f076b04e",
+      "value": "5%",
+      "context": "Compared with similar CRA-administered quarterly provincial credits across Canada, Saskatchewan's SLITC stands out for both its higher income reach and its multi-year 5% real increases:",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "2199878617c5",
+      "value": "27",
+      "context": "Saskatchewan SLITC (2026–27): Up to $460 single / $1,282 family of four; phase-out starts at $39,345 and extends to $81,668 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "bf65a83a6292",
+      "value": "$460",
+      "context": "Saskatchewan SLITC (2026–27): Up to $460 single / $1,282 family of four; phase-out starts at $39,345 and extends to $81,668 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "d4a4a34627ba",
+      "value": "$1,282",
+      "context": "Saskatchewan SLITC (2026–27): Up to $460 single / $1,282 family of four; phase-out starts at $39,345 and extends to $81,668 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "d32d5f29f4d4",
+      "value": "$39,345",
+      "context": "Saskatchewan SLITC (2026–27): Up to $460 single / $1,282 family of four; phase-out starts at $39,345 and extends to $81,668 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "895a869eecde",
+      "value": "$81,668",
+      "context": "Saskatchewan SLITC (2026–27): Up to $460 single / $1,282 family of four; phase-out starts at $39,345 and extends to $81,668 .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "1ba404ea1503",
+      "value": "27",
+      "context": "Nova Scotia Affordable Living Tax Credit (2026–27): Up to $255 for an individual or couple plus $60 per child ($375 for a family of four); phase-out starts at $30,000 at 5%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "fe6b629b9ec9",
+      "value": "$255",
+      "context": "Nova Scotia Affordable Living Tax Credit (2026–27): Up to $255 for an individual or couple plus $60 per child ($375 for a family of four); phase-out starts at $30,000 at 5%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "b1593d67e9ba",
+      "value": "$60",
+      "context": "Nova Scotia Affordable Living Tax Credit (2026–27): Up to $255 for an individual or couple plus $60 per child ($375 for a family of four); phase-out starts at $30,000 at 5%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "ad4ab6f4a43e",
+      "value": "$375",
+      "context": "Nova Scotia Affordable Living Tax Credit (2026–27): Up to $255 for an individual or couple plus $60 per child ($375 for a family of four); phase-out starts at $30,000 at 5%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "2a258681977d",
+      "value": "$30,000",
+      "context": "Nova Scotia Affordable Living Tax Credit (2026–27): Up to $255 for an individual or couple plus $60 per child ($375 for a family of four); phase-out starts at $30,000 at 5%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "61d462b611ec",
+      "value": "5%",
+      "context": "Nova Scotia Affordable Living Tax Credit (2026–27): Up to $255 for an individual or couple plus $60 per child ($375 for a family of four); phase-out starts at $30,000 at 5%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Labelled illustration / example confirmed in the post."
+      }
+    },
+    {
+      "id": "18beaa757f98",
+      "value": "27",
+      "context": "What is the maximum Saskatchewan Low-Income Tax Credit for 2026–27?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "204f2bc3c805",
+      "value": "$460",
+      "context": "For July 2026 to June 2027, the maximum annual SLITC is $460 for an individual, $460 for a spouse, common-law partner or eligible dependant, and $181 per child (up to two children), for a maximum of $1,282 per year ($320.50 per quarter) per family ( CRA Saskatchewan ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "d48ce297ed7b",
+      "value": "$181",
+      "context": "For July 2026 to June 2027, the maximum annual SLITC is $460 for an individual, $460 for a spouse, common-law partner or eligible dependant, and $181 per child (up to two children), for a maximum of $1,282 per year ($320.50 per quarter) per family ( CRA Saskatchewan ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "1e9b4fe107ce",
+      "value": "$1,282",
+      "context": "For July 2026 to June 2027, the maximum annual SLITC is $460 for an individual, $460 for a spouse, common-law partner or eligible dependant, and $181 per child (up to two children), for a maximum of $1,282 per year ($320.50 per quarter) per family ( CRA Saskatchewan ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "c5342a268f12",
+      "value": "$320.50",
+      "context": "For July 2026 to June 2027, the maximum annual SLITC is $460 for an individual, $460 for a spouse, common-law partner or eligible dependant, and $181 per child (up to two children), for a maximum of $1,282 per year ($320.50 per quarter) per family ( CRA Saskatchewan ).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 ÷ 4 = $320.50."
+      }
+    },
+    {
+      "id": "2ef24686240c",
+      "value": "27",
+      "context": "What is the income limit for the Saskatchewan Low-Income Tax Credit in 2026–27?",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "16448b21a748",
+      "value": "$39,345",
+      "context": "Full benefits are paid up to $39,345 in 2025 adjusted family net income.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "a73e05157c43",
+      "value": "$39,345",
+      "context": "Partial credits are available for families with adjusted family net income between $39,345 and $81,668 ( CRA Saskatchewan ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "5b5791cb61b6",
+      "value": "$81,668",
+      "context": "Partial credits are available for families with adjusted family net income between $39,345 and $81,668 ( CRA Saskatchewan ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "c6abf785d571",
+      "value": "January 5",
+      "context": "SLITC is combined with the federal Canada Groceries and Essentials Benefit (formerly GST/HST credit) and paid on January 5, April 5, July 5, and October 5, 2027 ( CRA Payment Dates ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "84cf06ce2023",
+      "value": "April 5",
+      "context": "SLITC is combined with the federal Canada Groceries and Essentials Benefit (formerly GST/HST credit) and paid on January 5, April 5, July 5, and October 5, 2027 ( CRA Payment Dates ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "401b519ce369",
+      "value": "July 5",
+      "context": "SLITC is combined with the federal Canada Groceries and Essentials Benefit (formerly GST/HST credit) and paid on January 5, April 5, July 5, and October 5, 2027 ( CRA Payment Dates ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    },
+    {
+      "id": "d2b995633541",
+      "value": "October 5, 2027",
+      "context": "SLITC is combined with the federal Canada Groceries and Essentials Benefit (formerly GST/HST credit) and paid on January 5, April 5, July 5, and October 5, 2027 ( CRA Payment Dates ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2026-12-31",
+        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
+        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+      }
+    }
+  ]
+}

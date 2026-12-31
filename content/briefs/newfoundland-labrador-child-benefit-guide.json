@@ -1,0 +1,40 @@
+{
+  "slug": "newfoundland-labrador-child-benefit-guide",
+  "title": "Newfoundland & Labrador Child Benefit: 2026–27 Rates & ECNS",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "family-child",
+  "targetQuery": "newfoundland labrador child benefit 2026 rates nutrition supplement",
+  "secondaryQueries": [
+    "nlcb rates 2026 157.33 166.83 179.16 192.50",
+    "newfoundland early childhood nutrition supplement 150",
+    "nlcb income limit 20397 38193",
+    "newfoundland child benefit payment dates 2027"
+  ],
+  "infoGain": "Combines CRA's July 2026–June 2027 tiered NLCB rates ($157.33 / $166.83 / $179.16 / $192.50 per month) with the $150/month Early Childhood Nutrition Supplement (triggered by just $1 of NLCB) and NL's $20,397–$38,193 income range.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-31",
+  "videoAngle": "Newfoundland & Labrador Child Benefit 2026–27 tiered rates, $150/month nutrition supplement and $1 eligibility trigger.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "Opening paragraph answers the query directly (71 words). Question H2s and FAQ items open with answer paragraphs."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "No invented quotes, fabricated first-person experience, fake tests, or reviewed-by claims; examples are labelled illustrations."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "ontario-guaranteed-annual-income-system-gains",
+  "title": "Ontario GAINS: 2026–27 Rates, Income Limits and GIS Clawback",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "provincial-programs",
+  "targetQuery": "ontario gains rates income limits 2026",
+  "secondaryQueries": [
+    "ontario guaranteed annual income system maximum payment",
+    "ontario gains private income limit 4416",
+    "ontario gains payment dates 25th",
+    "ontario gains gis combined clawback"
+  ],
+  "infoGain": "Combines Ontario's 2026–27 GAINS maximum ($92/month) and private income caps ($4,416 single, $8,832 couple) with Ontario's official October–December 2026 rate-table CSV to show why every $24 of annual private income cuts GAINS by $0.50/month and GIS by $1.00/month — a 75% combined reduction.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-31",
+  "videoAngle": "Ontario GAINS 2026–27 rates, private income limits and the 75% combined GIS + GAINS clawback explained.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "Opening paragraph answers the query directly (72 words). Question H2s and FAQ items open with answer paragraphs."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "No invented quotes, fabricated first-person experience, fake tests, or reviewed-by claims; examples are labelled illustrations."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}

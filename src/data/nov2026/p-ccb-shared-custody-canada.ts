@@ -150,6 +150,15 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/canada-child-benefit-optimization-canada/">Canada child benefit: the July reset</a> &middot; <a href="/blog/why-did-my-ccb-change/">Why did my CCB change?</a> &middot; <a href="/blog/separation-divorce-taxes-canada/">Separation and divorce taxes</a> &middot; <a href="/blog/common-law-taxes-benefits-canada/">Common-law status for taxes and benefits</a> &middot; <a href="/blog/child-disability-benefit-canada/">Child disability benefit</a></p>
 
+    <h2>More in this hub</h2>
+    <ul>
+        <li><a href="/blog/ontario-child-benefit-guide/">Ontario Child Benefit: 2026–27 amounts and threshold</a></li>
+        <li><a href="/blog/quebec-family-allowance-guide/">Quebec Family Allowance (Allocation famille)</a></li>
+        <li><a href="/blog/nova-scotia-child-benefit-guide/">Nova Scotia Child Benefit: 2026–27 rates</a></li>
+        <li><a href="/blog/new-brunswick-child-tax-benefit-guide/">New Brunswick Child Tax Benefit & NBWIS</a></li>
+        <li><a href="/blog/newfoundland-labrador-child-benefit-guide/">Newfoundland & Labrador Child Benefit & ECNS</a></li>
+    </ul>
+
     ${batchFooter(D, 'Government Benefits', disclaimer)}
 
 </div>`;

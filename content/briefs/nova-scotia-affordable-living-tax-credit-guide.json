@@ -1,0 +1,40 @@
+{
+  "slug": "nova-scotia-affordable-living-tax-credit-guide",
+  "title": "Nova Scotia Affordable Living Tax Credit: 2026–27 Amounts",
+  "family": "core",
+  "category": "government-benefits",
+  "subcategory": "provincial-programs",
+  "targetQuery": "nova scotia affordable living tax credit 2026",
+  "secondaryQueries": [
+    "nova scotia affordable living tax credit 255",
+    "nsaltc income threshold 30000",
+    "nova scotia affordable living tax credit payment dates 2027",
+    "nsaltc calculation 5 percent phase out"
+  ],
+  "infoGain": "Breaks down CRA's 2026–27 NSALTC rules ($255 base + $60/child, 5% reduction above $30,000 AFNI) alongside exact zero-out cutoffs by family size ($35,100 single/couple to $38,700 for three children) and 2027 quarterly dates.",
+  "ebook": "government-benefits-guide",
+  "money": false,
+  "offers": [],
+  "publishDate": "2026-12-31",
+  "videoAngle": "Nova Scotia Affordable Living Tax Credit 2026–27 amounts, $30,000 phase-out math and 2027 quarterly dates.",
+  "agentChecks": {
+    "2a": {
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "Opening paragraph answers the query directly (67 words). Question H2s and FAQ items open with answer paragraphs."
+    },
+    "4a": {
+      "pass": true,
+      "by": "fresh cloud-agent source checker 2026-12-31",
+      "on": "2026-12-31",
+      "note": "No invented quotes, fabricated first-person experience, fake tests, or reviewed-by claims; examples are labelled illustrations."
+    },
+    "6a": {
+      "pass": null,
+      "by": "",
+      "on": "",
+      "note": "money pages only: picks by buyer type, one CTA per pick, non-affiliate option shown"
+    }
+  }
+}
