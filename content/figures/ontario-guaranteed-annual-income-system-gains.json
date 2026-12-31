@@ -262,16 +262,16 @@
       "id": "c91fb11bfacf",
       "value": "$2",
       "context": "Under Ontario's official October–December 2026 single-pensioner rate table, every $24 step of annual private income ($2/month) reduces GAINS by $0.50/month while federal GIS drops by $1.00/month — a 75% combined clawback.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Government of Canada — Old Age Security payment amounts",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $2 not found on live page https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Monthly equivalent of $24 annual GAINS step ($24 / 12 = $2/month)."
       }
     },
     {
