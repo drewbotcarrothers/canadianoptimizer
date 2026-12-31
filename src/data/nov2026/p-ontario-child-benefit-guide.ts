@@ -106,7 +106,7 @@ Low- to moderate-income Ontario families raising children under 18 receive a tax
 
 <ul>
 <li><strong>Shared custody (40% to 60% time with each parent):</strong> Each eligible parent receives <strong>50%</strong> of the OCB amount they would have received if the child lived with them full-time, calculated separately using each parent's own household AFNI. See our detailed guide on <a href="/blog/ccb-shared-custody-canada/">CCB and shared custody in Canada</a>.</li>
-<li><strong>Change in marital status:</strong> If you separate for at least 90 consecutive days, marry, or begin a common-law relationship (after 12 months of living together, or immediately if you share a child), notify the CRA promptly. Recomputing AFNI on one income instead of two after a separation often restores full OCB eligibility.</li>
+<li><strong>Change in marital status:</strong> If you separate due to a relationship breakdown, marry, or begin a common-law relationship (after 12 months of living together, or immediately if you share a child), notify the CRA promptly. Recomputing AFNI on one income instead of two after a separation often restores full OCB eligibility.</li>
 <li><strong>Moving into or out of Ontario:</strong> Because OCB is funded by Ontario, moving to Quebec, Alberta, or BC switches your provincial child benefit to that province's program (for example, the <a href="/blog/quebec-family-allowance-guide/">Quebec Family Allowance</a> or <a href="/blog/alberta-child-and-family-benefit-guide/">Alberta Child and Family Benefit</a>).</li>
 </ul>
 
@@ -166,7 +166,7 @@ Low- to moderate-income Ontario families raising children under 18 receive a tax
 <li><strong>Late or missing T1 tax return by either spouse:</strong> The CRA cannot calculate AFNI until both spouses' 2025/2026 returns are assessed. Filing the missing return restores payments retroactively.</li>
 <li><strong>A child turning 18:</strong> OCB ends the month after a child's 18th birthday, just like the federal CCB.</li>
 <li><strong>Prior-year income rose above $26,865:</strong> One-time taxable events — such as an RRSP withdrawal, taxable capital gain, or lump-sum retroactive pay — push line 23600 higher and reduce OCB for the entire following July–June cycle.</li>
-<li><strong>Unreported separation or shared-custody update:</strong> Failing to update marital status after 90 days of separation keeps both ex-spouses' incomes combined on your benefit notice.</li>
+<li><strong>Unreported separation or shared-custody update:</strong> Failing to update marital status after a separation keeps both ex-spouses' incomes combined on your benefit notice.</li>
 <li><strong>CRA review letter unanswered:</strong> If the CRA sends a request to confirm residency or primary caregiver status in CRA My Account, respond promptly with supporting documents (school records, lease, or childcare receipts) so payments do not pause.</li>
 </ol>
 

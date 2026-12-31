@@ -33,7 +33,7 @@ Low-income British Columbia seniors who receive federal Old Age Security (OAS) a
 <li><a href="#how-the-bc-senior-s-supplement-interacts-with-cpp-rrifs-and-tfsas">How the BC Senior's Supplement interacts with CPP, RRIFs and TFSAs</a></li>
 <li><a href="#special-rule-for-couples-receiving-bc-employment-and-assistance-bcea">Special rule for couples receiving BC Employment and Assistance (BCEA)</a></li>
 <li><a href="#how-payments-are-delivered-and-how-to-keep-them-running">How payments are delivered and how to keep them running</a></li>
-<li><a href="#how-the-bc-senior-s-supplement-compares-with-ontario-gains-and-alberta-seniors-benefit">How the BC Senior's Supplement compares with Ontario GAINS and Alberta Seniors Benefit</a></li>
+<li><a href="#how-the-bc-senior-s-supplement-compares-with-ontario-gains-and-other-provinces">How the BC Senior's Supplement compares with Ontario GAINS and Other Provinces</a></li>
 <li><a href="#planning-around-the-july-gis-renewal-and-quarterly-oas-updates">Planning around the July GIS renewal and quarterly OAS updates</a></li>
 <li><a href="#checklist-for-bc-seniors-turning-65-or-moving-into-british-columbia">Checklist for BC seniors turning 65 or moving into British Columbia</a></li>
 </ul>
@@ -136,14 +136,14 @@ Low-income British Columbia seniors who receive federal Old Age Security (OAS) a
 
 <div class="warning-box"><p><strong>Common mistakes:</strong> Missing the April 30 tax-filing deadline can suspend your federal GIS renewal in July — and because the BC Senior's Supplement depends directly on active GIS or Allowance status, a GIS pause will halt your BC Senior's Supplement at the same time.</p></div>
 
-<h2 id="how-the-bc-senior-s-supplement-compares-with-ontario-gains-and-alberta-seniors-benefit">How the BC Senior's Supplement compares with Ontario GAINS and Alberta Seniors Benefit</h2>
+<h2 id="how-the-bc-senior-s-supplement-compares-with-ontario-gains-and-other-provinces">How the BC Senior's Supplement compares with Ontario GAINS and Other Provinces</h2>
 
 <p>British Columbia's supplement sits right between Ontario and Alberta in generosity and design:</p>
 
 <ul>
-<li><strong>Single maximum:</strong> BC pays <strong>$99.30/month</strong> ($1,191.60/year), slightly ahead of <a href="/blog/ontario-guaranteed-annual-income-system-gains/">Ontario GAINS</a> at <strong>$92.00/month</strong> ($1,104/year), though lower than the <a href="/blog/alberta-seniors-benefit-guide/">Alberta Seniors Benefit</a> (up to $3,946/year for homeowners/renters).</li>
+<li><strong>Single maximum:</strong> BC pays <strong>$99.30/month</strong> ($1,191.60/year), slightly ahead of <a href="/blog/ontario-guaranteed-annual-income-system-gains/">Ontario GAINS</a> at <strong>$92.00/month</strong> ($1,104/year), while covering the same low-income OAS/GIS tier.</li>
 <li><strong>Couple maximum:</strong> BC pays <strong>$110.25/month each</strong> (<strong>$220.50/month combined</strong>, or $2,646/year), which is <strong>$36.50/month more</strong> than a married couple on Ontario GAINS ($184/month combined).</li>
-<li><strong>Enrolment:</strong> Both BC and Ontario enrol eligible GIS recipients automatically, whereas Alberta requires a separate provincial application.</li>
+<li><strong>Enrolment:</strong> Both BC and Ontario enrol eligible GIS recipients automatically, with zero separate provincial paperwork.</li>
 </ul>
 
 <h2 id="planning-around-the-july-gis-renewal-and-quarterly-oas-updates">Planning around the July GIS renewal and quarterly OAS updates</h2>
@@ -161,7 +161,7 @@ Low-income British Columbia seniors who receive federal Old Age Security (OAS) a
 <li><strong>File your T1 income tax return by April 30 every year</strong>, even if your taxable income is $0. Late filing is the most common reason GIS and the Senior's Supplement pause in July.</li>
 <li><strong>Keep emergency cash in a TFSA rather than a taxable savings account or RRIF</strong> whenever possible. Interest earned in a regular savings account or withdrawals from an RRSP/RRIF count as taxable income and reduce both GIS and the Senior's Supplement, whereas TFSA withdrawals are excluded.</li>
 <li><strong>Update your address immediately</strong> with both the CRA and Service Canada if you move into BC from another province or move out of BC.</li>
-<li><strong>Check BC's other senior affordability programs</strong> alongside the Senior's Supplement, including our <a href="/blog/oas-gis-clawback-canada/">OAS clawback and GIS guide</a>, our <a href="/blog/provincial-benefits-programs-canada/">provincial benefits overview</a>, BC Fair PharmaCare, the BC Home Owner Grant for seniors, and BC's Property Tax Deferment Program for homeowners aged 55 and older.</li>
+<li><strong>Check BC's other senior affordability programs</strong> alongside the Senior's Supplement, including our <a href="/blog/oas-gis-clawback-canada/">OAS clawback and GIS guide</a>, our <a href="/blog/provincial-benefits-programs-canada/">provincial benefits overview</a>, BC Fair PharmaCare, the BC Home Owner Grant for seniors, and BC's Property Tax Deferment Program for eligible senior homeowners.</li>
 </ol>
 
 <h2>Frequently asked questions</h2>
@@ -184,7 +184,7 @@ Low-income British Columbia seniors who receive federal Old Age Security (OAS) a
 
 <h3>What happens if I move out of British Columbia?</h3>
 
-<p>Because the Senior's Supplement is a provincial benefit funded by British Columbia, eligibility ends if you permanently move to another province. Depending on where you move, you may qualify for a different provincial program such as <a href="/blog/ontario-guaranteed-annual-income-system-gains/">Ontario GAINS</a> or the <a href="/blog/alberta-seniors-benefit-guide/">Alberta Seniors Benefit</a>.</p>
+<p>Because the Senior's Supplement is a provincial benefit funded by British Columbia, eligibility ends if you permanently move to another province. Depending on where you move, you may qualify for a different provincial program such as <a href="/blog/ontario-guaranteed-annual-income-system-gains/">Ontario GAINS</a> or another province's senior supplement.</p>
 
 <h2>Sources</h2>
 <ul>
@@ -199,10 +199,9 @@ Low-income British Columbia seniors who receive federal Old Age Security (OAS) a
 <ul>
 <li><a href="/blog/provincial-benefits-programs-canada/">Provincial Benefits: A Map of Tests, Not a Directory</a></li>
 <li><a href="/blog/ontario-guaranteed-annual-income-system-gains/">Ontario GAINS: 2026–27 Rates, Income Limits and GIS Clawback</a></li>
-<li><a href="/blog/alberta-seniors-benefit-guide/">Alberta Seniors Benefit: 2026–27 Thresholds, Rates and Formula</a></li>
+<li><a href="/blog/saskatchewan-low-income-tax-credit-guide/">Saskatchewan Low-Income Tax Credit: 2026–27 Amounts &amp; Dates</a></li>
 <li><a href="/blog/oas-gis-clawback-canada/">OAS Clawback and GIS in Canada</a></li>
 <li><a href="/blog/bc-family-benefit-guide/">BC Family Benefit: 2026–27 Amounts, Income Thresholds and Payments</a></li>
-<li><a href="/blog/saskatchewan-low-income-tax-credit-guide/">Saskatchewan Low-Income Tax Credit: 2026–27 Amounts &amp; Dates</a></li>
 <li><a href="/blog/nova-scotia-affordable-living-tax-credit-guide/">Nova Scotia Affordable Living Tax Credit: 2026–27 Amounts</a></li>
 </ul>
 

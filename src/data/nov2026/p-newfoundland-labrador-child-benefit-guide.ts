@@ -157,7 +157,7 @@ Newfoundland and Labrador pays the highest monthly per-child provincial benefit 
 
 <ul>
 <li><strong>Shared custody (40% to 60% time with each parent):</strong> Each eligible parent receives 50% of the NLCB and ECNS entitlement they would receive if the child lived with them full-time, calculated independently using each parent's own household AFNI.</li>
-<li><strong>Separation or divorce:</strong> Once you have lived apart for at least 90 consecutive days due to a relationship breakdown, update your marital status in CRA My Account so your AFNI is recalculated on your single income alone.</li>
+<li><strong>Separation or divorce:</strong> Once you have lived apart due to a relationship breakdown, update your marital status in CRA My Account so your AFNI is recalculated on your single income alone.</li>
 <li><strong>Moving provinces:</strong> Moving into or out of Newfoundland and Labrador automatically updates your provincial child benefit once you update your address with the CRA. If you move out of NL, NLCB and ECNS stop and your new province's CRA-administered child benefit (if any) starts automatically.</li>
 </ul>
 

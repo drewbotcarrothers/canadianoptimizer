@@ -117,7 +117,7 @@ Low- and modest-income Saskatchewan households receive an automatic quarterly ta
 
 <ol>
 <li><strong>Saskatchewan residency:</strong> You must be a resident of Saskatchewan for income tax purposes.</li>
-<li><strong>Age or family status:</strong> You meet the federal CGEB eligibility criteria (generally 19 or older, or under 19 if you have/had a spouse or common-law partner or are a parent living with your child).</li>
+<li><strong>Age or family status:</strong> You meet the federal CGEB eligibility criteria (for residents filing a Saskatchewan personal income tax and benefit return).</li>
 <li><strong>Annual tax filing:</strong> You (and your spouse or common-law partner, if applicable) must file a T1 income tax and benefit return every year, even if you have zero income.</li>
 <li><strong>Income within range:</strong> Your prior-year adjusted family net income is below the phase-out cutoff for your household size (up to $81,668 for a maximum-entitlement family in 2026–27).</li>
 </ol>
@@ -196,7 +196,6 @@ Low- and modest-income Saskatchewan households receive an automatic quarterly ta
 <li><a href="/blog/quebec-solidarity-tax-credit/">Quebec Solidarity Tax Credit: Who Qualifies and How Much You Get</a></li>
 <li><a href="/blog/ontario-guaranteed-annual-income-system-gains/">Ontario GAINS: 2026–27 Rates, Income Limits and GIS Clawback</a></li>
 <li><a href="/blog/bc-senior-supplement-guide/">BC Senior's Supplement: 2026 Rates, Eligibility and Payments</a></li>
-<li><a href="/blog/alberta-seniors-benefit-guide/">Alberta Seniors Benefit: 2026–27 Thresholds, Rates and Formula</a></li>
 </ul>
 
 <div class="cta-section">

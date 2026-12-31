@@ -12,10 +12,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -76,26 +76,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "3da72d858285",
       "value": "$81,668,",
       "context": "The credit begins phasing out above $39,345 in adjusted family net income and ends at $81,668, paid quarterly with the federal CGEB.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC phase-out end $81,668 restated from CRA."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -140,10 +140,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $181 × 2 = $362."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -188,10 +188,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -204,10 +204,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -220,10 +220,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -236,10 +236,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -252,10 +252,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -295,15 +295,15 @@
       "value": "26",
       "context": "Under The Saskatchewan Affordability Act, SLITC amounts increase by 5% per year on top of annual inflation indexation over four years (up from $1,196 maximum in 2025–26 to $1,282 in 2026–27).",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -327,15 +327,15 @@
       "value": "27",
       "context": "Under The Saskatchewan Affordability Act, SLITC amounts increase by 5% per year on top of annual inflation indexation over four years (up from $1,196 maximum in 2025–26 to $1,282 in 2026–27).",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -348,10 +348,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -428,10 +428,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -439,15 +439,15 @@
       "value": "27",
       "context": "What is the Saskatchewan Low-Income Tax Credit (SLITC) and how much does it pay in 2026–27?",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -455,15 +455,15 @@
       "value": "25",
       "context": "How the Saskatchewan Affordability Act boosted SLITC from 2024–25 to 2026–27",
       "kind": "sourced",
-      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
-      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -471,15 +471,15 @@
       "value": "27",
       "context": "How the Saskatchewan Affordability Act boosted SLITC from 2024–25 to 2026–27",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -492,10 +492,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -508,10 +508,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -524,10 +524,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -540,10 +540,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -556,10 +556,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -572,10 +572,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -588,26 +588,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "7c2db9de1d99",
       "value": "$1,282,",
       "context": "$1,282 maximum annual credit per family ($460 + $460 + $181 + $181 = $1,282, or $320.50 per quarter )",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC $460 + $460 + $181 × 2 = $1,282."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -620,10 +620,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 ÷ 4 = $320.50."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -631,15 +631,15 @@
       "value": "$0",
       "context": "Even a resident with $0 in taxable income qualifies for the maximum payment simply by filing a Saskatchewan T1 income tax and benefit return ( Government of Saskatchewan ).",
       "kind": "example",
-      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
@@ -647,15 +647,15 @@
       "value": "27",
       "context": "Household configuration Annual maximum (2026–27) Quarterly payment (÷ 4) 2025–26 annual comparison",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -663,15 +663,15 @@
       "value": "26",
       "context": "Household configuration Annual maximum (2026–27) Quarterly payment (÷ 4) 2025–26 annual comparison",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -684,10 +684,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -700,10 +700,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -716,10 +716,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -732,10 +732,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -748,10 +748,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -764,10 +764,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -780,10 +780,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $460 + $460 + $181 = $1,101."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -796,10 +796,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1,101 ÷ 4 = $275.25."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -812,10 +812,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2025-26 comparison amount $1,027 printed in context."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -828,10 +828,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -844,10 +844,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 ÷ 4 = $320.50."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -860,10 +860,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -876,10 +876,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -892,10 +892,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -908,10 +908,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -924,10 +924,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -940,10 +940,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -956,10 +956,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -972,10 +972,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -988,10 +988,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1004,10 +1004,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1020,10 +1020,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1036,10 +1036,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1052,10 +1052,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1063,15 +1063,15 @@
       "value": "$920",
       "context": "However, a single parent with one child can claim the $460 spousal/eligible-dependant amount for their first child ($460 + $460 = $920/year ), and then add $181 each for a second and third child up to the same $1,282 family ceiling ( CRA Saskatchewan ).",
       "kind": "derived",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $460 + $460 = $920."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1084,10 +1084,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1100,10 +1100,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1116,10 +1116,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1132,10 +1132,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1148,10 +1148,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1164,10 +1164,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1180,10 +1180,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1196,10 +1196,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1212,10 +1212,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1228,10 +1228,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1244,10 +1244,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1260,10 +1260,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1276,10 +1276,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1292,10 +1292,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1303,15 +1303,15 @@
       "value": "$172",
       "context": "That represents a $172 per year (+15.5%) increase for a qualifying family of four in just two benefit years, with Saskatchewan's December 29, 2026 affordability announcement confirming continuing provincial tax-relief measures heading into 2027 ( Saskatchewan December 29, 2026 release ).",
       "kind": "derived",
-      "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2026/december/29/affordability-measures-saving-saskatchewan-families-more-money-in-2027",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 − $1,110 = $172."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1319,15 +1319,15 @@
       "value": "15.5%",
       "context": "That represents a $172 per year (+15.5%) increase for a qualifying family of four in just two benefit years, with Saskatchewan's December 29, 2026 affordability announcement confirming continuing provincial tax-relief measures heading into 2027 ( Saskatchewan December 29, 2026 release ).",
       "kind": "derived",
-      "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2026/december/29/affordability-measures-saving-saskatchewan-families-more-money-in-2027",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $172 / $1,110 ≈ 15.5%."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -1340,10 +1340,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/government/news-and-media/2026/december/29/affordability-measures-saving-saskatchewan-families-more-money-in-2027) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1356,10 +1356,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1372,10 +1372,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1388,10 +1388,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1404,10 +1404,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1420,10 +1420,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1436,10 +1436,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1452,26 +1452,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "ac43a38a3e52",
       "value": "$0",
       "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
-      "kind": "derived",
-      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "kind": "example",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: zero residual / zero income."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
@@ -1479,15 +1479,15 @@
       "value": "0.0288",
       "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
       "kind": "derived",
-      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2.88% phase-out rate."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1495,15 +1495,15 @@
       "value": "$44,514",
       "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
       "kind": "derived",
-      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 ÷ 0.0288 ≈ $44,514."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1516,10 +1516,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1527,15 +1527,15 @@
       "value": "$83,859",
       "context": "The reduction rate is 2.88% of adjusted family net income above the threshold , as published on saskatchewan.ca (and you can verify why a family at the $1,282 maximum reaches $0 near the top of the window: $1,282 ÷ 0.0288 = $44,514 above threshold, or roughly $81,668–$83,859 depending on exact statutory rounding/indexing of the reduction factor).",
       "kind": "derived",
-      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $39,345 + $44,514 = $83,859."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1548,10 +1548,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1564,26 +1564,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "c2b65c33f4f6",
       "value": "$0",
       "context": "Because the phase-out starts at the same $39,345 threshold for every household size, a single adult ($460 max) phases out to $0 much earlier than a family of four ($1,282 max):",
-      "kind": "derived",
-      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "kind": "example",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: zero residual / zero income."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
@@ -1596,10 +1596,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1612,10 +1612,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1628,10 +1628,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1644,10 +1644,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2.88% phase-out rate."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1660,26 +1660,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $460 ÷ 0.0288 ≈ $15,972."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "7442ae835d99",
       "value": "$39,345,",
       "context": "Single adult ($460 max): At a 2.88% phase-out rate, $460 ÷ 0.0288 ≈ $15,972 above $39,345, meaning a single individual phases out around $55,317 in AFNI.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC threshold $39,345 restated."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1692,10 +1692,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $39,345 + $15,972 = $55,317."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1708,10 +1708,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $460 + $460 = $920."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1724,10 +1724,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2.88% phase-out rate."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1740,26 +1740,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $920 ÷ 0.0288 ≈ $31,944."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "879e7df3b563",
       "value": "$39,345,",
       "context": "Couple, no children ($920 max): $920 ÷ 0.0288 ≈ $31,944 above $39,345, phasing out around $71,289 .",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC threshold $39,345 restated."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1772,10 +1772,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $39,345 + $31,944 = $71,289."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1788,10 +1788,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1804,10 +1804,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1820,122 +1820,122 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
       "id": "07448fa53f37",
       "value": "19",
       "context": "Suppose an illustrative Saskatchewan couple with two children under 19 reports a 2025 adjusted family net income (line 23600 combined) of $54,345 — which is $15,000 above the $39,345 threshold.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "d9c7c79e2b70",
       "value": "$54,345",
       "context": "Suppose an illustrative Saskatchewan couple with two children under 19 reports a 2025 adjusted family net income (line 23600 combined) of $54,345 — which is $15,000 above the $39,345 threshold.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "77de520a332a",
       "value": "$15,000",
       "context": "Suppose an illustrative Saskatchewan couple with two children under 19 reports a 2025 adjusted family net income (line 23600 combined) of $54,345 — which is $15,000 above the $39,345 threshold.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "f6c6226da89a",
       "value": "$39,345",
       "context": "Suppose an illustrative Saskatchewan couple with two children under 19 reports a 2025 adjusted family net income (line 23600 combined) of $54,345 — which is $15,000 above the $39,345 threshold.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "6a6bdb6ae68e",
       "value": "27",
       "context": "Using the official 2026–27 maximum ($1,282) and Saskatchewan's published 2.88% reduction rate:",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
+      "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "df7952801b4e",
       "value": "$1,282",
       "context": "Using the official 2026–27 maximum ($1,282) and Saskatchewan's published 2.88% reduction rate:",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "ca50f89a6a50",
       "value": "2.88%",
       "context": "Using the official 2026–27 maximum ($1,282) and Saskatchewan's published 2.88% reduction rate:",
-      "kind": "example",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
+      "kind": "sourced",
+      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
+      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
+      "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1948,10 +1948,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1964,10 +1964,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1980,10 +1980,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1996,10 +1996,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2012,10 +2012,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2028,10 +2028,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2044,10 +2044,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: illustrative SLITC income-over-threshold $15,000."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
@@ -2060,10 +2060,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: SLITC 2.88% phase-out rate."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
@@ -2076,10 +2076,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $15,000 × 2.88% = $432.00."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
@@ -2092,10 +2092,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 − $432 = $850.00."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -2108,10 +2108,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 − $432 = $850.00."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -2124,106 +2124,90 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $850 ÷ 4 = $212.50."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "e71f6e23aec6",
       "value": "$5,000",
       "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "5687859327e9",
       "value": "$54,345",
       "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "f27817e01a13",
       "value": "$49,345",
       "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "54d95767ca69",
       "value": "$144.00",
       "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "0e16cc0a3486",
       "value": "2.88%",
       "context": "If that same illustrative couple contributed $5,000 to an RRSP for 2025 (lowering AFNI from $54,345 to $49,345), their SLITC would increase by $144.00/year ($5,000 × 2.88%) — on top of their income tax refund and any increase in the federal Canada Child Benefit and Canada Groceries and Essentials Benefit.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
-      }
-    },
-    {
-      "id": "655cbe182eb6",
-      "value": "19",
-      "context": "Age or family status: You meet the federal CGEB eligibility criteria (generally 19 or older, or under 19 if you have/had a spouse or common-law partner or are a parent living with your child).",
-      "kind": "sourced",
-      "sourceUrl": "https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit",
-      "sourceName": "Government of Saskatchewan — Low-Income Tax Credit",
-      "asOf": "2026-12-31",
-      "derivedFrom": [],
-      "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value 19 not found on live page https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
@@ -2236,10 +2220,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2247,15 +2231,15 @@
       "value": "27",
       "context": "Income within range: Your prior-year adjusted family net income is below the phase-out cutoff for your household size (up to $81,668 for a maximum-entitlement family in 2026–27).",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2268,10 +2252,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2284,10 +2268,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2300,10 +2284,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2316,10 +2300,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2327,15 +2311,15 @@
       "value": "10",
       "context": "If a payment does not arrive on the scheduled date, the CRA asks recipients to wait 10 working days from the payment date before contacting the CRA at 1-800-959-8281 ( CRA Payment Dates ; Government of Saskatchewan ).",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value 10 not found on live page https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2348,10 +2332,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.saskatchewan.ca/residents/taxes-and-investments/tax-credits/low-income-tax-credit) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2364,10 +2348,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2380,10 +2364,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2396,10 +2380,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2412,10 +2396,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
@@ -2428,10 +2412,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2439,15 +2423,15 @@
       "value": "27",
       "context": "Saskatchewan SLITC (2026–27): Up to $460 single / $1,282 family of four; phase-out starts at $39,345 and extends to $81,668 .",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2460,10 +2444,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2476,10 +2460,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2492,10 +2476,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2508,10 +2492,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2524,10 +2508,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2540,10 +2524,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2556,10 +2540,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2572,10 +2556,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2588,10 +2572,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2604,10 +2588,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2615,15 +2599,15 @@
       "value": "27",
       "context": "What is the maximum Saskatchewan Low-Income Tax Credit for 2026–27?",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2636,10 +2620,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2652,10 +2636,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2668,10 +2652,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2679,15 +2663,15 @@
       "value": "$320.50",
       "context": "For July 2026 to June 2027, the maximum annual SLITC is $460 for an individual, $460 for a spouse, common-law partner or eligible dependant, and $181 per child (up to two children), for a maximum of $1,282 per year ($320.50 per quarter) per family ( CRA Saskatchewan ).",
       "kind": "derived",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
+      "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1,282 ÷ 4 = $320.50."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -2695,15 +2679,15 @@
       "value": "27",
       "context": "What is the income limit for the Saskatchewan Low-Income Tax Credit in 2026–27?",
       "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html",
-      "sourceName": "Canada Revenue Agency — Province of Saskatchewan provincial and territorial programs (SLITC)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "sourceName": "Canada Revenue Agency — Payment dates for CRA-administered benefits and credits",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2716,10 +2700,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2732,10 +2716,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2748,10 +2732,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-saskatchewan.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2764,10 +2748,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2780,10 +2764,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2796,10 +2780,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2812,10 +2796,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     }
   ]

@@ -162,7 +162,7 @@ Low- and modest-income Nova Scotia families raising children under 18 receive an
 
 <ul>
 <li><strong>Shared custody (40% to 60% time):</strong> Each eligible parent receives 50% of the NSCB entitlement they would receive if the child lived with them full-time, calculated independently from each parent's own AFNI. For example, if one parent's AFNI is below $26,000 while the other earns $60,000, the lower-income parent still receives <strong>50% of $127.08</strong> (<strong>$63.54/month</strong> per shared child) while the higher-income parent receives $0.</li>
-<li><strong>Separation or divorce:</strong> After living apart for at least 90 consecutive days due to a relationship breakdown, update your marital status in CRA My Account (or Form RC65). Removing the higher-earning ex-spouse's income from AFNI can restore full NSCB payments for the custodial parent.</li>
+<li><strong>Separation or divorce:</strong> After living apart due to a relationship breakdown, update your marital status in CRA My Account (or Form RC65). Removing the higher-earning ex-spouse's income from AFNI can restore full NSCB payments for the custodial parent.</li>
 <li><strong>Newborns and newcomers:</strong> Registering a newborn at birth (or applying through CRA My Account upon moving to Nova Scotia) automatically enrols the child for both CCB and NSCB with no separate provincial form.</li>
 <li><strong>Annual April 30 tax filing:</strong> Both spouses must file a T1 income tax return every year, even if one or both had $0 income, so the CRA can recalculate NSCB automatically for the July 20 reset.</li>
 </ul>

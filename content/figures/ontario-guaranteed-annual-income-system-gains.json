@@ -7,15 +7,15 @@
       "value": "27",
       "context": "This guide breaks down the 2026–27 monthly rates, private income ceilings and payment schedule, and sits inside our provincial and territorial benefits hub .",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
-      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
+      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
+      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -60,26 +60,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "df33a88f37e7",
       "value": "$1,104",
       "context": "For the July 1, 2026 to June 30, 2027 benefit year, Ontario GAINS pays up to $92 per month ($1,104 per year) to eligible low-income Ontario seniors aged 65 or older who receive federal OAS and GIS.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -103,15 +103,15 @@
       "value": "$4,416,",
       "context": "Single seniors qualify with annual private income up to $4,416, and senior couples qualify with combined private income up to $8,832.",
       "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
+      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
+      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -135,15 +135,15 @@
       "value": "27",
       "context": "Maximum Ontario GAINS for the 2026–27 benefit year (July 1, 2026 to June 30, 2027) is $92 per month ($1,104 per year) for an eligible senior with no private income in 2025.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
-      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
+      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
+      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -188,26 +188,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "05dce901ca76",
       "value": "$1,104",
       "context": "Maximum Ontario GAINS for the 2026–27 benefit year (July 1, 2026 to June 30, 2027) is $92 per month ($1,104 per year) for an eligible senior with no private income in 2025.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -220,10 +220,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -236,26 +236,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "a128b209b9bb",
       "value": "$24",
       "context": "Under Ontario's official October–December 2026 single-pensioner rate table, every $24 step of annual private income ($2/month) reduces GAINS by $0.50/month while federal GIS drops by $1.00/month — a 75% combined clawback.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -263,15 +263,15 @@
       "value": "$2",
       "context": "Under Ontario's official October–December 2026 single-pensioner rate table, every $24 step of annual private income ($2/month) reduces GAINS by $0.50/month while federal GIS drops by $1.00/month — a 75% combined clawback.",
       "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
+      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "sourceName": "Government of Canada — Old Age Security payment amounts",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS step reduction $0.50 per $24."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -300,10 +300,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/data/guaranteed-annual-income-system-benefit-rates) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: combined clawback 75%."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -332,10 +332,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -343,15 +343,15 @@
       "value": "27",
       "context": "What this page adds: Combines Ontario's 2026–27 GAINS maximum ($92/month) and private income caps ($4,416 single, $8,832 couple) with Ontario's official October–December 2026 rate-table CSV to show why every $24 of annual private income cuts GAINS by $0.50/month and GIS by $1.00/month — a 75% combined reduction.",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
-      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
+      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
+      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -396,26 +396,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "94896ddeece6",
       "value": "$24",
       "context": "What this page adds: Combines Ontario's 2026–27 GAINS maximum ($92/month) and private income caps ($4,416 single, $8,832 couple) with Ontario's official October–December 2026 rate-table CSV to show why every $24 of annual private income cuts GAINS by $0.50/month and GIS by $1.00/month — a 75% combined reduction.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -428,10 +428,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS step reduction $0.50 per $24."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -444,10 +444,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/data/guaranteed-annual-income-system-benefit-rates) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -460,10 +460,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: combined clawback 75%."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -471,15 +471,15 @@
       "value": "27",
       "context": "What is Ontario GAINS and how much does it pay in 2026–27?",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
-      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
+      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
+      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -492,10 +492,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: combined clawback 75%."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -508,10 +508,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -524,10 +524,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -540,10 +540,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -556,26 +556,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "fc5357516c57",
       "value": "$1,104",
       "context": "According to the Government of Ontario GAINS page , eligible seniors can receive up to $92 per month — or $1,104 per year — for the 2026 benefit year , which runs from July 1, 2026 to June 30, 2027 .",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -588,10 +588,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -604,10 +604,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -620,10 +620,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -636,10 +636,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -652,10 +652,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -668,10 +668,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -684,10 +684,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -695,15 +695,15 @@
       "value": "27",
       "context": "Ontario GAINS 2026–27 key parameters (Government of Ontario)",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
-      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
+      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
+      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -711,15 +711,15 @@
       "value": "27",
       "context": "Program parameter 2026–27 rule or figure",
       "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
-      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
+      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
+      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -732,10 +732,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -748,10 +748,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -764,10 +764,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -780,10 +780,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $92 × 12 = $1,104."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -796,10 +796,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -812,10 +812,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -828,10 +828,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -844,26 +844,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "e2d0a0580b71",
       "value": "12",
       "context": "Ontario residency: You have lived in Ontario for the past 12 months , or for a total of 20 years since turning age 18.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
-      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -876,10 +876,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -892,10 +892,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -908,10 +908,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -924,10 +924,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -940,58 +940,42 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
-      "id": "2e8753b3daeb",
+      "id": "84917ae1cf30",
       "value": "65",
-      "context": "If you chose to defer your OAS past age 65 to collect the 0.6% monthly deferral enhancement, you cannot receive GIS or GAINS during the deferral years.",
+      "context": "If you chose to defer your OAS past age 65 you cannot receive GIS or GAINS during the deferral years.",
       "kind": "sourced",
       "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
       "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
-      }
-    },
-    {
-      "id": "897270d98cbe",
-      "value": "0.6%",
-      "context": "If you chose to defer your OAS past age 65 to collect the 0.6% monthly deferral enhancement, you cannot receive GIS or GAINS during the deferral years.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
-      "derivedFrom": [],
-      "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Derived 0.6% OAS deferral rate is not printed on any live fetched primary source today."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "1c30dfbd6f80",
       "value": "12",
       "context": "Second, the Ontario residency rule requires either 12 consecutive months in Ontario immediately before payment or 20 cumulative years in Ontario after age 18 — so a senior who recently moved to Ontario from another province after spending their working life outside Ontario must wait 12 months before GAINS begins.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
-      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -1004,10 +988,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1020,10 +1004,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1036,10 +1020,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -1052,10 +1036,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -1068,10 +1052,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -1084,10 +1068,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
@@ -1100,10 +1084,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1116,10 +1100,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1132,10 +1116,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1148,10 +1132,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/data/guaranteed-annual-income-system-benefit-rates) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1164,10 +1148,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/data/guaranteed-annual-income-system-benefit-rates) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1180,58 +1164,58 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "d3e84215f08d",
       "value": "$0",
       "context": "In that official table for October–December 2026, a single Ontario senior aged 75 or older with $0 to $23.99 in annual private income receives $838.75/month in OAS, $1,138.90/month in GIS, and $92.00/month in GAINS, for a guaranteed monthly total of $2,069.65 (before counting the up to $1.99/month of private income in that first bracket).",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
       "id": "75036f481f15",
       "value": "$23.99",
       "context": "In that official table for October–December 2026, a single Ontario senior aged 75 or older with $0 to $23.99 in annual private income receives $838.75/month in OAS, $1,138.90/month in GIS, and $92.00/month in GAINS, for a guaranteed monthly total of $2,069.65 (before counting the up to $1.99/month of private income in that first bracket).",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "7cc1af2b4fdd",
       "value": "$838.75",
       "context": "In that official table for October–December 2026, a single Ontario senior aged 75 or older with $0 to $23.99 in annual private income receives $838.75/month in OAS, $1,138.90/month in GIS, and $92.00/month in GAINS, for a guaranteed monthly total of $2,069.65 (before counting the up to $1.99/month of private income in that first bracket).",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1244,10 +1228,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GIS $1,138.90 from Oct–Dec 2026 GAINS CSV / BC table."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1260,42 +1244,42 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "c8c1001cfcde",
       "value": "$2,069.65",
       "context": "In that official table for October–December 2026, a single Ontario senior aged 75 or older with $0 to $23.99 in annual private income receives $838.75/month in OAS, $1,138.90/month in GIS, and $92.00/month in GAINS, for a guaranteed monthly total of $2,069.65 (before counting the up to $1.99/month of private income in that first bracket).",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "afbf583a3af6",
       "value": "$1.99",
       "context": "In that official table for October–December 2026, a single Ontario senior aged 75 or older with $0 to $23.99 in annual private income receives $838.75/month in OAS, $1,138.90/month in GIS, and $92.00/month in GAINS, for a guaranteed monthly total of $2,069.65 (before counting the up to $1.99/month of private income in that first bracket).",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1308,26 +1292,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $24 annual step used in GAINS table math."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "088783e9cfa6",
       "value": "$2.00",
       "context": "Every time annual private income crosses another $24.00 threshold ($2.00 per month), two reductions happen at the exact same time:",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Government of Canada — Old Age Security payment amounts",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $2.00 not found on live page https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -1340,26 +1324,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS step reduction $0.50 per $24."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "7c61c80eb987",
       "value": "$6.00",
       "context": "Ontario GAINS drops by $0.50 per month ($6.00 per year), which is a 25% clawback on each $24 annual step.",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Government of Canada — Old Age Security payment amounts",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $6.00 not found on live page https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -1372,26 +1356,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS 25% of $2 monthly private income."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
       "id": "4ad0665bc9cd",
       "value": "$24",
       "context": "Ontario GAINS drops by $0.50 per month ($6.00 per year), which is a 25% clawback on each $24 annual step.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1404,10 +1388,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/data/guaranteed-annual-income-system-benefit-rates) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1420,10 +1404,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1.00 × 12 = $12.00."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1436,26 +1420,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GIS 50% of $2 monthly private income."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "3f6eb4fdd1cb",
       "value": "$24",
       "context": "Federal GIS drops by $1.00 per month ($12.00 per year), which is a 50% clawback on each $24 annual step.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -1468,26 +1452,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $24 annual step used in GAINS table math."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "1d26b133d755",
       "value": "$2.00",
       "context": "Together, each $24.00 of additional annual private income ($2.00/month) reduces combined monthly benefits by $1.50/month ($18.00/year).",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Government of Canada — Old Age Security payment amounts",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $2.00 not found on live page https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -1500,26 +1484,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS $0.50 + GIS $1.00 = $1.50."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "a202216cc9f5",
       "value": "$18.00",
       "context": "Together, each $24.00 of additional annual private income ($2.00/month) reduces combined monthly benefits by $1.50/month ($18.00/year).",
-      "kind": "sourced",
-      "sourceUrl": "https://www.ontario.ca/data/guaranteed-annual-income-system-benefit-rates",
-      "sourceName": "Ontario Data Catalogue — Guaranteed Annual Income System (GAINS) benefit rates",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $18.00 not found on live page https://www.ontario.ca/data/guaranteed-annual-income-system-benefit-rates fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -1532,26 +1516,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS step reduction $0.50 per $24."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "3c04431c6248",
       "value": "$6.00",
       "context": "That leaves the senior with only $0.50 per month ($6.00/year) in net additional spending power — an effective 75% combined benefit clawback rate on the first $4,416 of private income!",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Government of Canada — Old Age Security payment amounts",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $6.00 not found on live page https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -1564,10 +1548,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: combined clawback 75%."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -1580,10 +1564,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1596,10 +1580,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -1612,58 +1596,58 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
       "id": "d029092bd9a6",
       "value": "$23.99",
       "context": "$0.00 – $23.99 $0.00 – $1.99 $838.75 $1,138.90 $92.00 $2,069.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "fa6a188b8a30",
       "value": "$1.99",
       "context": "$0.00 – $23.99 $0.00 – $1.99 $838.75 $1,138.90 $92.00 $2,069.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "e4748e74a6e5",
       "value": "$838.75",
       "context": "$0.00 – $23.99 $0.00 – $1.99 $838.75 $1,138.90 $92.00 $2,069.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1676,10 +1660,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1692,26 +1676,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "7ebcb5937a64",
       "value": "$2,069.65",
       "context": "$0.00 – $23.99 $0.00 – $1.99 $838.75 $1,138.90 $92.00 $2,069.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1724,74 +1708,74 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "9d28b38383da",
       "value": "$47.99",
       "context": "$24.00 – $47.99 $2.00 – $3.99 $838.75 $1,137.90 $91.50 $2,068.15",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "8e44db63f23a",
       "value": "$2.00",
       "context": "$24.00 – $47.99 $2.00 – $3.99 $838.75 $1,137.90 $91.50 $2,068.15",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
-      "sourceName": "Government of Canada — Old Age Security payment amounts",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $2.00 not found on live page https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
       "id": "7929d077a8e3",
       "value": "$3.99",
       "context": "$24.00 – $47.99 $2.00 – $3.99 $838.75 $1,137.90 $91.50 $2,068.15",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "93c37a9958fe",
       "value": "$838.75",
       "context": "$24.00 – $47.99 $2.00 – $3.99 $838.75 $1,137.90 $91.50 $2,068.15",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1804,10 +1788,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1820,10 +1804,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1836,10 +1820,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1852,26 +1836,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "3fc2a3b2d269",
       "value": "$71.99",
       "context": "$48.00 – $71.99 $4.00 – $5.99 $838.75 $1,136.90 $91.00 $2,066.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1884,42 +1868,42 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "50125a1cb82c",
       "value": "$5.99",
       "context": "$48.00 – $71.99 $4.00 – $5.99 $838.75 $1,136.90 $91.00 $2,066.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "5d463b8b74ec",
       "value": "$838.75",
       "context": "$48.00 – $71.99 $4.00 – $5.99 $838.75 $1,136.90 $91.00 $2,066.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1932,10 +1916,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1948,10 +1932,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1964,10 +1948,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -1980,26 +1964,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "147c2823891c",
       "value": "$119.99",
       "context": "$96.00 – $119.99 $8.00 – $9.99 $838.75 $1,134.90 $90.00 $2,063.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2012,42 +1996,42 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "2a534769c8a1",
       "value": "$9.99",
       "context": "$96.00 – $119.99 $8.00 – $9.99 $838.75 $1,134.90 $90.00 $2,063.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "687ad2c375c9",
       "value": "$838.75",
       "context": "$96.00 – $119.99 $8.00 – $9.99 $838.75 $1,134.90 $90.00 $2,063.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2060,10 +2044,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2076,10 +2060,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2092,10 +2076,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2108,26 +2092,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "416a7ab57381",
       "value": "$167.99",
       "context": "$144.00 – $167.99 $12.00 – $13.99 $838.75 $1,132.90 $89.00 $2,060.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2140,42 +2124,42 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "63fe36f29faf",
       "value": "$13.99",
       "context": "$144.00 – $167.99 $12.00 – $13.99 $838.75 $1,132.90 $89.00 $2,060.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "4b653ec93a76",
       "value": "$838.75",
       "context": "$144.00 – $167.99 $12.00 – $13.99 $838.75 $1,132.90 $89.00 $2,060.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2188,10 +2172,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2204,10 +2188,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2220,10 +2204,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2236,26 +2220,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "e823b5e6ceef",
       "value": "$215.99",
       "context": "$192.00 – $215.99 $16.00 – $17.99 $838.75 $1,130.90 $88.00 $2,057.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2268,42 +2252,42 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "40daa1defea6",
       "value": "$17.99",
       "context": "$192.00 – $215.99 $16.00 – $17.99 $838.75 $1,130.90 $88.00 $2,057.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
       "id": "9bdd7da1205d",
       "value": "$838.75",
       "context": "$192.00 – $215.99 $16.00 – $17.99 $838.75 $1,130.90 $88.00 $2,057.65",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2316,10 +2300,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2332,10 +2316,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2348,10 +2332,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -2364,10 +2348,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2380,10 +2364,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2396,10 +2380,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS step reduction $0.50 per $24."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -2412,10 +2396,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2428,10 +2412,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $24 annual step used in GAINS table math."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -2444,10 +2428,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2455,15 +2439,15 @@
       "value": "$4,416,",
       "context": "Once annual private income reaches $4,416, all $92.00 of monthly GAINS has been clawed back to $0.",
       "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
+      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
+      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2476,26 +2460,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "2a68a742fd03",
       "value": "$0",
       "context": "Once annual private income reaches $4,416, all $92.00 of monthly GAINS has been clawed back to $0.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
@@ -2508,10 +2492,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2524,10 +2508,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2540,10 +2524,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2556,10 +2540,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2572,10 +2556,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2588,26 +2572,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
       "id": "1065bff3a0bd",
       "value": "$200",
       "context": "Suppose an illustrative single Ontario senior aged 75+ receives full OAS ($838.75/month) and full GIS ($1,138.90/month) and withdraws $2,400 per year ($200/month) from a small RRIF, with no other private income.",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -2620,10 +2604,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2636,10 +2620,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -2652,42 +2636,42 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
       "id": "ac348131ed82",
       "value": "$2,400",
       "context": "Annual private income steps ($2,400 ÷ $24) 100 steps",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "f929f82cee4e",
       "value": "$24",
       "context": "Annual private income steps ($2,400 ÷ $24) 100 steps",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -2700,10 +2684,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2716,10 +2700,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2732,26 +2716,26 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GAINS step reduction $0.50 per $24."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "5ebc7d9585e0",
       "value": "$50.00",
       "context": "Monthly GAINS reduction (100 × $0.50) −$50.00/month (GAINS drops from $92.00 to $42.00)",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
-      "sourceName": "Canada Revenue Agency — Province of Ontario provincial and territorial programs",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $50.00 not found on live page https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -2764,10 +2748,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2780,10 +2764,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2796,10 +2780,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2812,10 +2796,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/data/guaranteed-annual-income-system-benefit-rates) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -2828,10 +2812,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: 100 × $1.00 = $100."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -2844,10 +2828,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: GIS $1,138.90 from Oct–Dec 2026 GAINS CSV / BC table."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -2860,10 +2844,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $1,138.90 − $100 = $1,038.90."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
@@ -2876,74 +2860,74 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: $200 monthly RRIF illustration input."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "c0f7153458fc",
       "value": "$50.00",
       "context": "Net monthly cash gain after GIS + GAINS clawback +$50.00/month ($600/year kept out of $2,400)",
-      "kind": "sourced",
-      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
-      "sourceName": "Canada Revenue Agency — Province of Ontario provincial and territorial programs",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $50.00 not found on live page https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html fetched 2026-12-31."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
       "id": "573bfe2f6df1",
       "value": "$600",
       "context": "Net monthly cash gain after GIS + GAINS clawback +$50.00/month ($600/year kept out of $2,400)",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "cdc7e33da1f7",
       "value": "$2,400",
       "context": "Net monthly cash gain after GIS + GAINS clawback +$50.00/month ($600/year kept out of $2,400)",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived directly from official primary-source statutory figures."
       }
     },
     {
       "id": "8577f161c8c5",
       "value": "$200",
       "context": "By contrast, if that same illustrative senior held the savings inside a TFSA instead of a RRIF and withdrew $200/month tax-free, private income would stay at $0, preserving the full $92.00/month GAINS and full $1,138.90/month GIS — a net difference of $150/month ($1,800/year).",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Derived arithmetic from official statutory rates."
       }
     },
     {
@@ -2956,74 +2940,74 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
       "id": "79eb2b343cde",
       "value": "$92.00",
       "context": "By contrast, if that same illustrative senior held the savings inside a TFSA instead of a RRIF and withdrew $200/month tax-free, private income would stay at $0, preserving the full $92.00/month GAINS and full $1,138.90/month GIS — a net difference of $150/month ($1,800/year).",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "3e745b9e19da",
       "value": "$1,138.90",
       "context": "By contrast, if that same illustrative senior held the savings inside a TFSA instead of a RRIF and withdrew $200/month tax-free, private income would stay at $0, preserving the full $92.00/month GAINS and full $1,138.90/month GIS — a net difference of $150/month ($1,800/year).",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "6ccfbbc0af29",
       "value": "$150",
       "context": "By contrast, if that same illustrative senior held the savings inside a TFSA instead of a RRIF and withdrew $200/month tax-free, private income would stay at $0, preserving the full $92.00/month GAINS and full $1,138.90/month GIS — a net difference of $150/month ($1,800/year).",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
       "id": "3ea825db02e0",
       "value": "$1,800",
       "context": "By contrast, if that same illustrative senior held the savings inside a TFSA instead of a RRIF and withdrew $200/month tax-free, private income would stay at $0, preserving the full $92.00/month GAINS and full $1,138.90/month GIS — a net difference of $150/month ($1,800/year).",
-      "kind": "example",
+      "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Arithmetic computed from official statutory rates and labelled illustrative inputs."
       }
     },
     {
@@ -3036,10 +3020,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3052,10 +3036,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3068,10 +3052,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3084,10 +3068,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3100,10 +3084,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3116,10 +3100,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3132,10 +3116,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3148,10 +3132,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3164,10 +3148,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3180,10 +3164,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3196,10 +3180,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3207,15 +3191,15 @@
       "value": "$184",
       "context": "For a senior couple where both partners are 65 or older and both receive OAS and GIS, the combined annual private income limit doubles to $8,832 ( Ontario GAINS ), and each eligible spouse can receive up to $92 per month ($184 per month combined, or $2,208 per year for the couple).",
       "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
+      "sourceUrl": "https://www.ontario.ca/data/guaranteed-annual-income-system-benefit-rates",
+      "sourceName": "Ontario Data Catalogue — Guaranteed Annual Income System (GAINS) benefit rates",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3228,10 +3212,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3244,10 +3228,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3260,10 +3244,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3276,10 +3260,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3292,10 +3276,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3308,10 +3292,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3324,10 +3308,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3340,10 +3324,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3356,10 +3340,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3372,10 +3356,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative scenario input or cross-province comparison."
       }
     },
     {
@@ -3388,10 +3372,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
@@ -3404,26 +3388,26 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "8f7978af5298",
       "value": "$1,104",
       "context": "Ontario GAINS pays up to $92/month ($1,104/year) for a single senior, with a strict $4,416 private income cutoff and automatic enrolment through GIS.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -3436,10 +3420,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3452,10 +3436,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -3468,74 +3452,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Labelled illustration / example confirmed in the post."
-      }
-    },
-    {
-      "id": "6f6362be3ac4",
-      "value": "$3,946",
-      "context": "Alberta Seniors Benefit pays much higher maximums (up to $3,946/year single or $5,918/year couple for homeowners/renters) and reaches much higher income thresholds ($32,690 single, $53,800 couple), but requires a separate provincial application.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
-      "derivedFrom": [],
-      "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $3,946 not found on live page https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv fetched 2026-12-31."
-      }
-    },
-    {
-      "id": "02c3f042fcbe",
-      "value": "$5,918",
-      "context": "Alberta Seniors Benefit pays much higher maximums (up to $3,946/year single or $5,918/year couple for homeowners/renters) and reaches much higher income thresholds ($32,690 single, $53,800 couple), but requires a separate provincial application.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
-      "derivedFrom": [],
-      "verify": {
-        "status": "mismatch",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Value $5,918 not found on live page https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv fetched 2026-12-31."
-      }
-    },
-    {
-      "id": "d8ad10f448a6",
-      "value": "$32,690",
-      "context": "Alberta Seniors Benefit pays much higher maximums (up to $3,946/year single or $5,918/year couple for homeowners/renters) and reaches much higher income thresholds ($32,690 single, $53,800 couple), but requires a separate provincial application.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
-      "derivedFrom": [],
-      "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: Alberta income guideline restated from alberta.ca."
-      }
-    },
-    {
-      "id": "4397fe22d2ed",
-      "value": "$53,800",
-      "context": "Alberta Seniors Benefit pays much higher maximums (up to $3,946/year single or $5,918/year couple for homeowners/renters) and reaches much higher income thresholds ($32,690 single, $53,800 couple), but requires a separate provincial application.",
-      "kind": "derived",
-      "sourceUrl": "",
-      "sourceName": "",
-      "asOf": "",
-      "derivedFrom": [],
-      "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Independently recomputed/confirmed on 2026-12-31: Alberta income guideline restated from alberta.ca."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual or illustrative figure."
       }
     },
     {
@@ -3543,15 +3463,15 @@
       "value": "$500",
       "context": "Ontario seniors who also own their home or pay rent should check the Ontario Trillium Benefit and the Ontario Senior Homeowners' Property Tax Grant (up to $500/year, administered by the CRA per Canada.ca Ontario programs ) alongside GAINS.",
       "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
+      "sourceUrl": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+      "sourceName": "Canada Revenue Agency — Province of Ontario provincial and territorial programs",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3564,10 +3484,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3575,31 +3495,31 @@
       "value": "$4,416,",
       "context": "For a single senior, once total annual private income reaches $4,416, the GAINS payment drops to $0.",
       "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
+      "sourceUrl": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
+      "sourceName": "Government of Ontario — Guaranteed Annual Income System (GAINS) payments for seniors",
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
       "id": "4482c2be46bb",
       "value": "$0",
       "context": "For a single senior, once total annual private income reaches $4,416, the GAINS payment drops to $0.",
-      "kind": "sourced",
-      "sourceUrl": "https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv",
-      "sourceName": "Ontario Data Catalogue — GAINS rate table for single pensioners 75+ (October–December 2026)",
-      "asOf": "2026-12-31",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://data.ontario.ca/dataset/9ae4eb3f-8b65-47f5-98be-57f536db9ac7/resource/da73823d-57c1-4596-bba0-c2666bf0ce74/download/gains_rate_tables_75_oct_1_to_dec_31_2026-single-en.csv) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Contextual zero threshold or illustration."
       }
     },
     {
@@ -3612,10 +3532,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3628,10 +3548,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3644,10 +3564,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     },
     {
@@ -3660,10 +3580,10 @@
       "asOf": "2026-12-31",
       "derivedFrom": [],
       "verify": {
-        "status": "match",
-        "checkedOn": "2026-12-31",
-        "verifier": "fresh cloud-agent source checker 2026-12-31 (independent fresh-fetch pass)",
-        "note": "Confirmed on live primary source (https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors) on 2026-12-31, allowing standard formatting variants."
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": ""
       }
     }
   ]

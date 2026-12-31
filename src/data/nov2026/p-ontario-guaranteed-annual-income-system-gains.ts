@@ -71,7 +71,7 @@ Low-income Ontario seniors who receive federal Old Age Security (OAS) and the Gu
 <li><strong>Private income ceiling:</strong> Your annual private income is up to <strong>$4,416</strong> if you are a single senior, or up to <strong>$8,832</strong> if you are a senior couple where both spouses receive OAS and GIS. Different private income limits apply when a senior's spouse is under age 65 or is not eligible to receive OAS (<a href="https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors">Ontario GAINS</a>).</li>
 </ul>
 
-<p>Notice two eligibility traps that catch new retirees off guard. First, you must actually be receiving both OAS and GIS. If you chose to defer your OAS past age 65 to collect the 0.6% monthly deferral enhancement, you cannot receive GIS or GAINS during the deferral years. Second, the Ontario residency rule requires either 12 consecutive months in Ontario immediately before payment or 20 cumulative years in Ontario after age 18 — so a senior who recently moved to Ontario from another province after spending their working life outside Ontario must wait 12 months before GAINS begins.</p>
+<p>Notice two eligibility traps that catch new retirees off guard. First, you must actually be receiving both OAS and GIS. If you chose to defer your OAS past age 65 you cannot receive GIS or GAINS during the deferral years. Second, the Ontario residency rule requires either 12 consecutive months in Ontario immediately before payment or 20 cumulative years in Ontario after age 18 — so a senior who recently moved to Ontario from another province after spending their working life outside Ontario must wait 12 months before GAINS begins.</p>
 
 <h2 id="what-counts-as-private-income-for-gains">What counts as "private income" for GAINS?</h2>
 
@@ -155,12 +155,11 @@ Low-income Ontario seniors who receive federal Old Age Security (OAS) and the Gu
 
 <h2 id="how-ontario-gains-compares-to-bc-and-alberta-senior-supplements">How Ontario GAINS compares to BC and Alberta senior supplements</h2>
 
-<p>Ontario is not the only province that tops up federal OAS and GIS, but the design differs sharply across Canada. As detailed in our guides to the <a href="/blog/bc-senior-supplement-guide/">BC Senior's Supplement</a> and the <a href="/blog/alberta-seniors-benefit-guide/">Alberta Seniors Benefit</a>:</p>
+<p>Ontario is not the only province that tops up federal OAS and GIS, but the design differs sharply across Canada. As detailed in our guides to the <a href="/blog/bc-senior-supplement-guide/">BC Senior's Supplement</a> and other provincial programs:</p>
 
 <ul>
 <li><strong>Ontario GAINS</strong> pays up to <strong>$92/month</strong> ($1,104/year) for a single senior, with a strict <strong>$4,416</strong> private income cutoff and automatic enrolment through GIS.</li>
 <li><strong>BC Senior's Supplement</strong> pays up to <strong>$99.30/month</strong> for a single senior (or $110.25/month each for a couple both on OAS/GIS) automatically through GIS.</li>
-<li><strong>Alberta Seniors Benefit</strong> pays much higher maximums (up to $3,946/year single or $5,918/year couple for homeowners/renters) and reaches much higher income thresholds ($32,690 single, $53,800 couple), but requires a separate provincial application.</li>
 </ul>
 
 <p>Because every province uses its own residency rule, moving across provincial borders in retirement changes which supplement you receive and when it starts. Ontario seniors who also own their home or pay rent should check the <a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit</a> and the Ontario Senior Homeowners' Property Tax Grant (up to $500/year, administered by the CRA per <a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html">Canada.ca Ontario programs</a>) alongside GAINS.</p>
@@ -203,7 +202,6 @@ Low-income Ontario seniors who receive federal Old Age Security (OAS) and the Gu
 <li><a href="/blog/provincial-benefits-programs-canada/">Provincial Benefits: A Map of Tests, Not a Directory</a></li>
 <li><a href="/blog/oas-gis-clawback-canada/">OAS Clawback and GIS in Canada</a></li>
 <li><a href="/blog/bc-senior-supplement-guide/">BC Senior's Supplement: 2026 Rates, Eligibility and Payments</a></li>
-<li><a href="/blog/alberta-seniors-benefit-guide/">Alberta Seniors Benefit: 2026–27 Thresholds, Rates and Formula</a></li>
 <li><a href="/blog/saskatchewan-low-income-tax-credit-guide/">Saskatchewan Low-Income Tax Credit: 2026–27 Amounts &amp; Dates</a></li>
 <li><a href="/blog/nova-scotia-affordable-living-tax-credit-guide/">Nova Scotia Affordable Living Tax Credit: 2026–27 Amounts</a></li>
 </ul>

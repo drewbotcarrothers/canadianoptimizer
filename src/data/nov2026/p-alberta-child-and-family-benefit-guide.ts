@@ -158,8 +158,8 @@ const content = `<div class="container">
 
     <h2>More in this hub</h2>
     <ul>
-        <li><a href="/blog/alberta-seniors-benefit-guide/">Alberta Seniors Benefit: 2026–27 thresholds and formula</a></li>
         <li><a href="/blog/ontario-guaranteed-annual-income-system-gains/">Ontario GAINS: 2026–27 rates and income limits</a></li>
+        <li><a href="/blog/bc-senior-supplement-guide/">BC Senior's Supplement: 2026 rates and eligibility</a></li>
         <li><a href="/blog/saskatchewan-low-income-tax-credit-guide/">Saskatchewan Low-Income Tax Credit (SLITC)</a></li>
         <li><a href="/blog/nova-scotia-affordable-living-tax-credit-guide/">Nova Scotia Affordable Living Tax Credit (NSALTC)</a></li>
     </ul>

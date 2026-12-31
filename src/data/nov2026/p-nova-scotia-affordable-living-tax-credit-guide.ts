@@ -92,7 +92,7 @@ Low- and modest-income Nova Scotia residents receive an automatic quarterly tax-
 
 <ul>
 <li><strong>Nova Scotia residency:</strong> You are a resident of Nova Scotia for tax purposes.</li>
-<li><strong>Federal CGEB eligibility:</strong> You meet the CRA eligibility criteria for the Canada Groceries and Essentials Benefit (generally age 19 or older, or under 19 with a spouse/common-law partner or a child living with you).</li>
+<li><strong>Federal CGEB eligibility:</strong> You meet the CRA eligibility criteria for the Canada Groceries and Essentials Benefit (as assessed from your annual T1 personal income tax return).</li>
 <li><strong>Annual tax filing:</strong> You (and your spouse or common-law partner, if you have one) file an annual T1 income tax and benefit return with the CRA, even if your income is $0.</li>
 <li><strong>Income below the cutoff:</strong> Your prior-year adjusted family net income is below the zero-out threshold for your family size ($35,100 with no children, plus $1,200 per child).</li>
 </ul>
@@ -145,7 +145,7 @@ Low- and modest-income Nova Scotia residents receive an automatic quarterly tax-
 <p>Life events such as marriage, separation, the birth of a child, or moving into or out of Nova Scotia can change your NSALTC entitlement before the next July 5 annual reset (<a href="https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-nova-scotia.html">CRA Nova Scotia</a>; <a href="https://novascotia.ca/JUST/Regulations/regs/incaffordable.htm">NS Regulations</a>):</p>
 
 <ul>
-<li><strong>Separation or divorce:</strong> Once you have lived apart for at least 90 consecutive days due to a breakdown of your relationship, update your marital status in CRA My Account (or using Form RC65). Because NSALTC tests *combined* family income against a single <strong>$30,000</strong> threshold, splitting into two single-income households often restores the full <strong>$255</strong> base credit (plus <strong>$60</strong> per child with the primary caregiver) for the lower-income ex-spouse.</li>
+<li><strong>Separation or divorce:</strong> Once you have lived apart due to a breakdown of your relationship, update your marital status in CRA My Account (or using Form RC65). Because NSALTC tests *combined* family income against a single <strong>$30,000</strong> threshold, splitting into two single-income households often restores the full <strong>$255</strong> base credit (plus <strong>$60</strong> per child with the primary caregiver) for the lower-income ex-spouse.</li>
 <li><strong>New baby or new dependant:</strong> Registering a newborn for the Canada Child Benefit automatically adds the <strong>$60/year</strong> ($15/quarter) NSALTC child amount starting the next eligible quarter.</li>
 <li><strong>Moving to or from Nova Scotia:</strong> Because NSALTC is funded by Nova Scotia, moving permanently to New Brunswick, Ontario, or Saskatchewan ends NSALTC and switches you to your new province's CRA-administered credit (such as the <a href="/blog/new-brunswick-child-tax-benefit-guide/">New Brunswick Child Tax Benefit and NBHSTC</a> or the <a href="/blog/saskatchewan-low-income-tax-credit-guide/">Saskatchewan Low-Income Tax Credit</a>).</li>
 </ul>
@@ -203,7 +203,6 @@ Low- and modest-income Nova Scotia residents receive an automatic quarterly tax-
 <li><a href="/blog/ontario-trillium-benefit-guide/">Ontario Trillium Benefit: OEPTC, NOEC and Sales Tax Credit Explained</a></li>
 <li><a href="/blog/ontario-guaranteed-annual-income-system-gains/">Ontario GAINS: 2026–27 Rates, Income Limits and GIS Clawback</a></li>
 <li><a href="/blog/bc-senior-supplement-guide/">BC Senior's Supplement: 2026 Rates, Eligibility and Payments</a></li>
-<li><a href="/blog/alberta-seniors-benefit-guide/">Alberta Seniors Benefit: 2026–27 Thresholds, Rates and Formula</a></li>
 </ul>
 
 <div class="cta-section">
