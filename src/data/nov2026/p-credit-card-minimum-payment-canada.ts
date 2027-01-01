@@ -150,6 +150,13 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/personal-line-of-credit-canada/">Personal line of credit: interest, minimums and prime</a> &middot; <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/balance-transfer-vs-consolidation-loan-canada/">Balance transfer versus a consolidation loan</a></p>
 
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/missed-credit-card-payment-canada/">Missed Credit Card Payment in Canada: What Happens and What to Do</a></li>
+        <li><a href="/blog/credit-card-cash-advances-canada/">Credit Card Cash Advances in Canada: Fees, Interest and Alternatives</a></li>
+        <li><a href="/blog/credit-card-balance-insurance-canada/">Credit Card Balance Insurance in Canada: Is It Worth It?</a></li>
+    </ul>
+
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 
 </div>`;

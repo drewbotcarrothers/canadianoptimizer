@@ -52,6 +52,7 @@ import { batch20261228Posts } from './nov2026/batch-2026-12-28';
 import { batch20261229Posts } from './nov2026/batch-2026-12-29';
 import { batch20261230Posts } from './nov2026/batch-2026-12-30';
 import { batch20261231Posts } from './nov2026/batch-2026-12-31';
+import { batch20270101Posts } from './nov2026/batch-2027-01-01';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -3386,6 +3387,13 @@ const allPosts: BlogPostRecord[] = [
 
     <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
 
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/cancelling-credit-card-canada/">How to Cancel a Credit Card in Canada Without Hurting Your Credit</a></li>
+        <li><a href="/blog/credit-card-limit-increase-decrease-canada/">Credit Card Limit Increases and Decreases in Canada: Your Rights</a></li>
+        <li><a href="/blog/buy-now-pay-later-canada/">Buy Now, Pay Later in Canada: Costs, Rules and Credit Risks</a></li>
+    </ul>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about Canadian credit reports and card-application behaviour. It is not credit advice, not a guarantee of approval or score outcomes, and not a recommendation of any card. Scoring models, bureau contents, and issuer underwriting change. Confirm details with Equifax, TransUnion, the issuer, and the Financial Consumer Agency of Canada as appropriate.</p>
         <div class="footer-note">Published: September 21, 2026 | Category: Credit Cards | Author: Andrew</div>
@@ -3726,6 +3734,13 @@ const allPosts: BlogPostRecord[] = [
         <p>Clear the annual-fee test, then put the serious hours into brackets, registered accounts, and deductions. The 2026 tax guide is the longer play.</p>
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
+
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/low-interest-vs-rewards-credit-cards-canada/">Low-Interest vs Rewards Credit Cards in Canada: Which Saves More?</a></li>
+        <li><a href="/blog/credit-card-balance-insurance-canada/">Credit Card Balance Insurance in Canada: Is It Worth It?</a></li>
+        <li><a href="/blog/credit-card-limit-increase-decrease-canada/">Credit Card Limit Increases and Decreases in Canada: Your Rights</a></li>
+    </ul>
 
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This article is general education about evaluating Canadian credit-card annual fees. It is not a recommendation to apply for or keep any product, and not credit, insurance, tax, or investment advice. Fees, credits, insurance schedules, earn rates, and lounge access change without notice. Illustrative ranges are structural examples only. Confirm every figure with the issuer and read the certificate of insurance before you rely on a benefit. Paying interest can erase any advantage.</p>
@@ -23280,6 +23295,11 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 
     <p><strong>Related:</strong> <a href="/blog/ei-sickness-benefits-canada/">EI sickness benefits: eligibility, weeks and how to apply</a> &middot; <a href="/blog/cpp-disability-benefit-canada/">CPP disability benefit: who qualifies, how much and how to apply</a> &middot; <a href="/blog/critical-illness-vs-disability-insurance-canada/">Critical illness vs disability insurance: which gap is bigger?</a> &middot; <a href="/blog/ontario-auto-insurance-accident-benefits-changes/">Ontario auto insurance changes: which accident benefits became optional</a> &middot; <a href="/blog/long-term-disability-benefits-taxable-canada/">Are long-term disability benefits taxable in Canada?</a> &middot; <a href="/blog/short-term-disability-vs-ei-sickness-canada/">Short-term disability vs EI sickness: which pays and when</a></p>
 
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/credit-card-balance-insurance-canada/">Credit Card Balance Insurance in Canada: Is It Worth It?</a></li>
+    </ul>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about disability insurance in Canada. It is not insurance, tax, medical, or employment advice, and it is not a recommendation to buy a policy or to change who pays a group premium. Definitions, tax treatment, EI and CPP rules, and issue limits change and depend on the contract and your facts. Dollar examples are illustrative. They are not your spending, not a benefit quote, and not a premium. Read the specimen contract and have a licensed advisor and a tax professional confirm the taxable-benefit treatment before you rely on it.</p>
         <div class="footer-note">Published: September 18, 2026 | Category: Insurance | Author: Andrew</div>
@@ -26251,6 +26271,11 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/net-worth-tracker-canada/">How to track your net worth</a></li>
     </ul>
 
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/co-signing-guaranteeing-credit-canada/">Co-Signing or Guaranteeing Credit in Canada: Risks and Rights</a></li>
+    </ul>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about organizing money as a Canadian couple. It is not tax, family-law, or financial advice. Common-law tests, attribution rules, FHSA eligibility, and benefit calculations change and depend on your facts. Dollar figures in the split example are illustrative. Provincial property rights are not the CRA test. Have a CPA review a spousal plan, and a family lawyer review an agreement, before you rely on either.</p>
         <div class="footer-note">Published: September 21, 2026 | Category: Budgeting &amp; Saving | Author: Andrew</div>
@@ -27589,6 +27614,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261229Posts,
   ...batch20261230Posts,
   ...batch20261231Posts,
+  ...batch20270101Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

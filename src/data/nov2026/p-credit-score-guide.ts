@@ -207,6 +207,13 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/debt-management-plan-canada/">Debt management plans: how credit counselling works</a> &middot; <a href="/blog/debt-collection-rules-canada/">Debt collection rules: what collectors can and cannot do</a> &middot; <a href="/blog/free-credit-report-canada/">How to get your free credit report in Canada</a> &middot; <a href="/blog/credit-report-error-dispute-canada/">How to fix an error on your credit report in Canada</a> &middot; <a href="/blog/car-loan-vs-lease-canada/">Car loan versus lease: the total, not the payment</a></p>
 
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/rebuilding-credit-after-bankruptcy-canada/">Rebuilding Credit After Bankruptcy or a Consumer Proposal in Canada</a></li>
+        <li><a href="/blog/credit-repair-companies-canada/">Credit Repair Companies in Canada: What They Can and Cannot Do</a></li>
+        <li><a href="/blog/missed-credit-card-payment-canada/">Missed Credit Card Payment in Canada: What Happens and What to Do</a></li>
+    </ul>
+
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 
 </div>`;

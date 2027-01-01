@@ -151,6 +151,13 @@ const content = `<div class="container">
         <li><a href="/blog/cash-flow-system-canada/">A cash-flow system</a> — getting the full statement payment out on the due date.</li>
     </ul>
 
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/credit-card-cash-advances-canada/">Credit Card Cash Advances in Canada: Fees, Interest and Alternatives</a></li>
+        <li><a href="/blog/missed-credit-card-payment-canada/">Missed Credit Card Payment in Canada: What Happens and What to Do</a></li>
+        <li><a href="/blog/buy-now-pay-later-canada/">Buy Now, Pay Later in Canada: Costs, Rules and Credit Risks</a></li>
+    </ul>
+
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 
 </div>`;
