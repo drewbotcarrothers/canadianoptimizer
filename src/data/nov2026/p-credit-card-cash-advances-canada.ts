@@ -6,7 +6,7 @@ const disclaimer = "General education, not financial, tax, legal or medical advi
 const content = `<div class="container">
 
 <div class="hook">
-Most people know that taking cash from an ATM with a credit card is expensive. Fewer realize that sending a wire transfer, buying a money order or using a cheque mailed by the card issuer may be treated the same way. This guide in our <a href="/category/credit-cards/balance-transfer-low-interest/">balance transfer and low-interest cards hub</a> explains the costs that apply to Canadian credit cards in 2027.
+Taking cash from an ATM with a credit card is expensive. Sending a wire transfer, buying a money order or using a cheque mailed by the card issuer may be treated the same way. This guide in our <a href="/category/credit-cards/balance-transfer-low-interest/">balance transfer and low-interest cards hub</a> explains the costs that apply to Canadian credit cards in 2027.
 </div>
 
 <p>A credit card cash advance in Canada has no interest-free grace period: interest starts on the day you receive the money, usually at a higher rate than purchases. The issuer may also charge a transaction fee. Repay an advance as soon as possible, or use a cheaper form of borrowing if one is available.</p>

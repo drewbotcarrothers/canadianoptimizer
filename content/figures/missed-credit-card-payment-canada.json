@@ -12,10 +12,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input or calculation period."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -44,17 +44,17 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
       "id": "69e1e388f5ce",
       "value": "0%",
       "context": "Interest rate 0% promotional rate 21% standard rate",
-      "kind": "derived",
+      "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
@@ -62,15 +62,15 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: 0% = illustrative promotional rate"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples. Reclassified from derived because this is an assumed input, not a calculated result."
       }
     },
     {
       "id": "f603a2b0c9d0",
       "value": "21%",
       "context": "Interest rate 0% promotional rate 21% standard rate",
-      "kind": "derived",
+      "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
@@ -78,8 +78,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: 21% = illustrative standard rate"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples. Reclassified from derived because this is an assumed input, not a calculated result."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -110,8 +110,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $210 = $4,000 × 21% / 12 × 3"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × 21% / 12 × 3 = 210.00; post shows $210."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -140,10 +140,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -174,62 +174,62 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $235 = $210 + $25"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × 21% / 12 × 3 + 25 = 235.00; post shows $235."
       }
     },
     {
-      "id": "bd97ded92a94",
+      "id": "869f77421518",
       "value": "20%",
-      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of $16.67 per month.",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
-      "id": "c797acc3c8dc",
+      "id": "882fa2bb0ccd",
       "value": "25%",
-      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of $16.67 per month.",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
-      "id": "3289f44eba79",
+      "id": "b2127bcd7a19",
       "value": "$4,000",
-      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of $16.67 per month.",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
       "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
-      "id": "68f0721a20e7",
+      "id": "f834bbb264ef",
       "value": "$66.67",
-      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of $16.67 per month.",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
@@ -238,14 +238,14 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $66.67 = $4,000 × 20% / 12"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × 20% / 12 = 66.67; post shows $66.67."
       }
     },
     {
-      "id": "92805ae484a1",
+      "id": "453cf26e45ef",
       "value": "$83.33",
-      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of $16.67 per month.",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
@@ -254,14 +254,14 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $83.33 = $4,000 × 25% / 12"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × 25% / 12 = 83.33; post shows $83.33."
       }
     },
     {
-      "id": "68755f56b761",
+      "id": "dcb478664321",
       "value": "$16.67",
-      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of $16.67 per month.",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
       "kind": "derived",
       "sourceUrl": "",
       "sourceName": "",
@@ -270,8 +270,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $16.67 = $4,000 × 5% / 12, rounded"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × (25% − 20%) / 12; displayed rounded amounts differ by one cent from their subtraction = 16.67; post shows $16.67."
       }
     },
     {
@@ -286,8 +286,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: when the balance of your chequing or savings account falls below $100 or an amount you’ve set"
       }
     }
   ]

@@ -1,0 +1,310 @@
+{
+  "slug": "credit-repair-companies-canada",
+  "publishDate": "2027-01-01",
+  "figures": [
+    {
+      "id": "bf0967d49290",
+      "value": "$400",
+      "context": "Example: Twelve months of a $400 monthly budget",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "657b4129cde7",
+      "value": "$6,000",
+      "context": "This illustration assumes a person owes $6,000 on credit cards and can set aside $400 a month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "194bbec395cb",
+      "value": "$400",
+      "context": "This illustration assumes a person owes $6,000 on credit cards and can set aside $400 a month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "2364d93e8c64",
+      "value": "12",
+      "context": "Illustrated approach Monthly fees Monthly amount toward debt Fees after 12 months Debt remaining after 12 months",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input or calculation period."
+      }
+    },
+    {
+      "id": "c7ce2c3a4e7d",
+      "value": "$0",
+      "context": "Dispute errors yourself $0 $400 $0 $1,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $0 = $0 × 12"
+      }
+    },
+    {
+      "id": "95ac852ad9af",
+      "value": "$400",
+      "context": "Dispute errors yourself $0 $400 $0 $1,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "fe187df031fa",
+      "value": "$1,200",
+      "context": "Dispute errors yourself $0 $400 $0 $1,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $1,200 = $6,000 − $400 × 12"
+      }
+    },
+    {
+      "id": "21faced5b506",
+      "value": "$90",
+      "context": "Paid credit repair service $90 $310 $1,080 $2,280",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "c5b0d05ddecd",
+      "value": "$310",
+      "context": "Paid credit repair service $90 $310 $1,080 $2,280",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $310 = $400 − $90"
+      }
+    },
+    {
+      "id": "8532c4a03804",
+      "value": "$1,080",
+      "context": "Paid credit repair service $90 $310 $1,080 $2,280",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $1,080 = $90 × 12"
+      }
+    },
+    {
+      "id": "77cf8b196398",
+      "value": "$2,280",
+      "context": "Paid credit repair service $90 $310 $1,080 $2,280",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $2,280 = $6,000 − $310 × 12"
+      }
+    },
+    {
+      "id": "139e37c4cd71",
+      "value": "$150",
+      "context": "Service with a set-up fee $150 set-up, then $90 $310, less the set-up fee in month one $1,230 $2,430",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "a9044245b427",
+      "value": "$90",
+      "context": "Service with a set-up fee $150 set-up, then $90 $310, less the set-up fee in month one $1,230 $2,430",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "b91d685924d4",
+      "value": "$310,",
+      "context": "Service with a set-up fee $150 set-up, then $90 $310, less the set-up fee in month one $1,230 $2,430",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $310 = $400 − $90"
+      }
+    },
+    {
+      "id": "ee65b55254bc",
+      "value": "$1,230",
+      "context": "Service with a set-up fee $150 set-up, then $90 $310, less the set-up fee in month one $1,230 $2,430",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $1,230 = $150 + $90 × 12"
+      }
+    },
+    {
+      "id": "637004e5e2f2",
+      "value": "$2,430",
+      "context": "Service with a set-up fee $150 set-up, then $90 $310, less the set-up fee in month one $1,230 $2,430",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $2,430 = $6,000 − ($4,800 − $1,230)"
+      }
+    },
+    {
+      "id": "a556ebe13b69",
+      "value": "$4,800",
+      "context": "In every version, the person spends $4,800 over the year.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $4,800 = $400 × 12"
+      }
+    },
+    {
+      "id": "14eac6c05efb",
+      "value": "30%",
+      "context": "FCAC says payment history is the most important part of a credit score and suggests trying to use less than 30% of your total credit limit ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html",
+      "sourceName": "Financial Consumer Agency of Canada: Improving your credit score",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "329e6aa11e38",
+      "value": "100%",
+      "context": "FCAC notes that you'll usually still repay 100% of your debts under such a plan, although interest may be reduced ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html",
+      "sourceName": "Financial Consumer Agency of Canada: Getting help from a credit counsellor",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    }
+  ]
+}

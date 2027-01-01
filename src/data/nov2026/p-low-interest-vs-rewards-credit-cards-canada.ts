@@ -104,7 +104,7 @@ Choosing a credit card often comes down to one question: do you usually pay the 
 
 <ul>
 <li><strong>Cash advances:</strong> Cash advances have no grace period and usually carry a higher rate than purchases (<a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html">FCAC</a>). A low purchase rate doesn't necessarily mean a low cash advance rate. See <a href="/blog/credit-card-cash-advances-canada/">credit card cash advances</a>.</li>
-<li><strong>Foreign currency:</strong> Most cards apply a foreign currency conversion charge to purchases in other currencies; check each agreement (<a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html">FCAC</a>).</li>
+<li><strong>Foreign currency:</strong> When you use a card outside Canada, the issuer applies an exchange rate and a foreign currency conversion charge; check each agreement (<a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html">FCAC</a>).</li>
 <li><strong>Additional cards:</strong> An issuer may charge an additional annual fee for a supplementary card (<a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html">FCAC</a>).</li>
 <li><strong>Merchant surcharges:</strong> Merchants outside Quebec may add a surcharge for credit card payments, up to 2.4% according to <a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html">FCAC</a>. A surcharge can exceed the rewards earned on that purchase.</li>
 <li><strong>Optional insurance:</strong> Balance insurance is a separate optional product (<a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/balance-insurance.html">FCAC</a>). Don't count it as a required cost of either card.</li>
@@ -161,7 +161,7 @@ Choosing a credit card often comes down to one question: do you usually pay the 
 
 <h3>Do low-interest credit cards offer rewards?</h3>
 
-<p>Some low-interest cards offer limited rewards, but many focus on the lower rate. Check the information box and rewards terms for each card.</p>
+<p>Whether a low-interest card offers rewards depends on the card. Check the information box and rewards terms for each card.</p>
 
 <h3>Should you get a rewards card if you carry a balance?</h3>
 

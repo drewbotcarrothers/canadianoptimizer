@@ -1,0 +1,272 @@
+{
+  "date": "2027-01-01",
+  "summary": {
+    "cancelling-credit-card-canada": {
+      "counts": {
+        "sourced": {
+          "match": 6,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 9,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 6,
+          "mismatch": 0
+        }
+      },
+      "sources": 8,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/cancel-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/using-your-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/balance-insurance.html": "200"
+      }
+    },
+    "co-signing-guaranteeing-credit-canada": {
+      "counts": {
+        "sourced": {
+          "match": 0,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 6,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 9,
+          "mismatch": 0
+        }
+      },
+      "sources": 8,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/using-your-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-loans/rights-joint-borrower-disclosure.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/joint-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html": "200",
+        "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/you-owe-money-considering-bankruptcy": "200"
+      }
+    },
+    "rebuilding-credit-after-bankruptcy-canada": {
+      "counts": {
+        "sourced": {
+          "match": 2,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 2,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 11,
+          "mismatch": 0
+        }
+      },
+      "sources": 9,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html": "200",
+        "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/you-owe-money-considering-bankruptcy": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/check-errors.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help/alert-debt-credit-repair.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200"
+      }
+    },
+    "credit-repair-companies-canada": {
+      "counts": {
+        "sourced": {
+          "match": 2,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 9,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 8,
+          "mismatch": 0
+        }
+      },
+      "sources": 7,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/check-errors.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help/alert-debt-credit-repair.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-settlement-company.html": "200"
+      }
+    },
+    "buy-now-pay-later-canada": {
+      "counts": {
+        "sourced": {
+          "match": 7,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 15,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 12,
+          "mismatch": 0
+        }
+      },
+      "sources": 7,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/loans/buy-now-pay-later.html": "200"
+      }
+    },
+    "credit-card-cash-advances-canada": {
+      "counts": {
+        "sourced": {
+          "match": 4,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 13,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 23,
+          "mismatch": 0
+        }
+      },
+      "sources": 5,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/using-your-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/use-credit-responsibly.html": "200"
+      }
+    },
+    "missed-credit-card-payment-canada": {
+      "counts": {
+        "sourced": {
+          "match": 1,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 5,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 12,
+          "mismatch": 0
+        }
+      },
+      "sources": 10,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/use-credit-responsibly.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/paying-debt.html": "200"
+      }
+    },
+    "credit-card-balance-insurance-canada": {
+      "counts": {
+        "sourced": {
+          "match": 12,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 16,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 9,
+          "mismatch": 0
+        }
+      },
+      "sources": 4,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/using-your-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/balance-insurance.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/use-credit-responsibly.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-negative-option-billing.html": "200"
+      }
+    },
+    "credit-card-limit-increase-decrease-canada": {
+      "counts": {
+        "sourced": {
+          "match": 6,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 10,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 13,
+          "mismatch": 0
+        }
+      },
+      "sources": 10,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/balance-insurance.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/joint-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/credit-report-score-basics.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/use-credit-responsibly.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-negative-option-billing.html": "200"
+      }
+    },
+    "low-interest-vs-rewards-credit-cards-canada": {
+      "counts": {
+        "sourced": {
+          "match": 8,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 15,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 12,
+          "mismatch": 0
+        }
+      },
+      "sources": 8,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/balance-insurance.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/use-credit-responsibly.html": "200"
+      }
+    }
+  },
+  "failures": []
+}

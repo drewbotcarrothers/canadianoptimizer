@@ -9,7 +9,7 @@ const content = `<div class="container">
 Your credit limit can change without you starting the conversation, and the rules are different depending on whether the limit goes up or down. Knowing those rules helps you decide whether to accept an offer and what to do if your available credit suddenly shrinks. This guide is part of our <a href="/category/credit-cards/balance-transfer-low-interest/">balance transfer and low-interest cards hub</a> and reflects information read on January 1, 2027.
 </div>
 
-<p>In Canada, a credit card issuer must get your permission before increasing your credit limit, and it must confirm the increase in writing by your next statement. An issuer can decrease your limit without advance notice and disclose it on your next statement. A higher limit lowers utilization only if your spending stays the same.</p>
+<p>In Canada, a credit card issuer must get your permission before increasing your credit limit, and it must confirm the increase in writing by your next statement. A federally regulated issuer can decrease your limit without advance notice and disclose it on your next statement. A higher limit lowers utilization only if your spending stays the same.</p>
 
 <div class="callout">
 <strong>Key takeaways:</strong>
@@ -21,7 +21,7 @@ Your credit limit can change without you starting the conversation, and the rule
 </ul>
 </div>
 
-<p class="did-you-know" data-info-gain>What this page adds: A calculated table showing how the same balance produces different utilization after an increase, a decrease or a temporary hold, with a decision guide for accepting or declining an offered increase.</p>
+<p class="did-you-know" data-info-gain>What this page adds: A calculated table showing how the same balance produces different utilization after an increase, a decrease or a partial repayment, with a decision guide for accepting or declining an offered increase.</p>
 
 <nav aria-label="On this page">
 <strong>On this page</strong>

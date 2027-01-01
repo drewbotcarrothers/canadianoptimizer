@@ -206,7 +206,7 @@ Splitting a purchase into smaller payments can make it easier to fit into a budg
 
 <h3>Can you pay off a buy now, pay later plan early?</h3>
 
-<p>Many plans let you pay early, but check your agreement for how early payments are applied and whether any fees remain. Ask the provider for confirmation when the balance reaches zero.</p>
+<p>Whether you can pay off a buy now, pay later plan early depends on your agreement. Check the agreement or ask the provider how early payments are applied and whether any fees remain. Ask the provider for confirmation when the balance reaches zero.</p>
 
 <h3>What happens if you return an item bought with buy now, pay later?</h3>
 

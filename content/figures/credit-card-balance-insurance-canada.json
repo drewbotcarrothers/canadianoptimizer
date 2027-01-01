@@ -14,8 +14,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Your monthly premium is $0.95 per $100 you owe, plus applicable sales tax."
       }
     },
     {
@@ -30,8 +30,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Your monthly premium is $0.95 per $100 you owe, plus applicable sales tax."
       }
     },
     {
@@ -46,8 +46,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: The average daily balance is $89,000/31 days in December = $2870.96 plus applicable sales taxes."
       }
     },
     {
@@ -62,8 +62,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: $2870.96 x 0.0095 = $27.27"
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -140,10 +140,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -158,8 +158,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $27.00 = $3,000 / $100 × $0.90"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 / 100 × 0.90 = 27.00; post shows $27.00."
       }
     },
     {
@@ -174,8 +174,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $2,500 = $3,000 − $500"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 − 500 × 1 = 2500; post shows $2,500."
       }
     },
     {
@@ -190,8 +190,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $22.50 = $2,500 / $100 × $0.90"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: (3000 − 500 × 1) / 100 × 0.90 = 22.50; post shows $22.50."
       }
     },
     {
@@ -206,8 +206,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $2,000 = $3,000 − $1,000"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 − 500 × 2 = 2000; post shows $2,000."
       }
     },
     {
@@ -222,8 +222,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $18.00 = $2,000 / $100 × $0.90"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: (3000 − 500 × 2) / 100 × 0.90 = 18.00; post shows $18.00."
       }
     },
     {
@@ -238,8 +238,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $1,500 = $3,000 − $1,500"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 − 500 × 3 = 1500; post shows $1,500."
       }
     },
     {
@@ -254,8 +254,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $13.50 = $1,500 / $100 × $0.90"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: (3000 − 500 × 3) / 100 × 0.90 = 13.50; post shows $13.50."
       }
     },
     {
@@ -270,8 +270,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $1,000 = $3,000 − $2,000"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 − 500 × 4 = 1000; post shows $1,000."
       }
     },
     {
@@ -286,8 +286,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $9.00 = $1,000 / $100 × $0.90"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: (3000 − 500 × 4) / 100 × 0.90 = 9.00; post shows $9.00."
       }
     },
     {
@@ -302,8 +302,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $500 = $3,000 − $2,500"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 − 500 × 5 = 500; post shows $500."
       }
     },
     {
@@ -318,8 +318,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $4.50 = $500 / $100 × $0.90"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: (3000 − 500 × 5) / 100 × 0.90 = 4.50; post shows $4.50."
       }
     },
     {
@@ -334,8 +334,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $94.50 = $27 + $22.50 + $18 + $13.50 + $9 + $4.50"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: Sum of six illustrated monthly premiums = 94.50; post shows $94.50."
       }
     },
     {
@@ -348,17 +348,17 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
       "id": "1423ad478ed2",
       "value": "12",
       "context": "If the same person instead kept a $3,000 balance for 12 months, the illustrated premiums would be $324 for the year.",
-      "kind": "derived",
+      "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
@@ -366,8 +366,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: 12 = illustrative months"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples. Reclassified from derived because this is an assumed input, not a calculated result."
       }
     },
     {
@@ -382,8 +382,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $324 = $27 × 12"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 / 100 × 0.90 × 12 = 324.00; post shows $324."
       }
     },
     {
@@ -398,8 +398,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: This is usually 10% to 20% of your balance: up to a maximum amount every month for a period of 5 to 10 months, or until you reach a cap on the total amount of benefits"
       }
     },
     {
@@ -414,8 +414,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: This is usually 10% to 20% of your balance: up to a maximum amount every month for a period of 5 to 10 months, or until you reach a cap on the total amount of benefits"
       }
     },
     {
@@ -430,8 +430,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: This is usually 10% to 20% of your balance: up to a maximum amount every month for a period of 5 to 10 months, or until you reach a cap on the total amount of benefits"
       }
     },
     {
@@ -444,10 +444,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -460,10 +460,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -478,8 +478,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $300 = $3,000 × 10%"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 × 10% = 300.00; post shows $300."
       }
     },
     {
@@ -494,8 +494,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $1,800 = $300 × 6"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 × 10% × 6 = 1800.00; post shows $1,800."
       }
     },
     {
@@ -510,8 +510,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $1,200 = $3,000 − $1,800"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3000 − 300 × 6 = 1200.00; post shows $1,200."
       }
     },
     {
@@ -526,8 +526,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Suppose you have a credit card balance of $1,000."
       }
     },
     {
@@ -542,8 +542,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: your balance at the end of 10 months, if you don’t make additional purchases or payments, would be about $414"
       }
     },
     {
@@ -558,8 +558,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: your balance at the end of 10 months, if you don’t make additional purchases or payments, would be about $414"
       }
     },
     {
@@ -574,8 +574,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: The review period is often for 20 to 30 days after your coverage starts."
       }
     },
     {
@@ -590,8 +590,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: The review period is often for 20 to 30 days after your coverage starts."
       }
     }
   ]

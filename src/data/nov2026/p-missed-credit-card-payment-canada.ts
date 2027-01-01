@@ -102,7 +102,7 @@ A payment can be missed because the money isn't there, because an automatic with
 </tbody>
 </table>
 
-<p>Even without a promotional rate, an increase matters. If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of $16.67 per month. FCAC notes that some introductory rates end as soon as you go over your limit or make a late payment (<a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html">FCAC</a>).</p>
+<p>Even without a promotional rate, an increase matters. If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month. FCAC notes that some introductory rates end as soon as you go over your limit or make a late payment (<a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html">FCAC</a>).</p>
 
 <h2 id="how-long-does-a-missed-payment-stay-on-your-credit-report">How long does a missed payment stay on your credit report?</h2>
 
@@ -124,7 +124,7 @@ A payment can be missed because the money isn't there, because an automatic with
 <thead><tr><th>Priority to consider</th><th>Examples</th><th>Reason</th></tr></thead>
 <tbody>
 <tr><td>Essentials</td><td>Housing, food, utilities, medication</td><td>Protects basic living needs</td></tr>
-<tr><td>Past-due accounts</td><td>Overdue credit card or loan payments</td><td>Stops further charges and collection activity</td></tr>
+<tr><td>Past-due accounts</td><td>Overdue credit card or loan payments</td><td>May prevent further charges and collection activity</td></tr>
 <tr><td>Minimums on all other debts</td><td>Every remaining credit account</td><td>Prevents additional accounts from becoming overdue</td></tr>
 <tr><td>Extra payments</td><td>Highest-interest debt or smallest balance</td><td>Reduces total interest or simplifies the number of debts</td></tr>
 </tbody>

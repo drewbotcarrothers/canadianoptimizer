@@ -64,7 +64,7 @@ A bankruptcy discharge or a completed consumer proposal ends one chapter of debt
 
 <h2 id="which-debts-do-you-still-need-to-pay-after-bankruptcy">Which debts do you still need to pay after bankruptcy?</h2>
 
-<p>You still need to pay debts that the law excludes from discharge, and you need to keep up with secured debts if you want to keep the property. OSB lists excluded debts including alimony and child support, student loans if you stopped being a student less than seven years ago, court-ordered fines or penalties, and debts arising from fraud (<a href="https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/you-owe-money-considering-bankruptcy">OSB</a>).</p>
+<p>You still need to pay debts that the law excludes from discharge, and you need to keep up with secured debts if you want to keep the property. OSB lists excluded debts including alimony and child support, student loans if you filed for bankruptcy less than seven years after you stopped being a student (unless a court reduces that period for undue hardship), court-ordered fines or penalties, and debts arising from fraud (<a href="https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/you-owe-money-considering-bankruptcy">OSB</a>).</p>
 
 <p>OSB also notes that bankruptcy generally doesn't affect the rights of secured creditors, such as a lender with security on a house or car (<a href="https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/you-owe-money-considering-bankruptcy">OSB</a>). If you kept a secured asset, continue those payments. Ask your licensed insolvency trustee for a list of any debts that remain so you don't accidentally ignore one or pay one that was released.</p>
 
@@ -155,7 +155,7 @@ A bankruptcy discharge or a completed consumer proposal ends one chapter of debt
 
 <h3>Does a consumer proposal affect credit less than bankruptcy?</h3>
 
-<p>A consumer proposal and a bankruptcy have different reporting periods. A consumer proposal is removed 3 years after full payment or 6 years after signing, whichever comes first, while a first bankruptcy is usually removed 6 or 7 years after discharge (<a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html">FCAC</a>).</p>
+<p>Not necessarily; a consumer proposal is still recorded on your credit report, and the two processes have different reporting periods. A consumer proposal is removed 3 years after full payment or 6 years after signing, whichever comes first, while a first bankruptcy is usually removed 6 or 7 years after discharge (<a href="https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html">FCAC</a>).</p>
 
 <h3>Will your credit score jump when the bankruptcy is removed?</h3>
 

@@ -14,8 +14,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: This rate may be as low as 0% interest."
       }
     },
     {
@@ -30,8 +30,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: This rate may be as low as 0% interest."
       }
     },
     {
@@ -46,8 +46,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: For example, the interest rate may go from 0% to 35% if you miss the minimum payment due date."
       }
     },
     {
@@ -62,8 +62,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Try to use less than 30% of your total credit limit."
       }
     },
     {
@@ -76,10 +76,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -94,8 +94,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $40 = $160 / 4"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 160 / 4 = 40; post shows $40."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -126,8 +126,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $60 = $360 / 6"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 360 / 6 = 60; post shows $60."
       }
     },
     {
@@ -140,10 +140,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -158,8 +158,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $60 = $240 / 4"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 240 / 4 = 60; post shows $60."
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -190,8 +190,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $100 = $40 + $60"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: Sum of illustrated instalments active in month 2 = 100; post shows $100."
       }
     },
     {
@@ -206,8 +206,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $160 = $40 + $60 + $60"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: Sum of illustrated instalments active in month 3 = 160; post shows $160."
       }
     },
     {
@@ -222,8 +222,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $160 = $40 + $60 + $60"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: Sum of illustrated instalments active in month 4 = 160; post shows $160."
       }
     },
     {
@@ -238,8 +238,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $120 = $60 + $60"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: Sum of illustrated instalments active in month 5 = 120; post shows $120."
       }
     },
     {
@@ -254,8 +254,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $120 = $60 + $60"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: Sum of illustrated instalments active in month 6 = 120; post shows $120."
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -286,8 +286,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $760 = $160 + $360 + $240"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 160 + 360 + 240 = 760; post shows $760."
       }
     },
     {
@@ -302,8 +302,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $160 = $40 + $60 + $60"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: March: 160/4 + 360/6 + 240/4 = 160; post shows $160."
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -334,8 +334,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: 14 = 4 + 6 + 4 payments"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4 + 6 + 4 payments = 14; post shows 14."
       }
     },
     {
@@ -350,8 +350,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $14 = 14 × $1"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: (4 + 6 + 4) × $1 = 14; post shows $14."
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input or calculation period."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -414,8 +414,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: For example, the interest rate may go from 0% to 35% if you miss the minimum payment due date."
       }
     },
     {
@@ -428,10 +428,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -446,8 +446,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: 90 = illustrative days"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 3 months × 30 days = 90; post shows 90."
       }
     },
     {
@@ -462,8 +462,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $103.56 = $1,200 × 35% × 90 / 365"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 1200 × 35% × 90 / 365 = 103.56; post shows $103.56."
       }
     },
     {
@@ -476,17 +476,17 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
       "id": "2b7af2a1068e",
       "value": "30",
       "context": "If interest at the same rate applies only to an unpaid balance of $800 for the next 30 days: $23.01.",
-      "kind": "derived",
+      "kind": "example",
       "sourceUrl": "",
       "sourceName": "",
       "asOf": "",
@@ -494,8 +494,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: 30 = illustrative days"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples. Reclassified from derived because this is an assumed input, not a calculated result."
       }
     },
     {
@@ -510,8 +510,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Illustrated calculation: $23.01 = $800 × 35% × 30 / 365"
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 800 × 35% × 30 / 365 = 23.01; post shows $23.01."
       }
     },
     {
@@ -526,8 +526,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Federally regulated financial institutions must provide a minimum 21-day grace period."
       }
     },
     {
@@ -542,8 +542,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-01",
-        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: when the balance of your chequing or savings account falls below $100 or an amount you’ve set"
       }
     }
   ]
