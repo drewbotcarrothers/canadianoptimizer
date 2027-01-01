@@ -285,7 +285,8 @@ const content = `<div class="container">
 
 </div>`;
 
-export const inheritanceTaxPost = batchPost({
+export const inheritanceTaxPost = {
+  ...batchPost({
   date: D,
   updated: '2026-12-30',
   category: 'Taxes',
@@ -296,4 +297,9 @@ export const inheritanceTaxPost = batchPost({
   excerpt:
     'Canada has no inheritance tax, but the CRA can tax RRSPs, RRIFs and capital gains on the final return. See 2026 examples, deadlines and exceptions.',
   content,
-});
+  }),
+  youtubeId: 'ctTV8iwQnP4',
+  youtubeTitle: '6 Mistakes Families Make When Someone Dies',
+  youtubeUploadDate: '2026-12-31T06:00:00-05:00',
+  youtubeDuration: 'PT13M9S',
+};

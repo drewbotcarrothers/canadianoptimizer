@@ -329,4 +329,8 @@ export const tfsaWithdrawalRulesPost = {
   content,
 }),
   updated: UPDATED,
+  youtubeId: 'jMghDqL8yjQ',
+  youtubeTitle: '6 Things Canadians Get Wrong With Tax-Free Savings',
+  youtubeUploadDate: '2026-12-30T05:11:49-05:00',
+  youtubeDuration: 'PT12M2S',
 };
