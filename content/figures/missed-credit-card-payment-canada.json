@@ -1,0 +1,294 @@
+{
+  "slug": "missed-credit-card-payment-canada",
+  "publishDate": "2027-01-01",
+  "figures": [
+    {
+      "id": "457869e3192e",
+      "value": "$4,000",
+      "context": "This illustration assumes a $4,000 balance and uses simple monthly interest, calculated as annual rate divided by 12, with no change in principal.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "28d0b8b5ac70",
+      "value": "12",
+      "context": "This illustration assumes a $4,000 balance and uses simple monthly interest, calculated as annual rate divided by 12, with no change in principal.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "8835843235eb",
+      "value": "$25",
+      "context": "The illustrated late fee is $25.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "69e1e388f5ce",
+      "value": "0%",
+      "context": "Interest rate 0% promotional rate 21% standard rate",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples. Reclassified from derived because this is an assumed input, not a calculated result."
+      }
+    },
+    {
+      "id": "f603a2b0c9d0",
+      "value": "21%",
+      "context": "Interest rate 0% promotional rate 21% standard rate",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples. Reclassified from derived because this is an assumed input, not a calculated result."
+      }
+    },
+    {
+      "id": "df2cd82e0b22",
+      "value": "$0",
+      "context": "Interest for 3 months $0 $210",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "d2c6d53a5e75",
+      "value": "$210",
+      "context": "Interest for 3 months $0 $210",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × 21% / 12 × 3 = 210.00; post shows $210."
+      }
+    },
+    {
+      "id": "351de90f209e",
+      "value": "$0",
+      "context": "Late fee $0 $25",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "65908c760e58",
+      "value": "$25",
+      "context": "Late fee $0 $25",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "b0c043f77409",
+      "value": "$0",
+      "context": "Total $0 $235",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "e9f57cd9d265",
+      "value": "$235",
+      "context": "Total $0 $235",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × 21% / 12 × 3 + 25 = 235.00; post shows $235."
+      }
+    },
+    {
+      "id": "869f77421518",
+      "value": "20%",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "882fa2bb0ccd",
+      "value": "25%",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "b2127bcd7a19",
+      "value": "$4,000",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "f834bbb264ef",
+      "value": "$66.67",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × 20% / 12 = 66.67; post shows $66.67."
+      }
+    },
+    {
+      "id": "453cf26e45ef",
+      "value": "$83.33",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × 25% / 12 = 83.33; post shows $83.33."
+      }
+    },
+    {
+      "id": "dcb478664321",
+      "value": "$16.67",
+      "context": "If an illustrated rate rose from 20% to 25% on the same $4,000 balance, monthly interest would rise from $66.67 to $83.33, a difference of about $16.67 per month.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 × (25% − 20%) / 12; displayed rounded amounts differ by one cent from their subtraction = 16.67; post shows $16.67."
+      }
+    },
+    {
+      "id": "1060a2ca29cb",
+      "value": "$100",
+      "context": "FCAC says banks must automatically send an electronic alert when a chequing or savings balance falls below $100 or a different amount you've set ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html",
+      "sourceName": "Financial Consumer Agency of Canada: Getting a credit card: know your rights",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: when the balance of your chequing or savings account falls below $100 or an amount you’ve set"
+      }
+    }
+  ]
+}

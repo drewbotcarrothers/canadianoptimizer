@@ -186,6 +186,12 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/co-signing-guaranteeing-credit-canada/">Co-Signing or Guaranteeing Credit in Canada: Risks and Rights</a></li>
+        <li><a href="/blog/cancelling-credit-card-canada/">How to Cancel a Credit Card in Canada Without Hurting Your Credit</a></li>
+    </ul>
+
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 
 </div>`;

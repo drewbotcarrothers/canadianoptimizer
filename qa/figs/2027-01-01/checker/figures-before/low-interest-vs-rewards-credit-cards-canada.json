@@ -1,0 +1,566 @@
+{
+  "slug": "low-interest-vs-rewards-credit-cards-canada",
+  "publishDate": "2027-01-01",
+  "figures": [
+    {
+      "id": "3de6ef2dada6",
+      "value": "$12,000",
+      "context": "This illustration assumes annual purchases of $12,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "996ec022673a",
+      "value": "1.5%",
+      "context": "Card R earns 1.5% cash back, charges no annual fee and has a purchase rate of 20%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "f24ed1ea41c6",
+      "value": "20%",
+      "context": "Card R earns 1.5% cash back, charges no annual fee and has a purchase rate of 20%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "f56410008500",
+      "value": "$60",
+      "context": "Card L earns no rewards, charges a $60 annual fee and has a purchase rate of 12%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "611f418a98b1",
+      "value": "12%",
+      "context": "Card L earns no rewards, charges a $60 annual fee and has a purchase rate of 12%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "e799a761c215",
+      "value": "$180",
+      "context": "Card R earns $180 in cash back per year.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $180 = $12,000 × 1.5%"
+      }
+    },
+    {
+      "id": "c212f3439032",
+      "value": "$0",
+      "context": "$0 $0 $180 gain $0 $60 Rewards card",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "65d31e2c3be8",
+      "value": "$180",
+      "context": "$0 $0 $180 gain $0 $60 Rewards card",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $180 = $12,000 × 1.5%"
+      }
+    },
+    {
+      "id": "d922c36af012",
+      "value": "$60",
+      "context": "$0 $0 $180 gain $0 $60 Rewards card",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "a7953a694fc0",
+      "value": "$1,000",
+      "context": "$1,000 $200 $20 $120 $180 Rewards card",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "e2fa46c7b97b",
+      "value": "$200",
+      "context": "$1,000 $200 $20 $120 $180 Rewards card",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $200 = $1,000 × 20%"
+      }
+    },
+    {
+      "id": "dd6432f11915",
+      "value": "$20",
+      "context": "$1,000 $200 $20 $120 $180 Rewards card",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $20 = $200 − $180"
+      }
+    },
+    {
+      "id": "70860b97723e",
+      "value": "$120",
+      "context": "$1,000 $200 $20 $120 $180 Rewards card",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $120 = $1,000 × 12%"
+      }
+    },
+    {
+      "id": "56a4c10a887f",
+      "value": "$180",
+      "context": "$1,000 $200 $20 $120 $180 Rewards card",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $180 = $120 + $60"
+      }
+    },
+    {
+      "id": "3a0c12881e4d",
+      "value": "$3,000",
+      "context": "$3,000 $600 $420 $360 $420 Equal",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "086b77256bd8",
+      "value": "$600",
+      "context": "$3,000 $600 $420 $360 $420 Equal",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $600 = $3,000 × 20%"
+      }
+    },
+    {
+      "id": "3fc994072e9a",
+      "value": "$420",
+      "context": "$3,000 $600 $420 $360 $420 Equal",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $420 = $600 − $180; $420 = $360 + $60"
+      }
+    },
+    {
+      "id": "4a81ec7ecffd",
+      "value": "$360",
+      "context": "$3,000 $600 $420 $360 $420 Equal",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $360 = $3,000 × 12%"
+      }
+    },
+    {
+      "id": "cee3a5e6c88d",
+      "value": "$5,000",
+      "context": "$5,000 $1,000 $820 $600 $660 Low-interest card",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "887ae546b8a5",
+      "value": "$1,000",
+      "context": "$5,000 $1,000 $820 $600 $660 Low-interest card",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $1,000 = $5,000 × 20%"
+      }
+    },
+    {
+      "id": "49e00953624f",
+      "value": "$820",
+      "context": "$5,000 $1,000 $820 $600 $660 Low-interest card",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $820 = $1,000 − $180"
+      }
+    },
+    {
+      "id": "37013801e358",
+      "value": "$600",
+      "context": "$5,000 $1,000 $820 $600 $660 Low-interest card",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $600 = $5,000 × 12%"
+      }
+    },
+    {
+      "id": "bd6acfb00b5e",
+      "value": "$660",
+      "context": "$5,000 $1,000 $820 $600 $660 Low-interest card",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $660 = $600 + $60"
+      }
+    },
+    {
+      "id": "ed5fabe48ae1",
+      "value": "$3,000",
+      "context": "The break-even balance is $3,000: the $180 of rewards plus Card L's $60 fee, divided by the 8% difference in interest rates.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $3,000 = ($180 + $60) / (20% − 12%)"
+      }
+    },
+    {
+      "id": "50b7a7235872",
+      "value": "$180",
+      "context": "The break-even balance is $3,000: the $180 of rewards plus Card L's $60 fee, divided by the 8% difference in interest rates.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "43760f0f5967",
+      "value": "$60",
+      "context": "The break-even balance is $3,000: the $180 of rewards plus Card L's $60 fee, divided by the 8% difference in interest rates.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "e432c96c6c1c",
+      "value": "8%",
+      "context": "The break-even balance is $3,000: the $180 of rewards plus Card L's $60 fee, divided by the 8% difference in interest rates.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: 8% = 20% − 12%"
+      }
+    },
+    {
+      "id": "6f2f8fbc6c74",
+      "value": "$4,000",
+      "context": "FCAC publishes a similar comparison for a $4,000 balance paid off over one year.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html",
+      "sourceName": "Financial Consumer Agency of Canada: Choosing a credit card",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "459920f796b9",
+      "value": "21%",
+      "context": "In FCAC's example, a 21% card with no annual fee costs $472 in interest, while a 9% card with a $50 annual fee costs $199 in interest ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html",
+      "sourceName": "Financial Consumer Agency of Canada: Choosing a credit card",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "7c277d13f2df",
+      "value": "$472",
+      "context": "In FCAC's example, a 21% card with no annual fee costs $472 in interest, while a 9% card with a $50 annual fee costs $199 in interest ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html",
+      "sourceName": "Financial Consumer Agency of Canada: Choosing a credit card",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "d7fa4c02b88a",
+      "value": "9%",
+      "context": "In FCAC's example, a 21% card with no annual fee costs $472 in interest, while a 9% card with a $50 annual fee costs $199 in interest ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html",
+      "sourceName": "Financial Consumer Agency of Canada: Choosing a credit card",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "c67d3a4c4717",
+      "value": "$50",
+      "context": "In FCAC's example, a 21% card with no annual fee costs $472 in interest, while a 9% card with a $50 annual fee costs $199 in interest ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html",
+      "sourceName": "Financial Consumer Agency of Canada: Choosing a credit card",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "1ac3f48d4443",
+      "value": "$199",
+      "context": "In FCAC's example, a 21% card with no annual fee costs $472 in interest, while a 9% card with a $50 annual fee costs $199 in interest ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html",
+      "sourceName": "Financial Consumer Agency of Canada: Choosing a credit card",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "51a46e6c0461",
+      "value": "12",
+      "context": "FCAC says low introductory rates usually last 6 to 12 months and increase afterward.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/choose-credit-card.html",
+      "sourceName": "Financial Consumer Agency of Canada: Choosing a credit card",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "d608e92b0aba",
+      "value": "2.4%",
+      "context": "Merchant surcharges: Merchants outside Quebec may add a surcharge for credit card payments, up to 2.4% according to FCAC .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+      "sourceName": "Financial Consumer Agency of Canada: How credit cards work",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    }
+  ]
+}

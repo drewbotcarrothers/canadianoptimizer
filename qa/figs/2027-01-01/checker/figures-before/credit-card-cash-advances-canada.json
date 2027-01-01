@@ -1,0 +1,646 @@
+{
+  "slug": "credit-card-cash-advances-canada",
+  "publishDate": "2027-01-01",
+  "figures": [
+    {
+      "id": "8b1be0a19d9d",
+      "value": "$500",
+      "context": "What this page adds: A side-by-side cost calculation for an illustrated $500 need across a cash advance, a line of credit and waiting for payday, showing how fees dominate the cost of short borrowing.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "e80cf84a630e",
+      "value": "19%",
+      "context": "FCAC gives an illustration in which regular purchases may be charged 19% while cash advances may be charged 22% ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+      "sourceName": "Financial Consumer Agency of Canada: How credit cards work",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "9453b8470421",
+      "value": "22%",
+      "context": "FCAC gives an illustration in which regular purchases may be charged 19% while cash advances may be charged 22% ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+      "sourceName": "Financial Consumer Agency of Canada: How credit cards work",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "9e69c046249f",
+      "value": "$500",
+      "context": "Example: An illustrated need for $500 for 14 or 90 days",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "53e409e73ac6",
+      "value": "14",
+      "context": "Example: An illustrated need for $500 for 14 or 90 days",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "c3b784d5ca65",
+      "value": "90",
+      "context": "Example: An illustrated need for $500 for 14 or 90 days",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "3cfbbf30a89e",
+      "value": "$5",
+      "context": "This illustration assumes a cash advance fee of $5 plus 5% of the amount, cash advance interest of 22% (the FCAC example rate), and a line of credit at an illustrated 10%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "670fc2d683f7",
+      "value": "5%",
+      "context": "This illustration assumes a cash advance fee of $5 plus 5% of the amount, cash advance interest of 22% (the FCAC example rate), and a line of credit at an illustrated 10%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "d0d158560e17",
+      "value": "22%",
+      "context": "This illustration assumes a cash advance fee of $5 plus 5% of the amount, cash advance interest of 22% (the FCAC example rate), and a line of credit at an illustrated 10%.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+      "sourceName": "Financial Consumer Agency of Canada: How credit cards work",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "8d98ad8a7c6b",
+      "value": "10%",
+      "context": "This illustration assumes a cash advance fee of $5 plus 5% of the amount, cash advance interest of 22% (the FCAC example rate), and a line of credit at an illustrated 10%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "d226ca2a76ba",
+      "value": "365",
+      "context": "Interest is simple interest using the number of days in a non-leap year, 365.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "0edfd445da64",
+      "value": "14",
+      "context": "Illustrated option Upfront fee Interest for 14 days Total cost for 14 days Total cost for 90 days",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "57a6d76b87b8",
+      "value": "90",
+      "context": "Illustrated option Upfront fee Interest for 14 days Total cost for 14 days Total cost for 90 days",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "79780b43aa45",
+      "value": "22%",
+      "context": "Cash advance at 22% $30 $4.22 $34.22 $57.12",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+      "sourceName": "Financial Consumer Agency of Canada: How credit cards work",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "0982d19f3b46",
+      "value": "$30",
+      "context": "Cash advance at 22% $30 $4.22 $34.22 $57.12",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $30 = $5 + 5% × $500"
+      }
+    },
+    {
+      "id": "c9ef10c6f1d1",
+      "value": "$4.22",
+      "context": "Cash advance at 22% $30 $4.22 $34.22 $57.12",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $4.22 = $500 × 22% × 14 / 365"
+      }
+    },
+    {
+      "id": "1c6e0d5c9972",
+      "value": "$34.22",
+      "context": "Cash advance at 22% $30 $4.22 $34.22 $57.12",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $34.22 = $30 + $4.22"
+      }
+    },
+    {
+      "id": "f9f9c21f9440",
+      "value": "$57.12",
+      "context": "Cash advance at 22% $30 $4.22 $34.22 $57.12",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $57.12 = $30 + $500 × 22% × 90 / 365"
+      }
+    },
+    {
+      "id": "956769dbb7c4",
+      "value": "10%",
+      "context": "Line of credit at 10% $0 $1.92 $1.92 $12.33",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "283c2f12c611",
+      "value": "$0",
+      "context": "Line of credit at 10% $0 $1.92 $1.92 $12.33",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "3c277719e6b6",
+      "value": "$1.92",
+      "context": "Line of credit at 10% $0 $1.92 $1.92 $12.33",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $1.92 = $500 × 10% × 14 / 365"
+      }
+    },
+    {
+      "id": "f906dfddcd9e",
+      "value": "$12.33",
+      "context": "Line of credit at 10% $0 $1.92 $1.92 $12.33",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $12.33 = $500 × 10% × 90 / 365"
+      }
+    },
+    {
+      "id": "d4ec9ffe220e",
+      "value": "$0",
+      "context": "Waiting for payday $0 $0 $0 Not applicable",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "b1d2dfd565dc",
+      "value": "14",
+      "context": "For the 14-day cash advance, $30 of the $34.22 cost is the fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "cc68d816215e",
+      "value": "$30",
+      "context": "For the 14-day cash advance, $30 of the $34.22 cost is the fee.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $30 = $5 + 5% × $500"
+      }
+    },
+    {
+      "id": "b99c42c6700e",
+      "value": "$34.22",
+      "context": "For the 14-day cash advance, $30 of the $34.22 cost is the fee.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $34.22 = $30 + $4.22"
+      }
+    },
+    {
+      "id": "f10bc0432b68",
+      "value": "$30",
+      "context": "If the same $30 fee applied to an illustrated $100 advance, the fee alone would be 30% of the amount borrowed.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $30 = $5 + 5% × $500"
+      }
+    },
+    {
+      "id": "9429e34228a6",
+      "value": "$100",
+      "context": "If the same $30 fee applied to an illustrated $100 advance, the fee alone would be 30% of the amount borrowed.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "f01e9e49dfc4",
+      "value": "30%",
+      "context": "If the same $30 fee applied to an illustrated $100 advance, the fee alone would be 30% of the amount borrowed.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: 30% = $30 / $100"
+      }
+    },
+    {
+      "id": "b200b1a1bf13",
+      "value": "$1,500",
+      "context": "Suppose a card has $1,500 in purchases at 19% and a $500 cash advance at 22%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "23c4255e01b7",
+      "value": "19%",
+      "context": "Suppose a card has $1,500 in purchases at 19% and a $500 cash advance at 22%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input or calculation period."
+      }
+    },
+    {
+      "id": "64f363e0e29b",
+      "value": "$500",
+      "context": "Suppose a card has $1,500 in purchases at 19% and a $500 cash advance at 22%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "235807dfcd12",
+      "value": "22%",
+      "context": "Suppose a card has $1,500 in purchases at 19% and a $500 cash advance at 22%.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input or calculation period."
+      }
+    },
+    {
+      "id": "3a7fa0753827",
+      "value": "$60,",
+      "context": "The illustrated minimum payment is $60, and the cardholder pays $260 in total.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "e19c87e55ce8",
+      "value": "$260",
+      "context": "The illustrated minimum payment is $60, and the cardholder pays $260 in total.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "7e4e2cc94b58",
+      "value": "$60",
+      "context": "Extra amount goes to highest rate $60 to purchases $200 to cash advance $200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "f948d37ecb65",
+      "value": "$200",
+      "context": "Extra amount goes to highest rate $60 to purchases $200 to cash advance $200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $200 = $260 − $60"
+      }
+    },
+    {
+      "id": "40a3ae3fed53",
+      "value": "$60",
+      "context": "Extra amount split proportionally $60 to purchases $150 to purchases; $50 to cash advance $50",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "ddfa22dc8ce4",
+      "value": "$150",
+      "context": "Extra amount split proportionally $60 to purchases $150 to purchases; $50 to cash advance $50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $150 = $200 × $1,500 / $2,000"
+      }
+    },
+    {
+      "id": "2c09311d0596",
+      "value": "$50",
+      "context": "Extra amount split proportionally $60 to purchases $150 to purchases; $50 to cash advance $50",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $50 = $200 × $500 / $2,000"
+      }
+    }
+  ]
+}

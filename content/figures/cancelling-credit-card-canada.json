@@ -1,0 +1,342 @@
+{
+  "slug": "cancelling-credit-card-canada",
+  "publishDate": "2027-01-01",
+  "figures": [
+    {
+      "id": "9e0680f0f746",
+      "value": "30%",
+      "context": "FCAC suggests trying to use less than 30% of your total credit limit ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html",
+      "sourceName": "Financial Consumer Agency of Canada: Improving your credit score",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Try to use less than 30% of your total credit limit."
+      }
+    },
+    {
+      "id": "7747e4aa87d4",
+      "value": "$6,000",
+      "context": "This illustration uses a household with card A, an older card with a $6,000 limit, and card B, a newer card with a $4,000 limit.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "637714d74df0",
+      "value": "$4,000",
+      "context": "This illustration uses a household with card A, an older card with a $6,000 limit, and card B, a newer card with a $4,000 limit.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "eb8e2b85db06",
+      "value": "$10,000",
+      "context": "Total available credit is $10,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 6000 + 4000 = 10000; post shows $10,000."
+      }
+    },
+    {
+      "id": "87e537efae3c",
+      "value": "$800",
+      "context": "Low balance $800 8% 20%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "a9ce7269d639",
+      "value": "8%",
+      "context": "Low balance $800 8% 20%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 800 / (6000 + 4000) × 100 = 8.00; post shows 8%."
+      }
+    },
+    {
+      "id": "c9347f2ed19f",
+      "value": "20%",
+      "context": "Low balance $800 8% 20%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 800 / 4000 × 100 = 20.0; post shows 20%."
+      }
+    },
+    {
+      "id": "1cf8b60a878e",
+      "value": "$2,000",
+      "context": "Moderate balance $2,000 20% 50%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "eea460aa89fe",
+      "value": "20%",
+      "context": "Moderate balance $2,000 20% 50%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 2000 / 10000 × 100 = 20.0; post shows 20%."
+      }
+    },
+    {
+      "id": "55c0a10e33b2",
+      "value": "50%",
+      "context": "Moderate balance $2,000 20% 50%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 2000 / 4000 × 100 = 50.0; post shows 50%."
+      }
+    },
+    {
+      "id": "d47c152aeece",
+      "value": "$600",
+      "context": "Card B paid down first $600 6% 15%",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "7acbaba0ca17",
+      "value": "6%",
+      "context": "Card B paid down first $600 6% 15%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 600 / 10000 × 100 = 6.00; post shows 6%."
+      }
+    },
+    {
+      "id": "e1df8abdcfd2",
+      "value": "15%",
+      "context": "Card B paid down first $600 6% 15%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 600 / 4000 × 100 = 15.00; post shows 15%."
+      }
+    },
+    {
+      "id": "1869b5ec884e",
+      "value": "20%",
+      "context": "In the moderate scenario, closing card A lifts utilization from 20% to 50% without any new spending.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 2000 / 10000 × 100 = 20.0; post shows 20%."
+      }
+    },
+    {
+      "id": "b7279814c045",
+      "value": "50%",
+      "context": "In the moderate scenario, closing card A lifts utilization from 20% to 50% without any new spending.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 2000 / 4000 × 100 = 50.0; post shows 50%."
+      }
+    },
+    {
+      "id": "a0e2a01ed9f3",
+      "value": "$600",
+      "context": "Paying card B down to $600 before closing keeps the result lower.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "cacf5c7dd2d9",
+      "value": "10",
+      "context": "FCAC says Equifax keeps closed accounts that were paid in full for up to 10 years, while TransUnion keeps information for up to 20 years, even if the account is closed ( FCAC retention periods ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html",
+      "sourceName": "Financial Consumer Agency of Canada: How long information stays on your credit report",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Equifax: credit accounts paid in full stay on your report as long as they’re open. Closed accounts stay on your report for up to 10 years"
+      }
+    },
+    {
+      "id": "150a9e93a3d4",
+      "value": "20",
+      "context": "FCAC says Equifax keeps closed accounts that were paid in full for up to 10 years, while TransUnion keeps information for up to 20 years, even if the account is closed ( FCAC retention periods ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html",
+      "sourceName": "Financial Consumer Agency of Canada: How long information stays on your credit report",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: TransUnion: information stays on your report for up to 20 years, even if you close the account"
+      }
+    },
+    {
+      "id": "b4c7659a6f28",
+      "value": "30",
+      "context": "FCAC says issuers usually take about 30 days to report a cancellation to the credit bureaus ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/cancel-credit-card.html",
+      "sourceName": "Financial Consumer Agency of Canada: Cancelling your credit card",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: This usually takes about 30 days."
+      }
+    },
+    {
+      "id": "41cba696783d",
+      "value": "10",
+      "context": "FCAC says Equifax keeps closed accounts paid in full for up to 10 years, and TransUnion keeps information for up to 20 years ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html",
+      "sourceName": "Financial Consumer Agency of Canada: How long information stays on your credit report",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Equifax: credit accounts paid in full stay on your report as long as they’re open. Closed accounts stay on your report for up to 10 years"
+      }
+    },
+    {
+      "id": "c26f6b0f8341",
+      "value": "20",
+      "context": "FCAC says Equifax keeps closed accounts paid in full for up to 10 years, and TransUnion keeps information for up to 20 years ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html",
+      "sourceName": "Financial Consumer Agency of Canada: How long information stays on your credit report",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: TransUnion: information stays on your report for up to 20 years, even if you close the account"
+      }
+    }
+  ]
+}

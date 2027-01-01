@@ -235,6 +235,12 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/free-credit-report-canada/">How to get your free credit report in Canada</a> &middot; <a href="/blog/credit-report-error-dispute-canada/">How to fix an error on your credit report in Canada</a></p>
 
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/rebuilding-credit-after-bankruptcy-canada/">Rebuilding Credit After Bankruptcy or a Consumer Proposal in Canada</a></li>
+        <li><a href="/blog/cancelling-credit-card-canada/">How to Cancel a Credit Card in Canada Without Hurting Your Credit</a></li>
+    </ul>
+
     ${batchFooter(D, 'Credit Cards', disclaimer, '2026-12-22')}
 
 </div>`;

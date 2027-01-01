@@ -799,10 +799,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
     intro: [
       "Your credit score decides which cards, loans and mortgage rates you can get. In Canada two bureaus, Equifax and TransUnion, keep separate files, and lenders may check either. This hub is for anyone who wants to understand the score, protect it, or rebuild it.",
       "The guides explain what moves a score — utilization, payment history, new applications — and what doesn't. Rules come from the bureaus' own pages and the Financial Consumer Agency of Canada, and worked examples use labelled illustration balances.",
+      "Additional guides cover cancelling a card, co-signing or guaranteeing credit, rebuilding after insolvency, evaluating credit repair companies and using buy now, pay later.",
       "If you're choosing a first card, the no-fee, student and newcomer hub shows what you can qualify for.",
     ],
-    decisions: ["What actually moves my credit score?", "How do I get my free credit report from both bureaus?", "How do I dispute an error on my credit report?", "How much of my limit should I use?", "How do I rebuild after missed payments?"],
-    startHere: ["free-credit-report-canada", "credit-report-error-dispute-canada", "credit-score-canada-guide", "credit-card-utilization-applications-credit-score-canada", "best-secured-credit-cards-canada"],
+    decisions: ["What actually moves my credit score?", "How do I get my free credit report from both bureaus?", "How do I dispute an error on my credit report?", "How much of my limit should I use?", "How do I rebuild after missed payments?", "How do I cancel a credit card without hurting my credit?", "What are the risks of co-signing or guaranteeing credit?", "How do I rebuild credit after bankruptcy or a consumer proposal?", "Can a credit repair company remove accurate information?", "Does buy now, pay later affect my credit?"],
+    startHere: ["free-credit-report-canada", "credit-report-error-dispute-canada", "credit-score-canada-guide", "credit-card-utilization-applications-credit-score-canada", "best-secured-credit-cards-canada", "cancelling-credit-card-canada", "co-signing-guaranteeing-credit-canada", "rebuilding-credit-after-bankruptcy-canada", "credit-repair-companies-canada", "buy-now-pay-later-canada"],
   },
   "credit-cards/premium-travel-perks": {
     intro: [
@@ -817,10 +818,11 @@ export const HUB_CONTENT: Record<string, HubContent> = {
     intro: [
       "If you carry a balance, interest costs more than any reward earns. This hub is for Canadians paying down card debt who want to know whether a balance transfer or a low-interest card will actually lower the cost.",
       "The guides show the total cost of a transfer, including the fee, the promotional rate, the rate after the promotion ends, and what happens to new purchases. Terms come from the issuer's own page with the date checked, and examples use labelled balances.",
+      "Other guides explain the costs of cash advances, what to do after a missed payment, optional balance insurance, changes to credit limits and how to compare low-interest cards with rewards cards.",
       "For a full payoff plan, including consolidation loans and consumer proposals, see the debt payoff hub in Budgeting & Saving.",
     ],
-    decisions: ["Will a balance transfer actually save me money?", "What does the transfer fee cost?", "What happens when the promotional rate ends?", "Is a low-interest card or a loan cheaper?", "How does the 21-day grace period work if I do not pay in full?", "How long does paying only the minimum actually take?"],
-    startHere: ["credit-card-grace-period-canada", "credit-card-minimum-payment-canada", "best-balance-transfer-credit-cards-canada", "balance-transfer-vs-consolidation-loan-canada"],
+    decisions: ["Will a balance transfer actually save me money?", "What does the transfer fee cost?", "What happens when the promotional rate ends?", "Is a low-interest card or a loan cheaper?", "How does the 21-day grace period work if I do not pay in full?", "How long does paying only the minimum actually take?", "How much does a credit card cash advance cost?", "What should I do after missing a credit card payment?", "Is credit card balance insurance worth it?", "What happens if my credit limit increases or decreases?", "Should I choose a low-interest card or a rewards card?"],
+    startHere: ["credit-card-grace-period-canada", "credit-card-minimum-payment-canada", "best-balance-transfer-credit-cards-canada", "balance-transfer-vs-consolidation-loan-canada", "credit-card-cash-advances-canada", "missed-credit-card-payment-canada", "credit-card-balance-insurance-canada", "credit-card-limit-increase-decrease-canada", "low-interest-vs-rewards-credit-cards-canada"],
   },
   "credit-cards/card-strategy": {
     intro: [

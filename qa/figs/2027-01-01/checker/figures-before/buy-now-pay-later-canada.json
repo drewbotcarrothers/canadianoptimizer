@@ -1,0 +1,550 @@
+{
+  "slug": "buy-now-pay-later-canada",
+  "publishDate": "2027-01-01",
+  "figures": [
+    {
+      "id": "753315824207",
+      "value": "0%",
+      "context": "Buy now, pay later in Canada lets you finance a purchase and repay it over time, sometimes at 0% interest, as described by FCAC .",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/buy-now-pay-later.html",
+      "sourceName": "Financial Consumer Agency of Canada: Buy now, pay later plans",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "02bfb90d4471",
+      "value": "0%",
+      "context": "FCAC gives an example in which a retail card rate goes from 0% to 35% if the minimum payment is missed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/buy-now-pay-later.html",
+      "sourceName": "Financial Consumer Agency of Canada: Buy now, pay later plans",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "95e97d432282",
+      "value": "35%",
+      "context": "FCAC gives an example in which a retail card rate goes from 0% to 35% if the minimum payment is missed.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/buy-now-pay-later.html",
+      "sourceName": "Financial Consumer Agency of Canada: Buy now, pay later plans",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "9e0680f0f746",
+      "value": "30%",
+      "context": "FCAC suggests trying to use less than 30% of your total credit limit ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html",
+      "sourceName": "Financial Consumer Agency of Canada: Improving your credit score",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "8f489963ef03",
+      "value": "$160",
+      "context": "Winter boots $160 4 monthly payments, January to April $40",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "6483ba7ea29e",
+      "value": "$40",
+      "context": "Winter boots $160 4 monthly payments, January to April $40",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $40 = $160 / 4"
+      }
+    },
+    {
+      "id": "70b3dc224bab",
+      "value": "$360",
+      "context": "Kitchen appliance $360 6 monthly payments, February to July $60",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "752c257502ca",
+      "value": "$60",
+      "context": "Kitchen appliance $360 6 monthly payments, February to July $60",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $60 = $360 / 6"
+      }
+    },
+    {
+      "id": "9a0b3560a808",
+      "value": "$240",
+      "context": "Phone accessory $240 4 monthly payments, March to June $60",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "d7afd62d224d",
+      "value": "$60",
+      "context": "Phone accessory $240 4 monthly payments, March to June $60",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $60 = $240 / 4"
+      }
+    },
+    {
+      "id": "ab21328a4c9c",
+      "value": "$40",
+      "context": "January $40",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "104916c6c222",
+      "value": "$100",
+      "context": "February $100",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $100 = $40 + $60"
+      }
+    },
+    {
+      "id": "f20188abd421",
+      "value": "$160",
+      "context": "March $160",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $160 = $40 + $60 + $60"
+      }
+    },
+    {
+      "id": "9cc4a3ba6468",
+      "value": "$160",
+      "context": "April $160",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $160 = $40 + $60 + $60"
+      }
+    },
+    {
+      "id": "cbe17a872ff0",
+      "value": "$120",
+      "context": "May $120",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $120 = $60 + $60"
+      }
+    },
+    {
+      "id": "7aebf0235c9a",
+      "value": "$120",
+      "context": "June $120",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $120 = $60 + $60"
+      }
+    },
+    {
+      "id": "cde1de01c348",
+      "value": "$60",
+      "context": "July $60",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "4e4c64cbcfdc",
+      "value": "$760",
+      "context": "All three purchases total $760.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $760 = $160 + $360 + $240"
+      }
+    },
+    {
+      "id": "e53dbb9408a4",
+      "value": "$160",
+      "context": "When the phone accessory is bought in March, the person is committing to $160 of payments that month, even though each purchase looked small on its own.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $160 = $40 + $60 + $60"
+      }
+    },
+    {
+      "id": "3873a7da0ae2",
+      "value": "$1",
+      "context": "If the person also paid those instalments by a credit card and the provider charged an illustrated processing fee of $1 per payment, the 14 payments would add $14.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "6f2f2fa2c84c",
+      "value": "14",
+      "context": "If the person also paid those instalments by a credit card and the provider charged an illustrated processing fee of $1 per payment, the 14 payments would add $14.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: 14 = 4 + 6 + 4 payments"
+      }
+    },
+    {
+      "id": "85c6fa209ff6",
+      "value": "$14",
+      "context": "If the person also paid those instalments by a credit card and the provider charged an illustrated processing fee of $1 per payment, the 14 payments would add $14.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $14 = 14 × $1"
+      }
+    },
+    {
+      "id": "50c1c25a844e",
+      "value": "$1,200",
+      "context": "Suppose a person buys a $1,200 item on a retail card with 0% promotional interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "0b193afd5be0",
+      "value": "0%",
+      "context": "Suppose a person buys a $1,200 item on a retail card with 0% promotional interest.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input or calculation period."
+      }
+    },
+    {
+      "id": "f55e544374ed",
+      "value": "$1,200",
+      "context": "If paid on time: total cost $1,200.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "954d5a16a0f2",
+      "value": "35%",
+      "context": "If the person misses a payment after 3 months and the agreement charges simple interest at 35%, as in FCAC's example rate change , on the full $1,200 for 90 days: $103.56.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/buy-now-pay-later.html",
+      "sourceName": "Financial Consumer Agency of Canada: Buy now, pay later plans",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "1d7dd831ae29",
+      "value": "$1,200",
+      "context": "If the person misses a payment after 3 months and the agreement charges simple interest at 35%, as in FCAC's example rate change , on the full $1,200 for 90 days: $103.56.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "1cad9d71593e",
+      "value": "90",
+      "context": "If the person misses a payment after 3 months and the agreement charges simple interest at 35%, as in FCAC's example rate change , on the full $1,200 for 90 days: $103.56.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: 90 = illustrative days"
+      }
+    },
+    {
+      "id": "2510bd6e2b25",
+      "value": "$103.56",
+      "context": "If the person misses a payment after 3 months and the agreement charges simple interest at 35%, as in FCAC's example rate change , on the full $1,200 for 90 days: $103.56.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $103.56 = $1,200 × 35% × 90 / 365"
+      }
+    },
+    {
+      "id": "afe3287ea1ee",
+      "value": "$800",
+      "context": "If interest at the same rate applies only to an unpaid balance of $800 for the next 30 days: $23.01.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "2b7af2a1068e",
+      "value": "30",
+      "context": "If interest at the same rate applies only to an unpaid balance of $800 for the next 30 days: $23.01.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: 30 = illustrative days"
+      }
+    },
+    {
+      "id": "365655dd29c5",
+      "value": "$23.01",
+      "context": "If interest at the same rate applies only to an unpaid balance of $800 for the next 30 days: $23.01.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Illustrated calculation: $23.01 = $800 × 35% × 30 / 365"
+      }
+    },
+    {
+      "id": "5b7150004953",
+      "value": "21",
+      "context": "FCAC says federally regulated financial institutions must provide a minimum 21-day grace period on credit card purchases ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+      "sourceName": "Financial Consumer Agency of Canada: How credit cards work",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "9b7f29c2975b",
+      "value": "$100",
+      "context": "FCAC says banks must send an electronic alert without delay when the balance of a chequing or savings account falls below $100 or an amount you've set ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html",
+      "sourceName": "Financial Consumer Agency of Canada: Getting a credit card: know your rights",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "drafting-agent-2027-01-01 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 1, 2027 by the drafting agent; independent check pending."
+      }
+    }
+  ]
+}

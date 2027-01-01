@@ -178,6 +178,13 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <h2>More credit card guides</h2>
+    <ul data-batch-links="2027-01-01">
+        <li><a href="/blog/cancelling-credit-card-canada/">How to Cancel a Credit Card in Canada Without Hurting Your Credit</a></li>
+        <li><a href="/blog/credit-card-limit-increase-decrease-canada/">Credit Card Limit Increases and Decreases in Canada: Your Rights</a></li>
+        <li><a href="/blog/low-interest-vs-rewards-credit-cards-canada/">Low-Interest vs Rewards Credit Cards in Canada: Which Saves More?</a></li>
+    </ul>
+
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 
 </div>`;

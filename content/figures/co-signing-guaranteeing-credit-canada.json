@@ -1,0 +1,246 @@
+{
+  "slug": "co-signing-guaranteeing-credit-canada",
+  "publishDate": "2027-01-01",
+  "figures": [
+    {
+      "id": "e8f258bb9ee0",
+      "value": "January 1, 2027",
+      "context": "Roles on Canadian credit, as described by FCAC, read January 1, 2027",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Actual source-review date, not an illustrative financial amount. Confirmed against the fetch timestamps of today's saved source pages."
+      }
+    },
+    {
+      "id": "eec27ffc291a",
+      "value": "$4,200",
+      "context": "This illustration assumes a parent has $4,200 in monthly take-home pay and $3,700 in monthly expenses, leaving $500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "bb396c1fe7aa",
+      "value": "$3,700",
+      "context": "This illustration assumes a parent has $4,200 in monthly take-home pay and $3,700 in monthly expenses, leaving $500.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "cd5369c99820",
+      "value": "$500",
+      "context": "This illustration assumes a parent has $4,200 in monthly take-home pay and $3,700 in monthly expenses, leaving $500.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4200 − 3700 = 500; post shows $500."
+      }
+    },
+    {
+      "id": "e7a88917677a",
+      "value": "$18,000",
+      "context": "The child wants a car loan with $18,000 borrowed and monthly payments of $420.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "cef17ec38858",
+      "value": "$420",
+      "context": "The child wants a car loan with $18,000 borrowed and monthly payments of $420.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "450a7d4576f3",
+      "value": "$500",
+      "context": "Parent's monthly surplus before co-signing $500",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4200 − 3700 = 500; post shows $500."
+      }
+    },
+    {
+      "id": "c96aa8a6b802",
+      "value": "$420",
+      "context": "Full monthly loan payment $420",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "a794bf492ab1",
+      "value": "$80",
+      "context": "Surplus if the parent makes the full payment $80",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4200 − 3700 − 420 = 80; post shows $80."
+      }
+    },
+    {
+      "id": "b5eb396fe71e",
+      "value": "84%",
+      "context": "Share of the parent's surplus absorbed by the loan 84%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 420 / (4200 − 3700) × 100 = 84.00; post shows 84%."
+      }
+    },
+    {
+      "id": "d08b72864328",
+      "value": "$2,520",
+      "context": "Cost to the parent over six missed months $2,520",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 420 × 6 months = 2520; post shows $2,520."
+      }
+    },
+    {
+      "id": "b2533c897261",
+      "value": "$80",
+      "context": "In this illustration, the parent could technically make the payment, but only $80 would remain each month before any late fees.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4200 − 3700 − 420 = 80; post shows $80."
+      }
+    },
+    {
+      "id": "2f296860a93b",
+      "value": "$3,000",
+      "context": "In the illustration above, giving $3,000 toward the car would cap the parent's loss at $3,000, whereas co-signing could expose the parent to the loan's full $18,000 plus interest and fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "8e7480e8ad07",
+      "value": "$3,000,",
+      "context": "In the illustration above, giving $3,000 toward the car would cap the parent's loss at $3,000, whereas co-signing could expose the parent to the loan's full $18,000 plus interest and fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "345537abb51b",
+      "value": "$18,000",
+      "context": "In the illustration above, giving $3,000 toward the car would cap the parent's loss at $3,000, whereas co-signing could expose the parent to the loan's full $18,000 plus interest and fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    }
+  ]
+}

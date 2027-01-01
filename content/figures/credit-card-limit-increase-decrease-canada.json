@@ -1,0 +1,470 @@
+{
+  "slug": "credit-card-limit-increase-decrease-canada",
+  "publishDate": "2027-01-01",
+  "figures": [
+    {
+      "id": "29e56bd6851c",
+      "value": "January 1, 2027",
+      "context": "This guide is part of our balance transfer and low-interest cards hub and reflects information read on January 1, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Actual source-review date, not an illustrative financial amount. Confirmed against the fetch timestamps of today's saved source pages."
+      }
+    },
+    {
+      "id": "fc089711b807",
+      "value": "30",
+      "context": "Most other changes to credit card terms require written details at least 30 days before they take effect ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html",
+      "sourceName": "Financial Consumer Agency of Canada: Getting a credit card: know your rights",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: They must do so at least 30 days before the changes take effect."
+      }
+    },
+    {
+      "id": "9e0680f0f746",
+      "value": "30%",
+      "context": "FCAC suggests trying to use less than 30% of your total credit limit ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/improve-credit-score.html",
+      "sourceName": "Financial Consumer Agency of Canada: Improving your credit score",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Try to use less than 30% of your total credit limit."
+      }
+    },
+    {
+      "id": "b1d39cf3b2dd",
+      "value": "$1,200",
+      "context": "This illustration assumes one card with a $1,200 balance.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "9a093f5eb5bc",
+      "value": "$4,000",
+      "context": "The starting limit is $4,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "c52be14712fc",
+      "value": "$4,000",
+      "context": "Starting point $4,000 $1,200 30% $2,800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "2ce8c918b641",
+      "value": "$1,200",
+      "context": "Starting point $4,000 $1,200 30% $2,800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "29c079cb934d",
+      "value": "30%",
+      "context": "Starting point $4,000 $1,200 30% $2,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 1200 / 4000 × 100 = 30.0; post shows 30%."
+      }
+    },
+    {
+      "id": "3a524e42cd76",
+      "value": "$2,800",
+      "context": "Starting point $4,000 $1,200 30% $2,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 − 1200 = 2800; post shows $2,800."
+      }
+    },
+    {
+      "id": "039a668f8c24",
+      "value": "$6,000",
+      "context": "Limit increased $6,000 $1,200 20% $4,800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "3d919df40ea0",
+      "value": "$1,200",
+      "context": "Limit increased $6,000 $1,200 20% $4,800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "cc5721719fe0",
+      "value": "20%",
+      "context": "Limit increased $6,000 $1,200 20% $4,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 1200 / 6000 × 100 = 20.0; post shows 20%."
+      }
+    },
+    {
+      "id": "63711ace69d1",
+      "value": "$4,800",
+      "context": "Limit increased $6,000 $1,200 20% $4,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 6000 − 1200 = 4800; post shows $4,800."
+      }
+    },
+    {
+      "id": "0a12d4f02923",
+      "value": "$6,000",
+      "context": "Limit increased and spending grows $6,000 $2,400 40% $3,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "8e61b9c17655",
+      "value": "$2,400",
+      "context": "Limit increased and spending grows $6,000 $2,400 40% $3,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "a24852af27d8",
+      "value": "40%",
+      "context": "Limit increased and spending grows $6,000 $2,400 40% $3,600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 2400 / 6000 × 100 = 40.0; post shows 40%."
+      }
+    },
+    {
+      "id": "7d5b426bc0ed",
+      "value": "$3,600",
+      "context": "Limit increased and spending grows $6,000 $2,400 40% $3,600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 6000 − 2400 = 3600; post shows $3,600."
+      }
+    },
+    {
+      "id": "6ca93a08ea5c",
+      "value": "$2,000",
+      "context": "Limit decreased $2,000 $1,200 60% $800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "30796435b411",
+      "value": "$1,200",
+      "context": "Limit decreased $2,000 $1,200 60% $800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "db7405582db6",
+      "value": "60%",
+      "context": "Limit decreased $2,000 $1,200 60% $800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 1200 / 2000 × 100 = 60.0; post shows 60%."
+      }
+    },
+    {
+      "id": "8dea81ede21e",
+      "value": "$800",
+      "context": "Limit decreased $2,000 $1,200 60% $800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 2000 − 1200 = 800; post shows $800."
+      }
+    },
+    {
+      "id": "d2dd9ae38a17",
+      "value": "$4,000",
+      "context": "Limit unchanged, balance paid down $4,000 $600 15% $3,400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "306acc83e4b6",
+      "value": "$600",
+      "context": "Limit unchanged, balance paid down $4,000 $600 15% $3,400",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "749b92fae1dc",
+      "value": "15%",
+      "context": "Limit unchanged, balance paid down $4,000 $600 15% $3,400",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 600 / 4000 × 100 = 15.00; post shows 15%."
+      }
+    },
+    {
+      "id": "5d59ce0d6239",
+      "value": "$3,400",
+      "context": "Limit unchanged, balance paid down $4,000 $600 15% $3,400",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Independent calculation: 4000 − 600 = 3400; post shows $3,400."
+      }
+    },
+    {
+      "id": "2a3bbadff683",
+      "value": "$90",
+      "context": "FCAC gives the example of a merchant placing a temporary hold that takes the account over the limit: a customer has $90 of available credit, a gas station places a $100 temporary hold, and the final purchase is $20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+      "sourceName": "Financial Consumer Agency of Canada: How credit cards work",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Suppose you have $90 left until you reach your credit limit. You buy gas with your credit card. The gas retailer places a $100 temporary hold on your card until you finish filling up. It costs you $20 to fill up."
+      }
+    },
+    {
+      "id": "1b10b9bf2388",
+      "value": "$100",
+      "context": "FCAC gives the example of a merchant placing a temporary hold that takes the account over the limit: a customer has $90 of available credit, a gas station places a $100 temporary hold, and the final purchase is $20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+      "sourceName": "Financial Consumer Agency of Canada: How credit cards work",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Suppose you have $90 left until you reach your credit limit. You buy gas with your credit card. The gas retailer places a $100 temporary hold on your card until you finish filling up. It costs you $20 to fill up."
+      }
+    },
+    {
+      "id": "7833348c8432",
+      "value": "$20",
+      "context": "FCAC gives the example of a merchant placing a temporary hold that takes the account over the limit: a customer has $90 of available credit, a gas station places a $100 temporary hold, and the final purchase is $20.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html",
+      "sourceName": "Financial Consumer Agency of Canada: How credit cards work",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: Suppose you have $90 left until you reach your credit limit. You buy gas with your credit card. The gas retailer places a $100 temporary hold on your card until you finish filling up. It costs you $20 to fill up."
+      }
+    },
+    {
+      "id": "f5001f3e800c",
+      "value": "$100",
+      "context": "Banks must send an electronic alert when the available credit on your credit card falls below $100 or an amount you've set.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-credit-cards/right-to-information.html",
+      "sourceName": "Financial Consumer Agency of Canada: Getting a credit card: know your rights",
+      "asOf": "2027-01-01",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-01",
+        "verifier": "fresh checker 2027-01-01 (not the drafter)",
+        "note": "Live primary source read 2027-01-01 states: when the credit available on your credit card or personal line of credit falls below $100 or an amount you’ve set"
+      }
+    }
+  ]
+}
