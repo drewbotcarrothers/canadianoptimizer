@@ -1,4 +1,4 @@
-name: Deploy Next.js to Hostinger via FTP
+name: Deploy Next.js to Hostinger via FTPS
 
 on:
   push:
@@ -34,7 +34,7 @@ jobs:
           test -f out/rss.xml
           test -f out/feed.xml
 
-      - name: Deploy to Hostinger via FTP
+      - name: Deploy to Hostinger via FTPS
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -43,6 +43,12 @@ jobs:
           local-dir: ./out/
           server-dir: /
           port: 21
+          # Hostinger requires explicit FTP over TLS (FTPS) from 6 January 2027.
+          # protocol ftps is AUTH TLS on port 21. ftps-legacy is implicit TLS (port 990).
+          protocol: ftps
+          # Hostinger's FTP certificate is issued for *.hstgr.io, so strict hostname
+          # checks fail when FTP_SERVER is the site hostname or IP. Keep loose.
+          security: loose
           dangerous-clean-slate: false
           # Default library excludes are **/.git*, **/.git*/**, and **/node_modules/**.
           # .htaccess does not match those patterns (verified with multimatch, dot: true).
