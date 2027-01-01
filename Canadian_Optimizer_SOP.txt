@@ -399,12 +399,12 @@ Hosting Provider: Hostinger.com
 Deployment Method: GitHub Actions → FTP to Hostinger
 
 Branch Strategy
-	•	main — Production branch. Merges to main trigger automatic deployment to Hostinger via FTP.
+	•	main — Production branch. Merges to main trigger automatic deployment to Hostinger via explicit FTPS (FTP over TLS).
 	•	develop — Development branch for staging and testing changes before merging to main.
 	•	feature/* — Feature branches for individual changes (e.g., feature/ebook-checkout, feature/new-category-page).
 
 GitHub Actions Deployment Workflow
-A GitHub Actions workflow is configured at .github/workflows/deploy.yml that automatically builds and deploys the Next.js site to Hostinger via FTP whenever code is pushed to the main branch.
+A GitHub Actions workflow is configured at .github/workflows/deploy.yml that automatically builds and deploys the Next.js site to Hostinger via explicit FTPS whenever code is pushed to the main branch. From 6 January 2027 Hostinger accepts only encrypted FTP.
 
 Workflow Steps
 	•	Trigger: Push to main branch
@@ -412,7 +412,7 @@ Workflow Steps
 	•	Set up Node.js environment
 	•	Install dependencies (npm ci)
 	•	Build the Next.js project (npm run build / next export for static)
-	•	Deploy built output to Hostinger via FTP using lftp or ftp-deploy action
+	•	Deploy built output to Hostinger via explicit FTPS (protocol: ftps, port 21) using the ftp-deploy action
 
 Required GitHub Secrets
 The following secrets must be configured in the GitHub repository settings under Settings → Secrets and variables → Actions:
@@ -427,7 +427,7 @@ FTP_PASSWORD
 FTP password for the Hostinger hosting account
 
 Workflow File Reference
-The deploy.yml workflow file should be placed at .github/workflows/deploy.yml in the repository. It uses the SamKirkland/FTP-Deploy-Action or equivalent to sync the built output directory to the Hostinger public_html directory via FTP/FTPS.
+The deploy.yml workflow file should be placed at .github/workflows/deploy.yml in the repository. It uses the SamKirkland/FTP-Deploy-Action or equivalent to sync the built output directory to the Hostinger public_html directory via explicit FTPS. Keep the existing FTP_SERVER, FTP_USERNAME, and FTP_PASSWORD secrets. Leave security at loose because Hostinger’s FTP certificate is issued for *.hstgr.io.
 
 Deployment Checklist
 	•	GitHub repository created and accessible
