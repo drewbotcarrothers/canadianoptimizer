@@ -1,0 +1,470 @@
+{
+  "slug": "pre-authorized-debits-canada",
+  "publishDate": "2027-01-02",
+  "figures": [
+    {
+      "id": "822901448a80",
+      "value": "90",
+      "context": "You usually have 90 calendar days from the withdrawal to ask your financial institution for a refund of an unauthorized or incorrect debit.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html",
+      "sourceName": "FCAC: Pre-authorized debits (PAD)",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "6c8859eec71a",
+      "value": "10",
+      "context": "If the amount can change, the biller must give written notice of the amount at least 10 days before the withdrawal, unless you waive or shorten that notice period ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html",
+      "sourceName": "FCAC: Pre-authorized debits (PAD)",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "6ac121b67ca9",
+      "value": "$1,600",
+      "context": "Suppose your account starts with $1,600 after payday.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "4a30b935920f",
+      "value": "$1,200",
+      "context": "Rent, fixed PAD on the first day of the month $1,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "836fa049255d",
+      "value": "$400",
+      "context": "Remaining balance $400",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $400 = $1,600 − $1,200"
+      }
+    },
+    {
+      "id": "66e2831b813f",
+      "value": "$145",
+      "context": "Electricity, variable PAD $145",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "7f71bdf4b409",
+      "value": "$255",
+      "context": "Remaining balance $255",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $255 = $400 − $145"
+      }
+    },
+    {
+      "id": "d3deecedb02e",
+      "value": "$180",
+      "context": "Car insurance, fixed PAD $180",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "d6620256c520",
+      "value": "$75",
+      "context": "Remaining balance $75",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $75 = $255 − $180"
+      }
+    },
+    {
+      "id": "92dd8bc6e13d",
+      "value": "$210",
+      "context": "Now suppose the electricity bill is $210 instead of $145.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "1f173c50b688",
+      "value": "$145",
+      "context": "Now suppose the electricity bill is $210 instead of $145.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "e8d772a767f5",
+      "value": "$10",
+      "context": "The remaining balance becomes $10.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $10 = $1,600 − $1,200 − $210 − $180"
+      }
+    },
+    {
+      "id": "fc7cbd647b6b",
+      "value": "$40",
+      "context": "If you also make a $40 debit purchase before that last withdrawal, the account would be short by $30.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "f77110a025ab",
+      "value": "$30",
+      "context": "If you also make a $40 debit purchase before that last withdrawal, the account would be short by $30.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $30 = $210 + $40 + $1,200 + $180 − $1,600"
+      }
+    },
+    {
+      "id": "467bcc06fc55",
+      "value": "$100,",
+      "context": "The default is $100, and you can ask to change it ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-electronic-alerts.html",
+      "sourceName": "FCAC: Electronic alerts: know your rights",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "e4c23281f677",
+      "value": "$10,",
+      "context": "For personal deposit accounts at federally regulated banks and credit unions, FCAC says NSF fees can't exceed $10, can't be charged more than once per account in a period of two business days, and can't be charged when the overdraft is less than $10 ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html",
+      "sourceName": "FCAC: Chequing accounts",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "8e0baa49e517",
+      "value": "$10",
+      "context": "For personal deposit accounts at federally regulated banks and credit unions, FCAC says NSF fees can't exceed $10, can't be charged more than once per account in a period of two business days, and can't be charged when the overdraft is less than $10 ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html",
+      "sourceName": "FCAC: Chequing accounts",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "efa2a75b627e",
+      "value": "90",
+      "context": "FCAC says you usually have 90 calendar days from the withdrawal to report an unauthorized PAD, and the institution doesn't need to reimburse you after that period ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html",
+      "sourceName": "FCAC: Pre-authorized debits (PAD)",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "9959fe696a25",
+      "value": "$320",
+      "context": "Suppose a biller withdraws $320 on March 3, 2027, even though the notice you received said $230.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "3d139720230a",
+      "value": "March 3, 2027",
+      "context": "Suppose a biller withdraws $320 on March 3, 2027, even though the notice you received said $230.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input or calculation period."
+      }
+    },
+    {
+      "id": "d20ee0e905d3",
+      "value": "$230",
+      "context": "Suppose a biller withdraws $320 on March 3, 2027, even though the notice you received said $230.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "4ddc8433fda3",
+      "value": "February 21, 2027",
+      "context": "If the biller had to give ten days' written notice of a variable amount, that notice should have arrived by February 21, 2027 ( FCAC ).",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: March 3, 2027 minus 10 calendar days = February 21, 2027."
+      }
+    },
+    {
+      "id": "fdf62d1e0054",
+      "value": "March 3, 2027",
+      "context": "Ninety calendar days after March 3, 2027 is June 1, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Illustrative withdrawal date."
+      }
+    },
+    {
+      "id": "1385a4769a1e",
+      "value": "June 1, 2027",
+      "context": "Ninety calendar days after March 3, 2027 is June 1, 2027.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: March 3, 2027 plus 90 calendar days = June 1, 2027."
+      }
+    },
+    {
+      "id": "00077972bb18",
+      "value": "$320",
+      "context": "Withdrawn amount $320",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "eee0a5d9eb9f",
+      "value": "$230",
+      "context": "Amount stated in the notice $230",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "fe3a518f3110",
+      "value": "$90",
+      "context": "Amount to dispute $90",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $90 = $320 − $230"
+      }
+    },
+    {
+      "id": "f61c16fd6fe4",
+      "value": "10",
+      "context": "It must normally give written notice at least 10 days beforehand unless you waived or shortened the notice period ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html",
+      "sourceName": "FCAC: Pre-authorized debits (PAD)",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "37f4a1369df0",
+      "value": "90",
+      "context": "You usually have 90 calendar days from the date the funds were withdrawn ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html",
+      "sourceName": "FCAC: Pre-authorized debits (PAD)",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    }
+  ]
+}

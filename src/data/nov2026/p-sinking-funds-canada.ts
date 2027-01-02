@@ -196,6 +196,13 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/rent-to-own-canada/">Rent-to-Own in Canada: Total Costs, Returns and Alternatives</a></li>
+        <li><a href="/blog/payday-loans-canada/">Payday Loans in Canada: Maximum Fees, Risks and Alternatives</a></li>
+        <li><a href="/blog/debt-snowball-vs-avalanche-canada/">Debt Snowball vs Avalanche in Canada: Which Pays Off Faster?</a></li>
+    </ul>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
 </div>`;

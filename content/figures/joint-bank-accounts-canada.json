@@ -1,0 +1,598 @@
+{
+  "slug": "joint-bank-accounts-canada",
+  "publishDate": "2027-01-02",
+  "figures": [
+    {
+      "id": "af090c4cb04a",
+      "value": "$100,000",
+      "context": "Each distinct group of co-owners at a CDIC member institution has separate deposit insurance of up to $100,000 ( CDIC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-more-than-one-name-joint-deposits/",
+      "sourceName": "CDIC: Deposits held in more than one name (Joint deposits)",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "77d8d751f4e4",
+      "value": "$6,000",
+      "context": "Suppose one partner takes home $6,000 a month and the other takes home $4,000, for a combined $10,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "c1cf9e1d53c4",
+      "value": "$4,000,",
+      "context": "Suppose one partner takes home $6,000 a month and the other takes home $4,000, for a combined $10,000.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "3ea3b4edd032",
+      "value": "$10,000",
+      "context": "Suppose one partner takes home $6,000 a month and the other takes home $4,000, for a combined $10,000.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $10,000 = $6,000 + $4,000"
+      }
+    },
+    {
+      "id": "5d6c8775f475",
+      "value": "$3,000",
+      "context": "Their shared household costs are $3,000 a month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "483ea12d2b81",
+      "value": "$1,500",
+      "context": "Equal split, each partner $1,500",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,500 = $3,000 / 2"
+      }
+    },
+    {
+      "id": "4e4b9b613584",
+      "value": "60%",
+      "context": "First partner's share of income 60%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 60% = $6,000 / $10,000"
+      }
+    },
+    {
+      "id": "25a14cb38361",
+      "value": "40%",
+      "context": "Second partner's share of income 40%",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 40% = $4,000 / $10,000"
+      }
+    },
+    {
+      "id": "8d0269a9ab0e",
+      "value": "$1,800",
+      "context": "First partner's proportional contribution $1,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,800 = $3,000 × 60%"
+      }
+    },
+    {
+      "id": "a34266ab9043",
+      "value": "$1,200",
+      "context": "Second partner's proportional contribution $1,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,200 = $3,000 × 40%"
+      }
+    },
+    {
+      "id": "0c951f96255d",
+      "value": "$1,500",
+      "context": "Equal split $1,500 $1,500 $4,500 $2,500",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "3b8b94027173",
+      "value": "$4,500",
+      "context": "Equal split $1,500 $1,500 $4,500 $2,500",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $4,500 = $6,000 − $1,500"
+      }
+    },
+    {
+      "id": "4d446cb56fef",
+      "value": "$2,500",
+      "context": "Equal split $1,500 $1,500 $4,500 $2,500",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $2,500 = $4,000 − $1,500"
+      }
+    },
+    {
+      "id": "7e62581fdc67",
+      "value": "$1,800",
+      "context": "Proportional to income $1,800 $1,200 $4,200 $2,800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "2ff47e771aea",
+      "value": "$1,200",
+      "context": "Proportional to income $1,800 $1,200 $4,200 $2,800",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "c52fba9b697e",
+      "value": "$4,200",
+      "context": "Proportional to income $1,800 $1,200 $4,200 $2,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $4,200 = $6,000 − $1,800"
+      }
+    },
+    {
+      "id": "b8356c813106",
+      "value": "$2,800",
+      "context": "Proportional to income $1,800 $1,200 $4,200 $2,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $2,800 = $4,000 − $1,200"
+      }
+    },
+    {
+      "id": "3c2522066f26",
+      "value": "$500",
+      "context": "Proportional plus $500 joint savings $2,100 $1,400 $3,900 $2,600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "72ac19719138",
+      "value": "$2,100",
+      "context": "Proportional plus $500 joint savings $2,100 $1,400 $3,900 $2,600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $2,100 = $3,500 × 60%"
+      }
+    },
+    {
+      "id": "277ff3b1b8ee",
+      "value": "$1,400",
+      "context": "Proportional plus $500 joint savings $2,100 $1,400 $3,900 $2,600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,400 = $3,500 × 40%"
+      }
+    },
+    {
+      "id": "0db620ae3b89",
+      "value": "$3,900",
+      "context": "Proportional plus $500 joint savings $2,100 $1,400 $3,900 $2,600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $3,900 = $6,000 − $2,100"
+      }
+    },
+    {
+      "id": "b66057d30916",
+      "value": "$2,600",
+      "context": "Proportional plus $500 joint savings $2,100 $1,400 $3,900 $2,600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $2,600 = $4,000 − $1,400"
+      }
+    },
+    {
+      "id": "f52c602353a7",
+      "value": "$800",
+      "context": "For example, suppose a joint account contains $800 and both partners independently pay bills of $500 and $450 on the same morning.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "001b12cc47bf",
+      "value": "$500",
+      "context": "For example, suppose a joint account contains $800 and both partners independently pay bills of $500 and $450 on the same morning.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "2a262141823f",
+      "value": "$450",
+      "context": "For example, suppose a joint account contains $800 and both partners independently pay bills of $500 and $450 on the same morning.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "c5cc0c414157",
+      "value": "$950,",
+      "context": "Together those payments are $950, leaving the account short by $150.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $950 = $500 + $450"
+      }
+    },
+    {
+      "id": "6442d2bf0750",
+      "value": "$150",
+      "context": "Together those payments are $950, leaving the account short by $150.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $150 = $950 − $800"
+      }
+    },
+    {
+      "id": "6c7e4687bf24",
+      "value": "$100,000",
+      "context": "CDIC covers eligible deposits up to $100,000 for each set of co-owners at a member institution, combining all joint accounts held by exactly the same people ( CDIC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-more-than-one-name-joint-deposits/",
+      "sourceName": "CDIC: Deposits held in more than one name (Joint deposits)",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "e824ca3f68ec",
+      "value": "$70,000",
+      "context": "Partner A and partner B: $70,000 savings and $50,000 chequing $120,000 $100,000 $20,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "a0bfcf6685bb",
+      "value": "$50,000",
+      "context": "Partner A and partner B: $70,000 savings and $50,000 chequing $120,000 $100,000 $20,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "c8bc00957ae8",
+      "value": "$120,000",
+      "context": "Partner A and partner B: $70,000 savings and $50,000 chequing $120,000 $100,000 $20,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $120,000 = $70,000 + $50,000"
+      }
+    },
+    {
+      "id": "7bd3b4610e86",
+      "value": "$100,000",
+      "context": "Partner A and partner B: $70,000 savings and $50,000 chequing $120,000 $100,000 $20,000",
+      "kind": "sourced",
+      "sourceUrl": "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-more-than-one-name-joint-deposits/",
+      "sourceName": "CDIC: Deposits held in more than one name (Joint deposits)",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "1802f1289669",
+      "value": "$20,000",
+      "context": "Partner A and partner B: $70,000 savings and $50,000 chequing $120,000 $100,000 $20,000",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $20,000 = $120,000 − $100,000"
+      }
+    },
+    {
+      "id": "c223fb66d802",
+      "value": "$40,000",
+      "context": "Partner A and an adult child: $40,000 $40,000 $40,000 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "f99cbe9e2229",
+      "value": "$0",
+      "context": "Partner A and an adult child: $40,000 $40,000 $40,000 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "2728abc068ad",
+      "value": "$30,000",
+      "context": "Partner A alone: $30,000 $30,000 $30,000 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "695354140f8a",
+      "value": "$0",
+      "context": "Partner A alone: $30,000 $30,000 $30,000 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    }
+  ]
+}

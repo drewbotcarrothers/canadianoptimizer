@@ -900,19 +900,21 @@ export const HUB_CONTENT: Record<string, HubContent> = {
     intro: [
       "Everyday banking is where small fees add up quietly. This hub is for Canadians choosing a chequing account, comparing big banks with online banks and fintechs, or checking whether their deposits are protected.",
       "Start with the no-fee chequing guide, then the CDIC coverage guide, which explains how deposit insurance works and how to protect more than the per-category limit. Fees and features come from the bank's own pages with the date checked, and CDIC rules link to CDIC.",
+      "Further guides explain joint bank accounts, switching banks, pre-authorized debits, overdraft protection and prepaid cards.",
       "For savings rather than spending money, see the savings accounts and GICs hub.",
     ],
-    decisions: ["Which chequing account has no fees for me?", "Who qualifies for a no-cost bank account?", "How long can a bank hold a cheque?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?", "Where do I look for a forgotten bank balance?", "How do I complain about my bank?"],
-    startHere: ["low-cost-bank-account-canada", "cheque-hold-periods-canada", "best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "koho-review", "unclaimed-bank-balances-canada", "bank-complaint-process-canada"],
+    decisions: ["Which chequing account has no fees for me?", "Who qualifies for a no-cost bank account?", "How long can a bank hold a cheque?", "Is my money covered by CDIC?", "Online bank or big bank?", "How do I protect more than the coverage limit?", "Where do I look for a forgotten bank balance?", "How do I complain about my bank?", "How does a joint bank account work, and what are the risks?", "How do I switch banks without missing payments?", "How do I cancel a pre-authorized debit?", "Is overdraft protection worth the cost?", "Do prepaid cards expire?"],
+    startHere: ["low-cost-bank-account-canada", "cheque-hold-periods-canada", "best-no-fee-chequing-account-canada", "cdic-coverage-explained-canada", "koho-review", "unclaimed-bank-balances-canada", "bank-complaint-process-canada", "joint-bank-accounts-canada", "switching-banks-canada", "pre-authorized-debits-canada", "bank-overdraft-canada", "prepaid-cards-canada"],
   },
   "budgeting-saving/debt-payoff": {
     intro: [
       "Debt payoff is a math problem with a human side. This hub is for Canadians who want a plan: which debt to pay first, whether to invest instead, and what the options are when debt has become unmanageable.",
       "Start with debt payoff versus investing, which makes the comparison fair, then the consumer proposal versus bankruptcy guide if you need formal relief. Rules for insolvency link to the Office of the Superintendent of Bankruptcy, and examples use labelled illustration balances.",
+      "Additional guides compare debt snowball and avalanche repayment, explain payday loans and rent-to-own costs, and cover negotiating with creditors and using debt settlement companies.",
       "Balance transfer cards are compared in the Credit Cards hub; credit scores are covered there too.",
     ],
-    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "How does a personal line of credit charge interest?", "Loan or lease: which car total is lower once tax and the buyout are in?", "Does my Canada Student Loan still charge interest?", "Would consolidation help?", "Is a debt management plan a consumer proposal?", "What can a collection agency do?", "Consumer proposal or bankruptcy?"],
-    startHere: ["personal-line-of-credit-canada", "car-loan-vs-lease-canada", "debt-management-plan-canada", "debt-collection-rules-canada", "debt-payoff-vs-investing-canada", "canada-student-loan-repayment", "consumer-proposal-vs-bankruptcy-canada"],
+    decisions: ["Should I pay off debt or invest?", "Which debt should I pay first?", "How does a personal line of credit charge interest?", "Loan or lease: which car total is lower once tax and the buyout are in?", "Does my Canada Student Loan still charge interest?", "Would consolidation help?", "Is a debt management plan a consumer proposal?", "What can a collection agency do?", "Consumer proposal or bankruptcy?", "Should I use the debt snowball or avalanche method?", "How much can a payday loan cost?", "Are debt settlement companies worth using?", "How much does rent-to-own cost in total?", "How do I negotiate with creditors if I can't pay?"],
+    startHere: ["personal-line-of-credit-canada", "car-loan-vs-lease-canada", "debt-management-plan-canada", "debt-collection-rules-canada", "debt-payoff-vs-investing-canada", "canada-student-loan-repayment", "consumer-proposal-vs-bankruptcy-canada", "debt-snowball-vs-avalanche-canada", "payday-loans-canada", "debt-settlement-companies-canada", "rent-to-own-canada", "negotiating-with-creditors-canada"],
   },
   "budgeting-saving/budgeting-systems": {
     intro: [
