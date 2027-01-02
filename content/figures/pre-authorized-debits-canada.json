@@ -3,9 +3,9 @@
   "publishDate": "2027-01-02",
   "figures": [
     {
-      "id": "822901448a80",
+      "id": "51613ff80f89",
       "value": "90",
-      "context": "You usually have 90 calendar days from the withdrawal to ask your financial institution for a refund of an unauthorized or incorrect debit.",
+      "context": "You usually have 90 calendar days from the withdrawal to ask your financial institution for a refund of an unauthorized or incorrect debit ( FCAC ).",
       "kind": "sourced",
       "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html",
       "sourceName": "FCAC: Pre-authorized debits (PAD)",
@@ -14,8 +14,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: You usually have 90 calendar days from the date the funds come out of your account to report the problem."
       }
     },
     {
@@ -30,8 +30,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: They must do this at least 10 days before the withdrawal unless you waive or shorten the notice period."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -78,8 +78,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $400 = $1,600 − $1,200"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 1600 − 1200 = 400; post shows $400."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -110,8 +110,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $255 = $400 − $145"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 1600 − 1200 − 145 = 255; post shows $255."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -142,8 +142,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $75 = $255 − $180"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 1600 − 1200 − 145 − 180 = 75; post shows $75."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -172,10 +172,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -190,8 +190,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $10 = $1,600 − $1,200 − $210 − $180"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 1600 − 1200 − 210 − 180 = 10; post shows $10."
       }
     },
     {
@@ -204,10 +204,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -222,8 +222,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $30 = $210 + $40 + $1,200 + $180 − $1,600"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 1200 + 210 + 180 + 40 − 1600 = 30; post shows $30."
       }
     },
     {
@@ -238,8 +238,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: Your bank automatically sets this amount to $100."
       }
     },
     {
@@ -254,8 +254,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
       }
     },
     {
@@ -270,8 +270,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
       }
     },
     {
@@ -286,8 +286,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: You usually have 90 calendar days from the date the funds come out of your account to report the problem."
       }
     },
     {
@@ -300,10 +300,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input or calculation period."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -332,10 +332,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -350,8 +350,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: March 3, 2027 minus 10 calendar days = February 21, 2027."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: March 3, 2027 − 10 days = February 21, 2027; post shows February 21, 2027."
       }
     },
     {
@@ -364,10 +364,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Illustrative withdrawal date."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -382,8 +382,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: March 3, 2027 plus 90 calendar days = June 1, 2027."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: March 3, 2027 + 90 days = June 1, 2027; post shows June 1, 2027."
       }
     },
     {
@@ -396,10 +396,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -430,8 +430,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $90 = $320 − $230"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 320 − 230 = 90; post shows $90."
       }
     },
     {
@@ -446,8 +446,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: They must do this at least 10 days before the withdrawal unless you waive or shorten the notice period."
       }
     },
     {
@@ -462,8 +462,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: You usually have 90 calendar days from the date the funds come out of your account to report the problem."
       }
     }
   ]

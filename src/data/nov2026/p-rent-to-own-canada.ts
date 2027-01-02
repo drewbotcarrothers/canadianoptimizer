@@ -51,7 +51,7 @@ A weekly payment can make a new refrigerator or sofa appear affordable when a si
 
 <p>Calculate the total cost by multiplying the regular payment by the total number of payments, then adding any purchase option or other fees that aren't included (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html">FCAC</a>). Compare that result with the retail price of a similar product, including delivery.</p>
 
-<p>FCAC illustrates this with a sofa that costs $800 at a retail store. A rent-to-own company offers it for $1,350 under a same-as-cash option, or for $22 per week over 104 weeks, totalling $2,288 before taxes (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html">FCAC</a>).</p>
+<p>FCAC illustrates this with a sofa that costs $800 at a retail store (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html">FCAC</a>). A rent-to-own company offers it for $1,350 under a same-as-cash option, or for $22 per week over 104 weeks, totalling $2,288 before taxes (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html">FCAC</a>).</p>
 
 <table>
 <caption>FCAC's illustrated sofa comparison, with additional differences calculated</caption>
@@ -65,13 +65,13 @@ A weekly payment can make a new refrigerator or sofa appear affordable when a si
 
 <p>Sources: prices from <a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html">FCAC</a>; differences and ratios calculated from those prices.</p>
 
-<p>Weekly pricing can hide the size of the difference. If your budget is monthly, convert the weekly amount into a monthly equivalent before agreeing. A payment of $30 every week is $1,560 over a year, or $130 per month on average. Some months contain five weekly payment dates, so check your cash flow for those months.</p>
+<p>Weekly pricing can hide the size of the difference. If your budget is monthly, convert the weekly amount into a monthly equivalent before agreeing. For example, an illustrated payment of $30 every week is $1,560 over a year, or $130 per month on average. Some months contain five weekly payment dates, so check your cash flow for those months.</p>
 
 <h2 id="what-is-a-same-as-cash-option">What is a same-as-cash option?</h2>
 
 <p>A same-as-cash option lets you avoid additional fees if you pay the full amount within a set period, normally within 90 or 120 days (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html">FCAC</a>). The same-as-cash price itself usually includes a markup over what you'd pay at a regular store.</p>
 
-<p>Before relying on this option, write down the deadline and divide the required amount by the number of paycheques before it. Suppose a same-as-cash price is $1,200 and you have 6 paycheques before the deadline. You would need to set aside $200 from each paycheque, taking into account any regular payments already made under the contract. Ask the company exactly how those regular payments count toward the early purchase price.</p>
+<p>Before relying on this option, write down the deadline and divide the required amount by the number of paycheques before it. For example, suppose an illustrated same-as-cash price is $1,200 and you have 6 paycheques before the deadline. You would need to set aside $200 from each paycheque, taking into account any regular payments already made under the contract. Ask the company exactly how those regular payments count toward the early purchase price.</p>
 
 <p>Also ask what happens if you miss the deadline by a small amount. Get the answer in writing, especially if the salesperson's description differs from the contract.</p>
 

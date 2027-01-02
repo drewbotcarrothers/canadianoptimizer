@@ -45,7 +45,7 @@ An urgent car repair or a bill due before payday can make a quick loan seem like
 
 <h2 id="how-much-does-a-payday-loan-cost-in-canada">How much does a payday loan cost in Canada?</h2>
 
-<p>In Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island and Saskatchewan, the maximum cost is $14 per $100 borrowed. In those regulated provinces, a lender may also charge a one-time $20 fee for a dishonoured cheque (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html">FCAC</a>).</p>
+<p>In Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edward Island and Saskatchewan, the maximum cost is $14 per $100 borrowed (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html">FCAC</a>). In those regulated provinces, a lender may also charge a one-time $20 fee for a dishonoured cheque (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html">FCAC</a>).</p>
 
 <p>Elsewhere, FCAC says the maximum cost of borrowing equals the criminal interest rate of 35%, which works out to approximately $1.35 per $100 for a two-week loan (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html">FCAC</a>). Provincial rules can be more detailed than this summary, so confirm the rules where you live through your consumer affairs office.</p>
 
@@ -101,7 +101,7 @@ An urgent car repair or a bill due before payday can make a quick loan seem like
 
 <p>Cheaper alternatives include asking for more time to pay the bill, requesting a pay advance, borrowing from family or using existing credit from a financial institution. FCAC also mentions cashing in vacation days as a possible way to handle a financial emergency (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html">FCAC</a>).</p>
 
-<p>FCAC compares a $300 loan over 14 days under specific illustrative assumptions. Its figures are $5.92 for a line of credit, $7.42 for overdraft protection, $7.65 for a credit card cash advance and $42.00 for a payday loan (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html">FCAC</a>). Your actual costs depend on your agreements, and some of these options require that you already have the credit available.</p>
+<p>FCAC compares a $300 loan over 14 days under specific illustrative assumptions (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html">FCAC</a>). Its figures are $5.92 for a line of credit, $7.42 for overdraft protection, $7.65 for a credit card cash advance and $42.00 for a payday loan (<a href="https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html">FCAC</a>). Your actual costs depend on your agreements, and some of these options require that you already have the credit available.</p>
 
 <table>
 <caption>Questions to ask about each alternative</caption>

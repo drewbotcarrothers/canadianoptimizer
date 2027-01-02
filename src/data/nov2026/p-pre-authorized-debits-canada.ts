@@ -9,7 +9,7 @@ const content = `<div class="container">
 Automatic withdrawals make it easier to pay regular bills on time, but they also give another organization permission to take money from your account. This guide is part of our <a href="/category/budgeting-saving/banking/">banking and accounts hub</a>.
 </div>
 
-<p>In Canada in 2027, a pre-authorized debit allows a biller to withdraw money from your bank account, and you cancel it by notifying that biller in writing (<a href="https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html">FCAC</a>). You usually have 90 calendar days from the withdrawal to ask your financial institution for a refund of an unauthorized or incorrect debit.</p>
+<p>In Canada in 2027, a pre-authorized debit allows a biller to withdraw money from your bank account, and you cancel it by notifying that biller in writing (<a href="https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html">FCAC</a>). You usually have 90 calendar days from the withdrawal to ask your financial institution for a refund of an unauthorized or incorrect debit (<a href="https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html">FCAC</a>).</p>
 
 <div class="callout">
 <strong>Key takeaways:</strong>

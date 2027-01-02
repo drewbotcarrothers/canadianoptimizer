@@ -14,8 +14,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Publication and source review date of this post."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Actual source-review date, not an illustrative financial amount. Confirmed against today's live source fetch timestamps."
       }
     },
     {
@@ -46,8 +46,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: Monthly fees are usually about $5. The maximum fee is generally $5."
       }
     },
     {
@@ -62,8 +62,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: The annual interest rate for overdraft protection is typically around 21% or 22%."
       }
     },
     {
@@ -78,8 +78,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: The annual interest rate for overdraft protection is typically around 21% or 22%."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -126,8 +126,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $60 = $5 × 12"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 12 = 60; post shows $60."
       }
     },
     {
@@ -142,8 +142,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $15 = $5 × 3"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 3 = 15; post shows $15."
       }
     },
     {
@@ -156,10 +156,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -174,8 +174,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $45 = $5 × 3 × 3"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 3 × 3 = 45; post shows $45."
       }
     },
     {
@@ -188,10 +188,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -204,10 +204,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -222,8 +222,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $120 = $5 × 2 × 12"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 2 × 12 = 120; post shows $120."
       }
     },
     {
@@ -236,10 +236,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -254,8 +254,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $240 = $5 × 4 × 12"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 4 × 12 = 240; post shows $240."
       }
     },
     {
@@ -268,10 +268,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -284,10 +284,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -300,10 +300,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -332,10 +332,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -348,10 +348,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Days in a non-leap year, used as an assumption in the illustrative simple-interest calculation."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -366,8 +366,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $1.73 = $300 × 21% × 10 / 365"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: round(300 × 21% × 10 / 365) = 1.73; post shows $1.73."
       }
     },
     {
@@ -380,10 +380,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -398,8 +398,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $6.73 = $1.73 + $5"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: round(300 × 21% × 10 / 365) + 5 = 6.73; post shows $6.73."
       }
     },
     {
@@ -412,10 +412,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -430,8 +430,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $63 = $300 × 21%"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 300 × 21% = 63.0; post shows $63,."
       }
     },
     {
@@ -446,8 +446,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
       }
     },
     {
@@ -462,8 +462,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: 18 years old: Alberta, Saskatchewan, Manitoba, Ontario, Quebec and Prince Edward Island"
       }
     },
     {
@@ -478,8 +478,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: 19 years old: British Columbia, New Brunswick, Nova Scotia, Newfoundland and Labrador, Yukon, Northwest Territories and Nunavut"
       }
     },
     {
@@ -492,10 +492,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -508,10 +508,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -526,8 +526,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $1,280 = $1,400 − $120"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 1400 − 120 = 1280; post shows $1,280."
       }
     },
     {
@@ -542,8 +542,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: Your bank automatically sets this amount to $100."
       }
     },
     {
@@ -558,8 +558,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: Banks must deal with your complaint and provide you with a written final response within 56 days after they receive it."
       }
     },
     {
@@ -574,8 +574,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
       }
     }
   ]

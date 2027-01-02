@@ -14,8 +14,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: For example, suppose a $50 prepaid card has an activation fee of $4.95. The actual amount of money on the card is $45.05."
       }
     },
     {
@@ -30,8 +30,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: For example, suppose a $50 prepaid card has an activation fee of $4.95. The actual amount of money on the card is $45.05."
       }
     },
     {
@@ -46,8 +46,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: For example, suppose a $50 prepaid card has an activation fee of $4.95. The actual amount of money on the card is $45.05."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -78,8 +78,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $2,400 = $400 × 6"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 400 × 6 = 2400; post shows $2,400."
       }
     },
     {
@@ -92,10 +92,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -108,10 +108,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -124,10 +124,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -142,8 +142,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $30 = $5 × 6"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 6 = 30; post shows $30."
       }
     },
     {
@@ -158,8 +158,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $120 = $5 × 4 × 6"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 4 × 6 = 120; post shows $120."
       }
     },
     {
@@ -174,8 +174,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $18 = $3 × 6"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3 × 6 = 18; post shows $18."
       }
     },
     {
@@ -190,8 +190,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $24 = $2 × 2 × 6"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 2 × 2 × 6 = 24; post shows $24."
       }
     },
     {
@@ -206,8 +206,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $48 = $30 + $18"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 6 + 3 × 6 = 48; post shows $48."
       }
     },
     {
@@ -222,8 +222,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $162 = $120 + $18 + $24"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 4 × 6 + 3 × 6 + 2 × 2 × 6 = 162; post shows $162."
       }
     },
     {
@@ -238,8 +238,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: 6.75% = $162 / $2,400"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 162 / 2400 × 100 = 6.7500; post shows 6.75%."
       }
     },
     {
@@ -254,8 +254,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: 2% = $48 / $2,400"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 48 / 2400 × 100 = 2.00; post shows 2%."
       }
     },
     {
@@ -270,8 +270,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: sending a notice to the most recent address provided at least 30 days before the change takes effect"
       }
     },
     {
@@ -286,8 +286,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: displaying a notice on their website for at least 60 days before the change takes effect"
       }
     },
     {
@@ -300,10 +300,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -316,10 +316,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -334,8 +334,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $150 = $250 − $100"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 250 − 100 = 150; post shows $150."
       }
     },
     {
@@ -348,10 +348,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     }
   ]

@@ -1,0 +1,246 @@
+{
+  "slug": "switching-banks-canada",
+  "publishDate": "2027-01-02",
+  "figures": [
+    {
+      "id": "dfc19480e97b",
+      "value": "30",
+      "context": "If a federally regulated bank increases charges or adds new ones, it must give customers who receive statements written notice at least 30 days before the change ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-banking/accounts-rights-responsibilities.html",
+      "sourceName": "FCAC: Opening a personal bank account: your rights",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "b911f37f576b",
+      "value": "$16",
+      "context": "Suppose your current account costs $16 a month and the new account costs $4 a month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "40a2fda86243",
+      "value": "$4",
+      "context": "Suppose your current account costs $16 a month and the new account costs $4 a month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "8559e1c58b8b",
+      "value": "$20",
+      "context": "You keep the old account open for 3 months, and the old bank charges $20 to close it.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "b5a0b02cfc31",
+      "value": "$12",
+      "context": "Monthly saving after closing the old account $12",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $12 = $16 − $4"
+      }
+    },
+    {
+      "id": "96f06f458167",
+      "value": "$192",
+      "context": "Full year at the old account only $192",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $192 = $16 × 12"
+      }
+    },
+    {
+      "id": "29533adcd49d",
+      "value": "$48",
+      "context": "Old account fees during the overlap $48",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $48 = $16 × 3"
+      }
+    },
+    {
+      "id": "db6048356135",
+      "value": "$48",
+      "context": "New account fees for the full year $48",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $48 = $4 × 12"
+      }
+    },
+    {
+      "id": "89d5a85e2a49",
+      "value": "$116",
+      "context": "Total first-year cost of switching $116",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $116 = $48 + $48 + $20"
+      }
+    },
+    {
+      "id": "e2cd22f23949",
+      "value": "$76",
+      "context": "First-year saving compared with staying $76",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $76 = $192 − $116"
+      }
+    },
+    {
+      "id": "eeb71c2ab265",
+      "value": "$68,",
+      "context": "If you could close the old account immediately, the first-year cost would be $68, consisting of the new account's fees and the closing fee.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $68 = $48 + $20"
+      }
+    },
+    {
+      "id": "b29aa9f87160",
+      "value": "$48",
+      "context": "The overlap therefore costs $48 in this illustration.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "7891243a4387",
+      "value": "14",
+      "context": "If you open a personal account by phone, you have 14 business days to close it free of charge ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-banking/accounts-rights-responsibilities.html",
+      "sourceName": "FCAC: Opening a personal bank account: your rights",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "6059731afb17",
+      "value": "30",
+      "context": "FCAC says the credit bureaus usually take 30 to 90 days to update information on a credit report ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/transferring-products-services.html",
+      "sourceName": "FCAC: Transferring your financial products and services to another financial institution",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "30a591876145",
+      "value": "90",
+      "context": "FCAC says the credit bureaus usually take 30 to 90 days to update information on a credit report ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/transferring-products-services.html",
+      "sourceName": "FCAC: Transferring your financial products and services to another financial institution",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    }
+  ]
+}

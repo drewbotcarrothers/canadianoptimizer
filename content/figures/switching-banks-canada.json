@@ -14,8 +14,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: The bank must do this at least 30 days before the change takes effect."
       }
     },
     {
@@ -28,10 +28,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -44,10 +44,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -60,10 +60,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -78,8 +78,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $12 = $16 − $4"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 16 − 4 = 12; post shows $12."
       }
     },
     {
@@ -94,8 +94,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $192 = $16 × 12"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 16 × 12 = 192; post shows $192."
       }
     },
     {
@@ -110,8 +110,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $48 = $16 × 3"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 16 × 3 = 48; post shows $48."
       }
     },
     {
@@ -126,8 +126,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $48 = $4 × 12"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 4 × 12 = 48; post shows $48."
       }
     },
     {
@@ -142,8 +142,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $116 = $48 + $48 + $20"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 16 × 3 + 4 × 12 + 20 = 116; post shows $116."
       }
     },
     {
@@ -158,8 +158,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $76 = $192 − $116"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 16 × 12 − (16 × 3 + 4 × 12 + 20) = 76; post shows $76."
       }
     },
     {
@@ -174,8 +174,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Illustrated calculation: $68 = $48 + $20"
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 4 × 12 + 20 = 68; post shows $68,."
       }
     },
     {
@@ -188,10 +188,10 @@
       "asOf": "",
       "derivedFrom": [],
       "verify": {
-        "status": "unverified",
-        "checkedOn": "",
-        "verifier": "",
-        "note": "Labelled illustrative input."
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
       }
     },
     {
@@ -206,8 +206,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: Opened an account by phone? You have 14 business days to close it, free of charge."
       }
     },
     {
@@ -222,8 +222,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: They usually take 30 to 90 days to update information on your credit report."
       }
     },
     {
@@ -238,8 +238,8 @@
       "verify": {
         "status": "match",
         "checkedOn": "2027-01-02",
-        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
-        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: They usually take 30 to 90 days to update information on your credit report."
       }
     }
   ]

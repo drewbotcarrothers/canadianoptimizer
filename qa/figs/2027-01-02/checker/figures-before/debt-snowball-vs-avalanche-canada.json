@@ -1,0 +1,806 @@
+{
+  "slug": "debt-snowball-vs-avalanche-canada",
+  "publishDate": "2027-01-02",
+  "figures": [
+    {
+      "id": "134e4d8e7e70",
+      "value": "$249.66",
+      "context": "In this guide's 2027 illustration, the avalanche saves $249.66 in interest across three debts.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,931.73 − $1,682.07 = $249.66, interest difference between snowball and avalanche simulations."
+      }
+    },
+    {
+      "id": "f80b8b161121",
+      "value": "$450",
+      "context": "Both use exactly the same debts and the same $450 monthly budget.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "c9ea0b11f573",
+      "value": "$1,000",
+      "context": "Store account $1,000 6% 0.5% $25",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "203056173742",
+      "value": "6%",
+      "context": "Store account $1,000 6% 0.5% $25",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "1d44408d5d98",
+      "value": "0.5%",
+      "context": "Store account $1,000 6% 0.5% $25",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 0.5% = 6% / 12"
+      }
+    },
+    {
+      "id": "e43092a67078",
+      "value": "$25",
+      "context": "Store account $1,000 6% 0.5% $25",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "906e1386c3d0",
+      "value": "$4,000",
+      "context": "Credit card $4,000 24% 2% $100",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "604f2177e987",
+      "value": "24%",
+      "context": "Credit card $4,000 24% 2% $100",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "058ff8729bac",
+      "value": "2%",
+      "context": "Credit card $4,000 24% 2% $100",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 2% = 24% / 12"
+      }
+    },
+    {
+      "id": "b5ab3055feeb",
+      "value": "$100",
+      "context": "Credit card $4,000 24% 2% $100",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "1ca6af2994cb",
+      "value": "$5,000",
+      "context": "Personal loan $5,000 12% 1% $125",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "ec6d1f528d32",
+      "value": "12%",
+      "context": "Personal loan $5,000 12% 1% $125",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "d5d7f13f9ac6",
+      "value": "1%",
+      "context": "Personal loan $5,000 12% 1% $125",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 1% = 12% / 12"
+      }
+    },
+    {
+      "id": "ceb33b3398ad",
+      "value": "$125",
+      "context": "Personal loan $5,000 12% 1% $125",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "85c93e2907de",
+      "value": "$10,000",
+      "context": "Total $10,000 $250",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $10,000 = $1,000 + $4,000 + $5,000"
+      }
+    },
+    {
+      "id": "9dfcbc9f0729",
+      "value": "$250",
+      "context": "Total $10,000 $250",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $250 = $25 + $100 + $125"
+      }
+    },
+    {
+      "id": "79f55a437b77",
+      "value": "12",
+      "context": "The simulation adds interest each month, calculated as the opening balance multiplied by the annual rate and divided by 12, rounded to the nearest cent.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Twelve months in a year, used as an assumption in the illustrative monthly simulation."
+      }
+    },
+    {
+      "id": "5347910ba31c",
+      "value": "$450",
+      "context": "It then applies the fixed minimums and sends the rest of the $450 to the target debt.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "651d2c2bc396",
+      "value": "$5",
+      "context": "The first month's interest is $5 on the store account, $80 on the credit card and $50 on the personal loan.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $5 = $1,000 × 6% / 12"
+      }
+    },
+    {
+      "id": "dc707623a7b1",
+      "value": "$80",
+      "context": "The first month's interest is $5 on the store account, $80 on the credit card and $50 on the personal loan.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $80 = $4,000 × 24% / 12"
+      }
+    },
+    {
+      "id": "d087c1cd57d2",
+      "value": "$50",
+      "context": "The first month's interest is $5 on the store account, $80 on the credit card and $50 on the personal loan.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $50 = $5,000 × 12% / 12"
+      }
+    },
+    {
+      "id": "7a5e6af96693",
+      "value": "$200",
+      "context": "After minimum payments, $200 remains for the target debt.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $200 = $450 − $250"
+      }
+    },
+    {
+      "id": "5305cc547104",
+      "value": "$225",
+      "context": "Snowball payment to store account $225",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $225 = $25 + $200"
+      }
+    },
+    {
+      "id": "f54ff5748d84",
+      "value": "$780",
+      "context": "Snowball store balance after month one $780",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $780 = $1,000 + $5 − $225"
+      }
+    },
+    {
+      "id": "b699839d02b3",
+      "value": "$3,980",
+      "context": "Snowball credit card balance after month one $3,980",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $3,980 = $4,000 + $80 − $100"
+      }
+    },
+    {
+      "id": "6d9aac685a50",
+      "value": "$300",
+      "context": "Avalanche payment to credit card $300",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $300 = $100 + $200"
+      }
+    },
+    {
+      "id": "a4155b279c4e",
+      "value": "$3,780",
+      "context": "Avalanche credit card balance after month one $3,780",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $3,780 = $4,000 + $80 − $300"
+      }
+    },
+    {
+      "id": "2ccd8bdf4009",
+      "value": "$980",
+      "context": "Avalanche store balance after month one $980",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $980 = $1,000 + $5 − $25"
+      }
+    },
+    {
+      "id": "5f54ed633ffc",
+      "value": "26",
+      "context": "Store account cleared Month 5 Month 26",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 26 = monthly simulation, avalanche"
+      }
+    },
+    {
+      "id": "54a04e3b2657",
+      "value": "19",
+      "context": "Credit card cleared Month 19 Month 16",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 19 = monthly simulation, snowball"
+      }
+    },
+    {
+      "id": "973e3e8e2814",
+      "value": "16",
+      "context": "Credit card cleared Month 19 Month 16",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 16 = monthly simulation, avalanche"
+      }
+    },
+    {
+      "id": "720d33b65327",
+      "value": "27",
+      "context": "Personal loan cleared Month 27 Month 25",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 27 = monthly simulation, snowball"
+      }
+    },
+    {
+      "id": "2248f52f162f",
+      "value": "25",
+      "context": "Personal loan cleared Month 27 Month 25",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 25 = monthly simulation, avalanche"
+      }
+    },
+    {
+      "id": "c7f4c3f9710f",
+      "value": "$13.94",
+      "context": "Interest on store account $13.94 $95.98",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $13.94 = monthly simulation, snowball"
+      }
+    },
+    {
+      "id": "26e091f4d928",
+      "value": "$95.98",
+      "context": "Interest on store account $13.94 $95.98",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $95.98 = monthly simulation, avalanche"
+      }
+    },
+    {
+      "id": "5d804cca7551",
+      "value": "$963.57",
+      "context": "Interest on credit card $963.57 $699.34",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $963.57 = monthly simulation, snowball"
+      }
+    },
+    {
+      "id": "8fc5af3e7ab1",
+      "value": "$699.34",
+      "context": "Interest on credit card $963.57 $699.34",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $699.34 = monthly simulation, avalanche"
+      }
+    },
+    {
+      "id": "04112d8c61ba",
+      "value": "$954.22",
+      "context": "Interest on personal loan $954.22 $886.75",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $954.22 = monthly simulation, snowball"
+      }
+    },
+    {
+      "id": "1419c004d9e2",
+      "value": "$886.75",
+      "context": "Interest on personal loan $954.22 $886.75",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $886.75 = monthly simulation, avalanche"
+      }
+    },
+    {
+      "id": "dc345acbdb4a",
+      "value": "$1,931.73",
+      "context": "Total interest $1,931.73 $1,682.07",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,931.73 = $13.94 + $963.57 + $954.22"
+      }
+    },
+    {
+      "id": "74344a39e40c",
+      "value": "$1,682.07",
+      "context": "Total interest $1,931.73 $1,682.07",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,682.07 = $95.98 + $699.34 + $886.75"
+      }
+    },
+    {
+      "id": "1e91518a8bfb",
+      "value": "$11,931.73",
+      "context": "Total paid, including original principal $11,931.73 $11,682.07",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $11,931.73 = $10,000 + $1,931.73"
+      }
+    },
+    {
+      "id": "e375d7d61bbd",
+      "value": "$11,682.07",
+      "context": "Total paid, including original principal $11,931.73 $11,682.07",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $11,682.07 = $10,000 + $1,682.07"
+      }
+    },
+    {
+      "id": "086f8dab36b6",
+      "value": "$249.66",
+      "context": "The difference in interest is $249.66.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,931.73 − $1,682.07 = $249.66, interest difference between snowball and avalanche simulations."
+      }
+    },
+    {
+      "id": "ea94d1d47b3c",
+      "value": "$450",
+      "context": "In the illustrated simulation, increasing the monthly budget from $450 to $550 shortens repayment to 21 months under either method.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "3221d7466cd4",
+      "value": "$550",
+      "context": "In the illustrated simulation, increasing the monthly budget from $450 to $550 shortens repayment to 21 months under either method.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "fe1fc397291b",
+      "value": "21",
+      "context": "In the illustrated simulation, increasing the monthly budget from $450 to $550 shortens repayment to 21 months under either method.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: 21 = monthly simulation with $550 monthly budget"
+      }
+    },
+    {
+      "id": "d99c9253f9fc",
+      "value": "$1,493.45",
+      "context": "Total interest falls to $1,493.45 for the snowball and $1,300.15 for the avalanche.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,493.45 = monthly simulation, snowball with $550 monthly budget"
+      }
+    },
+    {
+      "id": "f6891989efdc",
+      "value": "$1,300.15",
+      "context": "Total interest falls to $1,493.45 for the snowball and $1,300.15 for the avalanche.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,300.15 = monthly simulation, avalanche with $550 monthly budget"
+      }
+    },
+    {
+      "id": "4c81fd322bc2",
+      "value": "18",
+      "context": "FCAC says promotional balance transfer rates usually last 6 to 18 months, and missing a payment may cause you to lose the promotional rate ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html",
+      "sourceName": "FCAC: Debt consolidation",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    }
+  ]
+}
