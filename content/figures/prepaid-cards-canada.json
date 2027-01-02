@@ -1,0 +1,358 @@
+{
+  "slug": "prepaid-cards-canada",
+  "publishDate": "2027-01-02",
+  "figures": [
+    {
+      "id": "c5a73a1e17ed",
+      "value": "$50",
+      "context": "FCAC gives the example of a $50 card with a $4.95 activation fee, leaving $45.05 to spend ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/payment/prepaid-cards.html",
+      "sourceName": "FCAC: Prepaid cards",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: For example, suppose a $50 prepaid card has an activation fee of $4.95. The actual amount of money on the card is $45.05."
+      }
+    },
+    {
+      "id": "ce6853172a32",
+      "value": "$4.95",
+      "context": "FCAC gives the example of a $50 card with a $4.95 activation fee, leaving $45.05 to spend ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/payment/prepaid-cards.html",
+      "sourceName": "FCAC: Prepaid cards",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: For example, suppose a $50 prepaid card has an activation fee of $4.95. The actual amount of money on the card is $45.05."
+      }
+    },
+    {
+      "id": "30dde409ea6e",
+      "value": "$45.05",
+      "context": "FCAC gives the example of a $50 card with a $4.95 activation fee, leaving $45.05 to spend ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/payment/prepaid-cards.html",
+      "sourceName": "FCAC: Prepaid cards",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: For example, suppose a $50 prepaid card has an activation fee of $4.95. The actual amount of money on the card is $45.05."
+      }
+    },
+    {
+      "id": "95bf1b031b9e",
+      "value": "$400",
+      "context": "Suppose you load $400 a month for 6 months, for a total of $2,400.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "068b17357d95",
+      "value": "$2,400",
+      "context": "Suppose you load $400 a month for 6 months, for a total of $2,400.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 400 × 6 = 2400; post shows $2,400."
+      }
+    },
+    {
+      "id": "8409d2504c11",
+      "value": "$5",
+      "context": "The illustrated card charges $5 each time you reload, $3 a month to maintain the card and $2 for each ATM withdrawal.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "d50208bf3c4c",
+      "value": "$3",
+      "context": "The illustrated card charges $5 each time you reload, $3 a month to maintain the card and $2 for each ATM withdrawal.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "bee032c5060d",
+      "value": "$2",
+      "context": "The illustrated card charges $5 each time you reload, $3 a month to maintain the card and $2 for each ATM withdrawal.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "745dd59ae128",
+      "value": "$30",
+      "context": "Load once a month: six reloads $30",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 6 = 30; post shows $30."
+      }
+    },
+    {
+      "id": "a512c0ff5d0f",
+      "value": "$120",
+      "context": "Load four times a month: twenty-four reloads $120",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 4 × 6 = 120; post shows $120."
+      }
+    },
+    {
+      "id": "ecaabc2e8540",
+      "value": "$18",
+      "context": "Monthly maintenance for six months $18",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3 × 6 = 18; post shows $18."
+      }
+    },
+    {
+      "id": "d29c29f86088",
+      "value": "$24",
+      "context": "Two ATM withdrawals a month $24",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 2 × 2 × 6 = 24; post shows $24."
+      }
+    },
+    {
+      "id": "740df215a9ac",
+      "value": "$48",
+      "context": "Total fees with monthly loading and no ATM use $48",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 6 + 3 × 6 = 48; post shows $48."
+      }
+    },
+    {
+      "id": "868d61ea28ce",
+      "value": "$162",
+      "context": "Total fees with frequent loading and ATM use $162",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 5 × 4 × 6 + 3 × 6 + 2 × 2 × 6 = 162; post shows $162."
+      }
+    },
+    {
+      "id": "433533361946",
+      "value": "6.75%",
+      "context": "In the higher-cost pattern, fees equal 6.75% of the money loaded.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 162 / 2400 × 100 = 6.7500; post shows 6.75%."
+      }
+    },
+    {
+      "id": "6d98b720943a",
+      "value": "2%",
+      "context": "With monthly loading and no cash withdrawals, they equal 2%.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 48 / 2400 × 100 = 2.00; post shows 2%."
+      }
+    },
+    {
+      "id": "33694d1bb590",
+      "value": "30",
+      "context": "If a federally regulated issuer increases or adds charges, it must send notice at least 30 days before the change and display a notice on its website for at least 60 days before the change ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-prepaid-products.html",
+      "sourceName": "FCAC: Prepaid cards: know your rights",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: sending a notice to the most recent address provided at least 30 days before the change takes effect"
+      }
+    },
+    {
+      "id": "dad66ba1fa7e",
+      "value": "60",
+      "context": "If a federally regulated issuer increases or adds charges, it must send notice at least 30 days before the change and display a notice on its website for at least 60 days before the change ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-prepaid-products.html",
+      "sourceName": "FCAC: Prepaid cards: know your rights",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: displaying a notice on their website for at least 60 days before the change takes effect"
+      }
+    },
+    {
+      "id": "a7c5e244fa3d",
+      "value": "$250",
+      "context": "For example, suppose a card has $250 and a hotel places an illustrated hold of $100.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "e2fc1f65a7d2",
+      "value": "$100",
+      "context": "For example, suppose a card has $250 and a hotel places an illustrated hold of $100.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "c581f655c7e4",
+      "value": "$150",
+      "context": "Only $150 is available for other purchases while the hold remains.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 250 − 100 = 150; post shows $150."
+      }
+    },
+    {
+      "id": "e833369bb4d5",
+      "value": "$120",
+      "context": "Suppose an illustrated household sets aside $120 a month for entertainment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    }
+  ]
+}

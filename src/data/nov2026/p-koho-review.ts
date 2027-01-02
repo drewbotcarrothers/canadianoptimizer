@@ -206,6 +206,13 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/low-cost-bank-account-canada/">Low-cost and no-cost bank accounts: who qualifies</a> &middot; <a href="/blog/cheque-hold-periods-canada/">How long a bank can hold a cheque</a> &middot; <a href="/blog/bank-complaint-process-canada/">How to complain about a bank</a> &middot; <a href="/blog/unclaimed-bank-balances-canada/">Unclaimed bank balances: how to find and claim the money</a></p>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/prepaid-cards-canada/">Prepaid Cards in Canada: Fees, Expiry Rules and Protections</a></li>
+        <li><a href="/blog/switching-banks-canada/">How to Switch Banks in Canada and Close Your Old Account</a></li>
+        <li><a href="/blog/bank-overdraft-canada/">Bank Overdraft Protection in Canada: Costs, NSF Fees and Options</a></li>
+    </ul>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer, '2026-12-22')}
 
 </div>`;

@@ -179,6 +179,13 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/best-no-fee-chequing-account-canada/">Best no-fee chequing accounts in Canada</a> · <a href="/blog/cdic-coverage-explained-canada/">How CDIC coverage works</a> · <a href="/blog/cheque-hold-periods-canada/">How long a bank can hold a cheque</a> · <a href="/blog/money-automation-stack-canada/">The money automation stack</a></p>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/switching-banks-canada/">How to Switch Banks in Canada and Close Your Old Account</a></li>
+        <li><a href="/blog/bank-overdraft-canada/">Bank Overdraft Protection in Canada: Costs, NSF Fees and Options</a></li>
+        <li><a href="/blog/prepaid-cards-canada/">Prepaid Cards in Canada: Fees, Expiry Rules and Protections</a></li>
+    </ul>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
 </div>`;

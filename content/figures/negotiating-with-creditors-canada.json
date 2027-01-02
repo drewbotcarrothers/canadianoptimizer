@@ -1,0 +1,598 @@
+{
+  "slug": "negotiating-with-creditors-canada",
+  "publishDate": "2027-01-02",
+  "figures": [
+    {
+      "id": "53dde6b4fbee",
+      "value": "$4,200",
+      "context": "Suppose a household's monthly take-home income falls from $4,200 to $3,300.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "e6141368609c",
+      "value": "$3,300",
+      "context": "Suppose a household's monthly take-home income falls from $4,200 to $3,300.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "b1b007abfa0f",
+      "value": "$2,850,",
+      "context": "Essential living expenses are $2,850, and minimum debt payments total $650.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "b25d983b8e04",
+      "value": "$650",
+      "context": "Essential living expenses are $2,850, and minimum debt payments total $650.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "8b7add3b4474",
+      "value": "$1,350",
+      "context": "Income before the reduction, less essential expenses $1,350",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 4200 − 2850 = 1350; post shows $1,350."
+      }
+    },
+    {
+      "id": "55dd7b01ed64",
+      "value": "$450",
+      "context": "Income after the reduction, less essential expenses $450",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3300 − 2850 = 450; post shows $450."
+      }
+    },
+    {
+      "id": "ef298c2e24e0",
+      "value": "$650",
+      "context": "Minimum debt payments $650",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "feb92f999f29",
+      "value": "$200",
+      "context": "Monthly shortfall after the reduction $200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 650 − (3300 − 2850) = 200; post shows $200."
+      }
+    },
+    {
+      "id": "39bf580f4bd7",
+      "value": "$200",
+      "context": "The household needs either more income, lower essential expenses or a reduction of at least $200 in monthly debt payments.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "85eed9c60ef5",
+      "value": "$50",
+      "context": "Suppose it cuts $50 from a flexible expense, leaving a $150 gap.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "6a11147b8ca1",
+      "value": "$150",
+      "context": "Suppose it cuts $50 from a flexible expense, leaving a $150 gap.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 650 − (3300 − 2850) − 50 = 150; post shows $150."
+      }
+    },
+    {
+      "id": "f00711b5d988",
+      "value": "$25",
+      "context": "If it reserves another $25 for unexpected costs, it would ask creditors to reduce combined payments by $175, to $475.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "2b9e171633a5",
+      "value": "$175,",
+      "context": "If it reserves another $25 for unexpected costs, it would ask creditors to reduce combined payments by $175, to $475.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 200 − 50 + 25 = 175; post shows $175,."
+      }
+    },
+    {
+      "id": "42c39dd2fdc8",
+      "value": "$475",
+      "context": "If it reserves another $25 for unexpected costs, it would ask creditors to reduce combined payments by $175, to $475.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 650 − (200 − 50 + 25) = 475; post shows $475."
+      }
+    },
+    {
+      "id": "ffd0708ee333",
+      "value": "$3,000",
+      "context": "Example: Illustrated offers on a $3,000 balance",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "b12f24476329",
+      "value": "24%",
+      "context": "Offer A: twelve months at 24%, simple interest $720",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "61ce0bb2c291",
+      "value": "$720",
+      "context": "Offer A: twelve months at 24%, simple interest $720",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3000 × 24% × 1 = 720.00; post shows $720."
+      }
+    },
+    {
+      "id": "fb711ae49a7e",
+      "value": "$3,720",
+      "context": "Offer A total $3,720",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3000 + 3000 × 24% = 3720.00; post shows $3,720."
+      }
+    },
+    {
+      "id": "dab475a0bd08",
+      "value": "12%",
+      "context": "Offer B: twelve months at a reduced 12%, simple interest $360",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "5c49b07e68d0",
+      "value": "$360",
+      "context": "Offer B: twelve months at a reduced 12%, simple interest $360",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3000 × 12% × 1 = 360.00; post shows $360."
+      }
+    },
+    {
+      "id": "f6b4441d4b38",
+      "value": "$3,360",
+      "context": "Offer B total $3,360",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3000 + 3000 × 12% = 3360.00; post shows $3,360."
+      }
+    },
+    {
+      "id": "8825d63f9bcd",
+      "value": "12%",
+      "context": "Offer C: thirty-six months at 12%, simple interest $1,080",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "8fdc05e1acc9",
+      "value": "$1,080",
+      "context": "Offer C: thirty-six months at 12%, simple interest $1,080",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3000 × 12% × 3 = 1080.00; post shows $1,080."
+      }
+    },
+    {
+      "id": "f1dff21b91e7",
+      "value": "$4,320",
+      "context": "Offer C total $4,320 including an illustrated $240 fee",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3000 + 3000 × 12% × 3 + 240 = 4320.00; post shows $4,320."
+      }
+    },
+    {
+      "id": "a5f096c5ca36",
+      "value": "$240",
+      "context": "Offer C total $4,320 including an illustrated $240 fee",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "b6d211d6dd94",
+      "value": "12",
+      "context": "A: current rate 12 months $3,720 $310",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "e934edbc1a56",
+      "value": "$3,720",
+      "context": "A: current rate 12 months $3,720 $310",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "b9787ff1978c",
+      "value": "$310",
+      "context": "A: current rate 12 months $3,720 $310",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3720 / 12 = 310.00; post shows $310."
+      }
+    },
+    {
+      "id": "7ade96f500a3",
+      "value": "12",
+      "context": "B: reduced rate 12 months $3,360 $280",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "320683ba3efd",
+      "value": "$3,360",
+      "context": "B: reduced rate 12 months $3,360 $280",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "63f6a07a5c7a",
+      "value": "$280",
+      "context": "B: reduced rate 12 months $3,360 $280",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 3360 / 12 = 280.00; post shows $280."
+      }
+    },
+    {
+      "id": "2ff0984032b3",
+      "value": "36",
+      "context": "C: reduced rate, extended term 36 months $4,320 $120",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "14c2673c8ff8",
+      "value": "$4,320",
+      "context": "C: reduced rate, extended term 36 months $4,320 $120",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "b3d003160875",
+      "value": "$120",
+      "context": "C: reduced rate, extended term 36 months $4,320 $120",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 4320 / 36 = 120.00; post shows $120."
+      }
+    },
+    {
+      "id": "22d04d6970a1",
+      "value": "$960",
+      "context": "Offer C is the easiest to fit into a tight monthly budget, but it costs $960 more than Offer B in this illustration.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 4320 − 3360 = 960.00; post shows $960."
+      }
+    },
+    {
+      "id": "94a9840cee3c",
+      "value": "$120,",
+      "context": "If your budget only allows $120, Offer C may still be preferable to missing payments.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "f7435c8f3e0f",
+      "value": "$150",
+      "context": "For example, a proposal could read: \"Due to a reduction in work hours beginning this month, the household can pay this account an amount of $150 on the fifteenth of each month for three months, starting next month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    }
+  ]
+}

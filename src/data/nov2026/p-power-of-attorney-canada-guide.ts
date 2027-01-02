@@ -164,6 +164,11 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/estate-planning-wills-poa/">Wills and powers of attorney</a> &middot; <a href="/blog/executor-duties-canada/">Executor duties in Canada</a> &middot; <a href="/blog/probate-fees-by-province-canada/">Probate fees by province</a> &middot; <a href="/blog/rrsp-at-death-canada/">What happens to an RRSP or RRIF at death</a></p>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/joint-bank-accounts-canada/">Joint Bank Accounts in Canada: Rules, Risks and Shared Costs</a></li>
+    </ul>
+
     ${batchFooter(D, 'Retirement', disclaimer)}
 
 </div>`;

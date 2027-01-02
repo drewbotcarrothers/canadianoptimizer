@@ -125,6 +125,12 @@ const content = `<div class="container">
 
     <p><strong>Related:</strong> <a href="/blog/maternity-parental-benefits-standard-vs-extended/">EI maternity and parental benefits: standard vs extended</a></p>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/payday-loans-canada/">Payday Loans in Canada: Maximum Fees, Risks and Alternatives</a></li>
+        <li><a href="/blog/rent-to-own-canada/">Rent-to-Own in Canada: Total Costs, Returns and Alternatives</a></li>
+    </ul>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
 </div>`;

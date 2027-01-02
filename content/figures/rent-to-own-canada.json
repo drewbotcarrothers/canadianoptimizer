@@ -1,0 +1,726 @@
+{
+  "slug": "rent-to-own-canada",
+  "publishDate": "2027-01-02",
+  "figures": [
+    {
+      "id": "cf381c54613d",
+      "value": "$800",
+      "context": "FCAC illustrates this with a sofa that costs $800 at a retail store ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: $800 at a retail store, or"
+      }
+    },
+    {
+      "id": "36e60e648ea7",
+      "value": "$1,350",
+      "context": "A rent-to-own company offers it for $1,350 under a same-as-cash option, or for $22 per week over 104 weeks, totalling $2,288 before taxes ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: $1,350 with the “same as cash” option with a rent to own company"
+      }
+    },
+    {
+      "id": "8753eb7fadaf",
+      "value": "$22",
+      "context": "A rent-to-own company offers it for $1,350 under a same-as-cash option, or for $22 per week over 104 weeks, totalling $2,288 before taxes ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: Suppose they ask you to pay $22 per week for 104 weeks. In this case the sofa would cost you $2,288 ($22 × 104)."
+      }
+    },
+    {
+      "id": "57b089e2535c",
+      "value": "104",
+      "context": "A rent-to-own company offers it for $1,350 under a same-as-cash option, or for $22 per week over 104 weeks, totalling $2,288 before taxes ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: Suppose they ask you to pay $22 per week for 104 weeks. In this case the sofa would cost you $2,288 ($22 × 104)."
+      }
+    },
+    {
+      "id": "dde006f718fb",
+      "value": "$2,288",
+      "context": "A rent-to-own company offers it for $1,350 under a same-as-cash option, or for $22 per week over 104 weeks, totalling $2,288 before taxes ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: Suppose they ask you to pay $22 per week for 104 weeks. In this case the sofa would cost you $2,288 ($22 × 104)."
+      }
+    },
+    {
+      "id": "743d3994e903",
+      "value": "$800",
+      "context": "Buy from a retail store $800 $0 1",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: $800 at a retail store, or"
+      }
+    },
+    {
+      "id": "c1bea6079c9b",
+      "value": "$0",
+      "context": "Buy from a retail store $800 $0 1",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "c31bdf4ca82f",
+      "value": "$1,350",
+      "context": "Rent-to-own, same as cash $1,350 $550 1.69",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: $1,350 with the “same as cash” option with a rent to own company"
+      }
+    },
+    {
+      "id": "03dfb249744e",
+      "value": "$550",
+      "context": "Rent-to-own, same as cash $1,350 $550 1.69",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 1350 − 800 = 550; post shows $550."
+      }
+    },
+    {
+      "id": "5318f9307172",
+      "value": "1.69",
+      "context": "Rent-to-own, same as cash $1,350 $550 1.69",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 1350 / 800 = 1.69; post shows 1.69."
+      }
+    },
+    {
+      "id": "1a9c9534493e",
+      "value": "$2,288",
+      "context": "Rent-to-own weekly plan $2,288 $1,488 2.86",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: Suppose they ask you to pay $22 per week for 104 weeks. In this case the sofa would cost you $2,288 ($22 × 104)."
+      }
+    },
+    {
+      "id": "6306f56e1bf9",
+      "value": "$1,488",
+      "context": "Rent-to-own weekly plan $2,288 $1,488 2.86",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 22 × 104 − 800 = 1488; post shows $1,488."
+      }
+    },
+    {
+      "id": "51fcc69eb10c",
+      "value": "2.86",
+      "context": "Rent-to-own weekly plan $2,288 $1,488 2.86",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 22 × 104 / 800 = 2.86; post shows 2.86."
+      }
+    },
+    {
+      "id": "31ea730e1437",
+      "value": "$30",
+      "context": "For example, an illustrated payment of $30 every week is $1,560 over a year, or $130 per month on average.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "c125aac41a43",
+      "value": "$1,560",
+      "context": "For example, an illustrated payment of $30 every week is $1,560 over a year, or $130 per month on average.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 30 × 52 = 1560; post shows $1,560."
+      }
+    },
+    {
+      "id": "970fc67ce87b",
+      "value": "$130",
+      "context": "For example, an illustrated payment of $30 every week is $1,560 over a year, or $130 per month on average.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 30 × 52 / 12 = 130.0; post shows $130."
+      }
+    },
+    {
+      "id": "122e4bcf46f1",
+      "value": "90",
+      "context": "A same-as-cash option lets you avoid additional fees if you pay the full amount within a set period, normally within 90 or 120 days ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: This is normally within 90 or 120 days of your purchase."
+      }
+    },
+    {
+      "id": "72b98a68ce1e",
+      "value": "120",
+      "context": "A same-as-cash option lets you avoid additional fees if you pay the full amount within a set period, normally within 90 or 120 days ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html",
+      "sourceName": "FCAC: Rent to own retail plans",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: This is normally within 90 or 120 days of your purchase."
+      }
+    },
+    {
+      "id": "31a311756051",
+      "value": "$1,200",
+      "context": "For example, suppose an illustrated same-as-cash price is $1,200 and you have 6 paycheques before the deadline.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "0d0fe712fb41",
+      "value": "$200",
+      "context": "You would need to set aside $200 from each paycheque, taking into account any regular payments already made under the contract.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 1200 / 6 = 200.0; post shows $200."
+      }
+    },
+    {
+      "id": "14ccbba09fef",
+      "value": "$25",
+      "context": "Suppose a rent-to-own company offers a washing machine for $25 a week over 78 weeks, with no separate final purchase fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "ad9ebc58388d",
+      "value": "78",
+      "context": "Suppose a rent-to-own company offers a washing machine for $25 a week over 78 weeks, with no separate final purchase fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "fd95ac445a15",
+      "value": "$900",
+      "context": "A similar new machine costs $900 at a store, and a used one costs $350.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "20d003e87de5",
+      "value": "$350",
+      "context": "A similar new machine costs $900 at a store, and a used one costs $350.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "11cbf20ab946",
+      "value": "$325",
+      "context": "Rent-to-own cost after thirteen weeks $325",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 25 × 13 = 325; post shows $325."
+      }
+    },
+    {
+      "id": "ca7bf0b8bd09",
+      "value": "$900",
+      "context": "Rent-to-own cost after thirty-six weeks $900",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 25 × 36 = 900; post shows $900."
+      }
+    },
+    {
+      "id": "a00705df6e16",
+      "value": "$1,950",
+      "context": "Rent-to-own cost for the full term $1,950",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 25 × 78 = 1950; post shows $1,950."
+      }
+    },
+    {
+      "id": "0930d8529341",
+      "value": "$1,050",
+      "context": "Full-term difference from buying new $1,050",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 25 × 78 − 900 = 1050; post shows $1,050."
+      }
+    },
+    {
+      "id": "ebc9eb6dbdaa",
+      "value": "$25",
+      "context": "Time Rent-to-own: total paid Save $25 a week Buy used for $350 at the start",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "ae5117fc0a5d",
+      "value": "$350",
+      "context": "Time Rent-to-own: total paid Save $25 a week Buy used for $350 at the start",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "fb338acd7950",
+      "value": "13",
+      "context": "After 13 weeks $325 $325 saved; still using a laundromat or shared laundry Own a used machine",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "98edb052cc9f",
+      "value": "$325",
+      "context": "After 13 weeks $325 $325 saved; still using a laundromat or shared laundry Own a used machine",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "6b725461ff65",
+      "value": "26",
+      "context": "After 26 weeks $650 $650 saved Own a used machine",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "408872bf739e",
+      "value": "$650",
+      "context": "After 26 weeks $650 $650 saved Own a used machine",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 25 × 26 = 650; post shows $650."
+      }
+    },
+    {
+      "id": "3dc3428706cb",
+      "value": "36",
+      "context": "After 36 weeks $900 $900 saved; can buy the new machine Own a used machine",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "524718f361b8",
+      "value": "$900",
+      "context": "After 36 weeks $900 $900 saved; can buy the new machine Own a used machine",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "8e30020c3517",
+      "value": "78",
+      "context": "After 78 weeks $1,950 Bought new machine at week 36; subsequent $1,050 remains available Own a used machine",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "dfb1b49d4412",
+      "value": "$1,950",
+      "context": "After 78 weeks $1,950 Bought new machine at week 36; subsequent $1,050 remains available Own a used machine",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "2bd9688b1116",
+      "value": "36",
+      "context": "After 78 weeks $1,950 Bought new machine at week 36; subsequent $1,050 remains available Own a used machine",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "4f348ce189b5",
+      "value": "$1,050",
+      "context": "After 78 weeks $1,950 Bought new machine at week 36; subsequent $1,050 remains available Own a used machine",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 25 × (78 − 36) = 1050; post shows $1,050."
+      }
+    },
+    {
+      "id": "8c3f3f576b7a",
+      "value": "26",
+      "context": "In the washing machine illustration, returning the machine after 26 weeks would mean $650 had been paid for roughly half a year of use, before any return fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "1def2a674f70",
+      "value": "$650",
+      "context": "In the washing machine illustration, returning the machine after 26 weeks would mean $650 had been paid for roughly half a year of use, before any return fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "9fdaa65286f7",
+      "value": "$15",
+      "context": "If you save $15 every two weeks, and there are 26 such periods in an illustrated year, you'll accumulate $390 before interest, which can go toward repairing or replacing household equipment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "b82a880f73c0",
+      "value": "26",
+      "context": "If you save $15 every two weeks, and there are 26 such periods in an illustrated year, you'll accumulate $390 before interest, which can go toward repairing or replacing household equipment.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "87b78830605a",
+      "value": "$390",
+      "context": "If you save $15 every two weeks, and there are 26 such periods in an illustrated year, you'll accumulate $390 before interest, which can go toward repairing or replacing household equipment.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 15 × 26 = 390; post shows $390."
+      }
+    }
+  ]
+}

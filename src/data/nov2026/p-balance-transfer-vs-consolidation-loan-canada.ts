@@ -171,6 +171,12 @@ const content = `<div class="container">
         <li><a href="/blog/credit-repair-companies-canada/">Credit Repair Companies in Canada: What They Can and Cannot Do</a></li>
     </ul>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/debt-snowball-vs-avalanche-canada/">Debt Snowball vs Avalanche in Canada: Which Pays Off Faster?</a></li>
+        <li><a href="/blog/debt-settlement-companies-canada/">Debt Settlement Companies in Canada: Fees, Risks and Alternatives</a></li>
+    </ul>
+
     ${batchFooter(D, 'Credit Cards', disclaimer)}
 
 </div>`;

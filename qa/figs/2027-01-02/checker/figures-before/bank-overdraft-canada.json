@@ -1,0 +1,582 @@
+{
+  "slug": "bank-overdraft-canada",
+  "publishDate": "2027-01-02",
+  "figures": [
+    {
+      "id": "288621f2ad31",
+      "value": "$10",
+      "context": "At federally regulated banks and credit unions, NSF fees on personal deposit accounts are limited to $10 ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html",
+      "sourceName": "FCAC: Chequing accounts",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "d953956b1d52",
+      "value": "January 2, 2027",
+      "context": "Sources: FCAC overdraft protection and FCAC chequing accounts , reviewed January 2, 2027.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Publication and source review date of this post."
+      }
+    },
+    {
+      "id": "94ba64c2ddfd",
+      "value": "$5,",
+      "context": "FCAC says monthly overdraft fees are usually about $5, pay-per-use fees generally have a maximum of $5, and annual interest rates are typically around 21% or 22% ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/overdraft-protection.html",
+      "sourceName": "FCAC: Getting overdraft protection",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "700b1036a6b6",
+      "value": "21%",
+      "context": "FCAC says monthly overdraft fees are usually about $5, pay-per-use fees generally have a maximum of $5, and annual interest rates are typically around 21% or 22% ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/overdraft-protection.html",
+      "sourceName": "FCAC: Getting overdraft protection",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "1eebd4ef170a",
+      "value": "22%",
+      "context": "FCAC says monthly overdraft fees are usually about $5, pay-per-use fees generally have a maximum of $5, and annual interest rates are typically around 21% or 22% ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/overdraft-protection.html",
+      "sourceName": "FCAC: Getting overdraft protection",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "c10ae5071dde",
+      "value": "$5",
+      "context": "Pattern during the year Pay per use at $5 per overdraft transaction Monthly plan at $5 every month Monthly plan waived in unused months",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "3dff08a31e69",
+      "value": "$0",
+      "context": "No overdrafts $0 $60 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "a8a663fadc40",
+      "value": "$60",
+      "context": "No overdrafts $0 $60 $0",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $60 = $5 × 12"
+      }
+    },
+    {
+      "id": "508995c0b4a1",
+      "value": "$15",
+      "context": "One transaction in each of 3 months $15 $60 $15",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $15 = $5 × 3"
+      }
+    },
+    {
+      "id": "fd2c4c475764",
+      "value": "$60",
+      "context": "One transaction in each of 3 months $15 $60 $15",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "1a320bc3ea30",
+      "value": "$45",
+      "context": "Three transactions in each of 3 months $45 $60 $15",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $45 = $5 × 3 × 3"
+      }
+    },
+    {
+      "id": "5791c52ba237",
+      "value": "$60",
+      "context": "Three transactions in each of 3 months $45 $60 $15",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "dbf97be8f679",
+      "value": "$15",
+      "context": "Three transactions in each of 3 months $45 $60 $15",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "36fc20637cac",
+      "value": "$120",
+      "context": "Two transactions every month $120 $60 $60",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $120 = $5 × 2 × 12"
+      }
+    },
+    {
+      "id": "157cd079645b",
+      "value": "$60",
+      "context": "Two transactions every month $120 $60 $60",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "1c9c722dcc53",
+      "value": "$240",
+      "context": "Four transactions every month $240 $60 $60",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $240 = $5 × 4 × 12"
+      }
+    },
+    {
+      "id": "9d36963e8635",
+      "value": "$60",
+      "context": "Four transactions every month $240 $60 $60",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "1ad988a35bab",
+      "value": "$300",
+      "context": "Suppose your account is overdrawn by $300 for 10 days at an illustrated annual rate of 21%, and you pay one $5 fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "f032545a1164",
+      "value": "10",
+      "context": "Suppose your account is overdrawn by $300 for 10 days at an illustrated annual rate of 21%, and you pay one $5 fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "a179e1dbbae1",
+      "value": "21%",
+      "context": "Suppose your account is overdrawn by $300 for 10 days at an illustrated annual rate of 21%, and you pay one $5 fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "be03e127bc7e",
+      "value": "$5",
+      "context": "Suppose your account is overdrawn by $300 for 10 days at an illustrated annual rate of 21%, and you pay one $5 fee.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "9a31dff7d969",
+      "value": "365",
+      "context": "Using simple interest and a 365-day year:",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Days in a non-leap year, used as an assumption in the illustrative simple-interest calculation."
+      }
+    },
+    {
+      "id": "4a0237313dd4",
+      "value": "$1.73",
+      "context": "Interest for ten days $1.73",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1.73 = $300 × 21% × 10 / 365"
+      }
+    },
+    {
+      "id": "74f12571e3d4",
+      "value": "$5",
+      "context": "Fee $5",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "02b364f2ffea",
+      "value": "$6.73",
+      "context": "Total cost, rounded $6.73",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $6.73 = $1.73 + $5"
+      }
+    },
+    {
+      "id": "f8ec7d6fb5ca",
+      "value": "$300",
+      "context": "If the same $300 remained outstanding for a full year at that rate, simple interest would be $63, before any fees.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "48f51867b8d7",
+      "value": "$63,",
+      "context": "If the same $300 remained outstanding for a full year at that rate, simple interest would be $63, before any fees.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $63 = $300 × 21%"
+      }
+    },
+    {
+      "id": "4137477e55d0",
+      "value": "$10",
+      "context": "For personal deposit accounts, federally regulated banks and credit unions can't charge more than $10 in NSF fees, can't charge NSF fees more than once per account within two business days, and can't charge an NSF fee when the overdraft is less than $10.",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html",
+      "sourceName": "FCAC: Chequing accounts",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "f015406d6b01",
+      "value": "18",
+      "context": "FCAC says you must have reached the age of majority: 18 in Alberta, Saskatchewan, Manitoba, Ontario, Quebec and Prince Edward Island, and 19 in the other provinces and territories ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/overdraft-protection.html",
+      "sourceName": "FCAC: Getting overdraft protection",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "7c9396b85d67",
+      "value": "19",
+      "context": "FCAC says you must have reached the age of majority: 18 in Alberta, Saskatchewan, Manitoba, Ontario, Quebec and Prince Edward Island, and 19 in the other provinces and territories ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/overdraft-protection.html",
+      "sourceName": "FCAC: Getting overdraft protection",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "1d9fd2f0832e",
+      "value": "$120",
+      "context": "For example, suppose your balance is negative $120 and a pay deposit of $1,400 arrives.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "82e26f0d23ca",
+      "value": "$1,400",
+      "context": "For example, suppose your balance is negative $120 and a pay deposit of $1,400 arrives.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "unverified",
+        "checkedOn": "",
+        "verifier": "",
+        "note": "Labelled illustrative input."
+      }
+    },
+    {
+      "id": "71ab0010bb17",
+      "value": "$1,280",
+      "context": "Before fees and interest, $1,280 remains available.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Illustrated calculation: $1,280 = $1,400 − $120"
+      }
+    },
+    {
+      "id": "3430bfe45650",
+      "value": "$100",
+      "context": "Federally regulated banks automatically set low-balance alerts to $100 unless you change the amount, and you need to provide contact information to receive them ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-electronic-alerts.html",
+      "sourceName": "FCAC: Electronic alerts: know your rights",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "c0a4256313a8",
+      "value": "56",
+      "context": "A federally regulated bank must provide a written final response within 56 days after receiving a complaint ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-banking/make-complaint.html",
+      "sourceName": "FCAC: Filing a complaint with a bank: your rights",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    },
+    {
+      "id": "2ca2e65b231f",
+      "value": "$10",
+      "context": "For personal deposit accounts at federally regulated banks and credit unions, the maximum NSF fee is $10 per charge, with additional limits on frequency ( FCAC ).",
+      "kind": "sourced",
+      "sourceUrl": "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html",
+      "sourceName": "FCAC: Chequing accounts",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "drafting-agent-2027-01-02 (pending independent check)",
+        "note": "Matched against the primary source retrieved January 2, 2027 by the drafting agent; independent check pending."
+      }
+    }
+  ]
+}

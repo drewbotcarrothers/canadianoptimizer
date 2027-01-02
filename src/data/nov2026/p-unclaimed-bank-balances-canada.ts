@@ -183,6 +183,12 @@ const content = `<div class="container">
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/switching-banks-canada/">How to Switch Banks in Canada and Close Your Old Account</a></li>
+        <li><a href="/blog/joint-bank-accounts-canada/">Joint Bank Accounts in Canada: Rules, Risks and Shared Costs</a></li>
+    </ul>
+
     ${batchFooter(D, 'Budgeting & Saving', disclaimer)}
 
 </div>`;

@@ -241,6 +241,11 @@ const content = `<div class="container">
         <li><a href="/blog/cancelling-credit-card-canada/">How to Cancel a Credit Card in Canada Without Hurting Your Credit</a></li>
     </ul>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/prepaid-cards-canada/">Prepaid Cards in Canada: Fees, Expiry Rules and Protections</a></li>
+    </ul>
+
     ${batchFooter(D, 'Credit Cards', disclaimer, '2026-12-22')}
 
 </div>`;

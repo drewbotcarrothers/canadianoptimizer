@@ -53,6 +53,7 @@ import { batch20261229Posts } from './nov2026/batch-2026-12-29';
 import { batch20261230Posts } from './nov2026/batch-2026-12-30';
 import { batch20261231Posts } from './nov2026/batch-2026-12-31';
 import { batch20270101Posts } from './nov2026/batch-2027-01-01';
+import { batch20270102Posts } from './nov2026/batch-2027-01-02';
 import { batch20261205Posts } from './nov2026/batch-2026-12-05';
 import { batch20261206Posts } from './nov2026/batch-2026-12-06';
 
@@ -25575,6 +25576,12 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <a href="/ebooks/tax-guide/" class="cta-button">Get the 2026 Tax Guide — $49 CAD</a>
     </div>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/pre-authorized-debits-canada/">Pre-Authorized Debits in Canada: How to Set Up and Cancel Them</a></li>
+        <li><a href="/blog/bank-overdraft-canada/">Bank Overdraft Protection in Canada: Costs, NSF Fees and Options</a></li>
+    </ul>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about household cash routing for Canadian residents. It is not tax, investment, or credit advice. Contribution room, payroll deductions, and pre-authorized debit timing are specific to your accounts. Dollar figures in the example are an illustration of a sequence, not a budget and not a savings target. Confirm RRSP, TFSA, and FHSA room in your CRA account before you automate a contribution.</p>
         <div class="footer-note">Published: September 16, 2026 | Category: Budgeting &amp; Saving | Author: Andrew</div>
@@ -25978,6 +25985,12 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
 
     <p><strong>Related:</strong> <a href="/blog/credit-card-grace-period-canada/">Credit card grace period: how the 21-day rule works</a> &middot; <a href="/blog/credit-card-minimum-payment-canada/">Credit card minimum payments: rules and real payoff time</a></p>
 
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/debt-snowball-vs-avalanche-canada/">Debt Snowball vs Avalanche in Canada: Which Pays Off Faster?</a></li>
+        <li><a href="/blog/negotiating-with-creditors-canada/">How to Negotiate with Creditors in Canada if You Can't Pay</a></li>
+    </ul>
+
     <div class="article-footer">
         <p><strong>Disclaimer:</strong> This is general education about comparing debt repayment with investing for Canadian residents. It is not tax, credit, or investment advice, and it is not a recommendation to borrow or to invest. Interest rates, deductibility, and brackets are specific to your contracts and your return. Every rate and percentage in the examples is illustrative. Confirm the APR on your statement, the coupon on your mortgage, and the use of any borrowed money with a CPA before you rely on a deduction.</p>
         <div class="footer-note">Published: September 19, 2026 | Category: Budgeting &amp; Saving | Author: Andrew</div>
@@ -26274,6 +26287,12 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
     <h2>More credit card guides</h2>
     <ul data-batch-links="2027-01-01">
         <li><a href="/blog/co-signing-guaranteeing-credit-canada/">Co-Signing or Guaranteeing Credit in Canada: Risks and Rights</a></li>
+    </ul>
+
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/joint-bank-accounts-canada/">Joint Bank Accounts in Canada: Rules, Risks and Shared Costs</a></li>
+        <li><a href="/blog/pre-authorized-debits-canada/">Pre-Authorized Debits in Canada: How to Set Up and Cancel Them</a></li>
     </ul>
 
     <div class="article-footer">
@@ -26574,6 +26593,12 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
         <li><a href="/blog/fifty-thirty-twenty-budget-canada/">The 50/30/20 budget</a></li>
         <li><a href="/blog/irregular-income-budget-canada/">Budgeting with irregular income</a></li>
         <li><a href="/blog/net-worth-tracker-canada/">How to track your net worth</a></li>
+    </ul>
+
+    <h2>More banking and debt guides</h2>
+    <ul data-batch-links="2027-01-02">
+        <li><a href="/blog/pre-authorized-debits-canada/">Pre-Authorized Debits in Canada: How to Set Up and Cancel Them</a></li>
+        <li><a href="/blog/joint-bank-accounts-canada/">Joint Bank Accounts in Canada: Rules, Risks and Shared Costs</a></li>
     </ul>
 
     <div class="article-footer">
@@ -27615,6 +27640,7 @@ Ready to Build Your Complete Retirement Plan? Download <em>The Canadian Retireme
   ...batch20261230Posts,
   ...batch20261231Posts,
   ...batch20270101Posts,
+  ...batch20270102Posts,
   ...batch20261205Posts,
   ...batch20261206Posts,
 

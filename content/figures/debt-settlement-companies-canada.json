@@ -1,0 +1,406 @@
+{
+  "slug": "debt-settlement-companies-canada",
+  "publishDate": "2027-01-02",
+  "figures": [
+    {
+      "id": "1b53aa90ed21",
+      "value": "$12,000",
+      "context": "Illustrated outcomes for a $12,000 debt",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "1fa38e0962ac",
+      "value": "$12,000",
+      "context": "Original debt $12,000 $12,000 $12,000",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "95876eff2b23",
+      "value": "$0",
+      "context": "Added interest during the process $0 $1,200 $1,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "1b336a2222f8",
+      "value": "$1,200",
+      "context": "Added interest during the process $0 $1,200 $1,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "d180069d9d66",
+      "value": "$7,200",
+      "context": "Amount paid to creditor $7,200 $7,920 $0",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 12000 × 60% = 7200.0; post shows $7,200."
+      }
+    },
+    {
+      "id": "0660de9e1048",
+      "value": "$7,920",
+      "context": "Amount paid to creditor $7,200 $7,920 $0",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: (12000 + 1200) × 60% = 7920.0; post shows $7,920."
+      }
+    },
+    {
+      "id": "85cca73b7d43",
+      "value": "$0",
+      "context": "Amount paid to creditor $7,200 $7,920 $0",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "4efe3fb84744",
+      "value": "$2,400",
+      "context": "Settlement company fee $2,400 $2,400 $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: (12000 − 7200) / 2 = 2400; post shows $2,400."
+      }
+    },
+    {
+      "id": "824ab13b520f",
+      "value": "$600",
+      "context": "Settlement company fee $2,400 $2,400 $600",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "f9397187ac32",
+      "value": "$0",
+      "context": "Debt still owed to creditor $0 $0 $13,200",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "0c003ea41542",
+      "value": "$13,200",
+      "context": "Debt still owed to creditor $0 $0 $13,200",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 12000 + 1200 = 13200; post shows $13,200."
+      }
+    },
+    {
+      "id": "554b915ec04b",
+      "value": "$9,600",
+      "context": "Total paid plus remaining debt $9,600 $10,320 $13,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 12000 × 60% + 2400 = 9600.0; post shows $9,600."
+      }
+    },
+    {
+      "id": "41ccd9f54d8b",
+      "value": "$10,320",
+      "context": "Total paid plus remaining debt $9,600 $10,320 $13,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: (12000 + 1200) × 60% + 2400 = 10320.0; post shows $10,320."
+      }
+    },
+    {
+      "id": "b69d15989003",
+      "value": "$13,800",
+      "context": "Total paid plus remaining debt $9,600 $10,320 $13,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 12000 + 1200 + 600 = 13800; post shows $13,800."
+      }
+    },
+    {
+      "id": "eaf621caa338",
+      "value": "$2,400",
+      "context": "Net saving compared with original debt $2,400 $1,680 No saving",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 12000 − (7200 + 2400) = 2400; post shows $2,400."
+      }
+    },
+    {
+      "id": "71b65723a22d",
+      "value": "$1,680",
+      "context": "Net saving compared with original debt $2,400 $1,680 No saving",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 12000 − (7920 + 2400) = 1680; post shows $1,680."
+      }
+    },
+    {
+      "id": "7101e32821cf",
+      "value": "60%",
+      "context": "In the first scenario, the creditor accepts 60% of the original balance, which looks like a $4,800 reduction.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "e0a6e4571c15",
+      "value": "$4,800",
+      "context": "In the first scenario, the creditor accepts 60% of the original balance, which looks like a $4,800 reduction.",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 12000 − 7200 = 4800; post shows $4,800."
+      }
+    },
+    {
+      "id": "cd4cbb0c6215",
+      "value": "$400",
+      "context": "Suppose a company asks you to deposit $400 a month into a dedicated account for 12 months while it negotiates, and separately charges $50 a month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "48a71d5013cd",
+      "value": "12",
+      "context": "Suppose a company asks you to deposit $400 a month into a dedicated account for 12 months while it negotiates, and separately charges $50 a month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "333120199eb5",
+      "value": "$50",
+      "context": "Suppose a company asks you to deposit $400 a month into a dedicated account for 12 months while it negotiates, and separately charges $50 a month.",
+      "kind": "example",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    },
+    {
+      "id": "5db06bb3fdbd",
+      "value": "$4,800",
+      "context": "Funds accumulated for settlements $4,800",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 400 × 12 = 4800; post shows $4,800."
+      }
+    },
+    {
+      "id": "8cf291074e8e",
+      "value": "$600",
+      "context": "Monthly fees over the same period $600",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: 50 × 12 = 600; post shows $600."
+      }
+    },
+    {
+      "id": "25a4dfe93f02",
+      "value": "$5,400",
+      "context": "Total paid by you $5,400",
+      "kind": "derived",
+      "sourceUrl": "",
+      "sourceName": "",
+      "asOf": "",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Independent calculation: (400 + 50) × 12 = 5400; post shows $5,400."
+      }
+    },
+    {
+      "id": "7a64d17d1c76",
+      "value": "$250,000,",
+      "context": "A consumer proposal is available to individuals whose total debts don't exceed $250,000, excluding a mortgage secured by the principal residence, and its term can't exceed five years ( OSB ).",
+      "kind": "sourced",
+      "sourceUrl": "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/you-owe-money-consumer-proposals",
+      "sourceName": "Office of the Superintendent of Bankruptcy: You Owe Money —  Consumer proposals",
+      "asOf": "2027-01-02",
+      "derivedFrom": [],
+      "verify": {
+        "status": "match",
+        "checkedOn": "2027-01-02",
+        "verifier": "fresh checker 2027-01-02 (not the drafter)",
+        "note": "Live primary source read 2027-01-02 states: If you are an individual and your total debts do not exceed $250,000 (not including debts such as a mortgage secured by your principal residence)"
+      }
+    }
+  ]
+}

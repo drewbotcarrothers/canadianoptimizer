@@ -1,0 +1,3209 @@
+{
+  "date": "2027-01-02",
+  "summary": {
+    "joint-bank-accounts-canada": {
+      "counts": {
+        "sourced": {
+          "match": 3,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 18,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 16,
+          "mismatch": 0
+        }
+      },
+      "sources": 10,
+      "source_statuses": {
+        "https://www.cdic.ca/depositors/whats-covered/deposits-held-in-more-than-one-name-joint-deposits/": "200",
+        "https://www.canada.ca/en/employment-social-development/corporate/seniors/forum/power-attorney-financial.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/joint-bank-account.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/deposit-insurance.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/opening-bank-account.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/overdraft-protection.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/right-of-offset.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/transferring-products-services.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-banking/accounts-rights-responsibilities.html": "200"
+      }
+    },
+    "switching-banks-canada": {
+      "counts": {
+        "sourced": {
+          "match": 4,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 7,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 4,
+          "mismatch": 0
+        }
+      },
+      "sources": 8,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/deposit-insurance.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/opening-bank-account.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/overdraft-protection.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/transferring-products-services.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-banking/accounts-rights-responsibilities.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-banking/branch-closure.html": "200"
+      }
+    },
+    "pre-authorized-debits-canada": {
+      "counts": {
+        "sourced": {
+          "match": 8,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 8,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 13,
+          "mismatch": 0
+        }
+      },
+      "sources": 5,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/transferring-products-services.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-electronic-alerts.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-banking/make-complaint.html": "200"
+      }
+    },
+    "bank-overdraft-canada": {
+      "counts": {
+        "sourced": {
+          "match": 10,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 9,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 17,
+          "mismatch": 0
+        }
+      },
+      "sources": 6,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/overdraft-protection.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/right-of-offset.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-banking/accounts-rights-responsibilities.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-electronic-alerts.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-banking/make-complaint.html": "200"
+      }
+    },
+    "prepaid-cards-canada": {
+      "counts": {
+        "sourced": {
+          "match": 5,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 10,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 7,
+          "mismatch": 0
+        }
+      },
+      "sources": 7,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/deposit-insurance.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/payment/prepaid-cards.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-prepaid-products.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/atm-fees.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/payment/gift-cards.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/protection-unauthorized-transactions.html": "200"
+      }
+    },
+    "debt-snowball-vs-avalanche-canada": {
+      "counts": {
+        "sourced": {
+          "match": 1,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 35,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 14,
+          "mismatch": 0
+        }
+      },
+      "sources": 4,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/covid-19-managing-financial-health.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/paying-debt.html": "200"
+      }
+    },
+    "payday-loans-canada": {
+      "counts": {
+        "sourced": {
+          "match": 29,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 23,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 17,
+          "mismatch": 0
+        }
+      },
+      "sources": 8,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/chequing-accounts.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/covid-19-managing-financial-health.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/paying-debt.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/limiting-debt.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/loans/title-loans.html": "200"
+      }
+    },
+    "debt-settlement-companies-canada": {
+      "counts": {
+        "sourced": {
+          "match": 1,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 13,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 11,
+          "mismatch": 0
+        }
+      },
+      "sources": 9,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/right-of-offset.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/paying-debt.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/limiting-debt.html": "200",
+        "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/you-owe-money-consumer-proposals": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/collection-agency.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-settlement-company.html": "200"
+      }
+    },
+    "rent-to-own-canada": {
+      "counts": {
+        "sourced": {
+          "match": 10,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 14,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 21,
+          "mismatch": 0
+        }
+      },
+      "sources": 4,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/preauthorized-debit.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/limiting-debt.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/loans/rent-to-own.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/loans/consider-borrow.html": "200"
+      }
+    },
+    "negotiating-with-creditors-canada": {
+      "counts": {
+        "sourced": {
+          "match": 0,
+          "mismatch": 0
+        },
+        "derived": {
+          "match": 16,
+          "mismatch": 0
+        },
+        "example": {
+          "match": 21,
+          "mismatch": 0
+        }
+      },
+      "sources": 10,
+      "source_statuses": {
+        "https://www.canada.ca/en/financial-consumer-agency/services/banking/right-of-offset.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/covid-19-managing-financial-health.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/paying-debt.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/loans/title-loans.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/collection-agency.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-settlement-company.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/check-errors.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/information-credit-report.html": "200",
+        "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html": "200"
+      }
+    }
+  },
+  "failures": [],
+  "details": {
+    "joint-bank-accounts-canada": [
+      {
+        "index": 0,
+        "id": "af090c4cb04a",
+        "kind": "sourced",
+        "value": "$100,000",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: A set of owners (e.g., a couple) will receive $100,000 for all their joint accounts combined. For each set of different owners, they will receive an additional $100,000 in coverage."
+      },
+      {
+        "index": 1,
+        "id": "77d8d751f4e4",
+        "kind": "example",
+        "value": "$6,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 2,
+        "id": "c1cf9e1d53c4",
+        "kind": "example",
+        "value": "$4,000,",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 3,
+        "id": "3ea3b4edd032",
+        "kind": "derived",
+        "value": "$10,000",
+        "status": "match",
+        "note": "Independent calculation: 6000 + 4000 = 10000; post shows $10,000."
+      },
+      {
+        "index": 4,
+        "id": "5d6c8775f475",
+        "kind": "example",
+        "value": "$3,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 5,
+        "id": "483ea12d2b81",
+        "kind": "derived",
+        "value": "$1,500",
+        "status": "match",
+        "note": "Independent calculation: 3000 / 2 = 1500.0; post shows $1,500."
+      },
+      {
+        "index": 6,
+        "id": "4e4b9b613584",
+        "kind": "derived",
+        "value": "60%",
+        "status": "match",
+        "note": "Independent calculation: 6000 / 10000 × 100 = 60.0; post shows 60%."
+      },
+      {
+        "index": 7,
+        "id": "25a14cb38361",
+        "kind": "derived",
+        "value": "40%",
+        "status": "match",
+        "note": "Independent calculation: 4000 / 10000 × 100 = 40.0; post shows 40%."
+      },
+      {
+        "index": 8,
+        "id": "8d0269a9ab0e",
+        "kind": "derived",
+        "value": "$1,800",
+        "status": "match",
+        "note": "Independent calculation: 3000 × 60% = 1800.0; post shows $1,800."
+      },
+      {
+        "index": 9,
+        "id": "a34266ab9043",
+        "kind": "derived",
+        "value": "$1,200",
+        "status": "match",
+        "note": "Independent calculation: 3000 × 40% = 1200.0; post shows $1,200."
+      },
+      {
+        "index": 10,
+        "id": "0c951f96255d",
+        "kind": "example",
+        "value": "$1,500",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 11,
+        "id": "3b8b94027173",
+        "kind": "derived",
+        "value": "$4,500",
+        "status": "match",
+        "note": "Independent calculation: 6000 − 1500 = 4500; post shows $4,500."
+      },
+      {
+        "index": 12,
+        "id": "4d446cb56fef",
+        "kind": "derived",
+        "value": "$2,500",
+        "status": "match",
+        "note": "Independent calculation: 4000 − 1500 = 2500; post shows $2,500."
+      },
+      {
+        "index": 13,
+        "id": "7e62581fdc67",
+        "kind": "example",
+        "value": "$1,800",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 14,
+        "id": "2ff47e771aea",
+        "kind": "example",
+        "value": "$1,200",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 15,
+        "id": "c52fba9b697e",
+        "kind": "derived",
+        "value": "$4,200",
+        "status": "match",
+        "note": "Independent calculation: 6000 − 1800 = 4200; post shows $4,200."
+      },
+      {
+        "index": 16,
+        "id": "b8356c813106",
+        "kind": "derived",
+        "value": "$2,800",
+        "status": "match",
+        "note": "Independent calculation: 4000 − 1200 = 2800; post shows $2,800."
+      },
+      {
+        "index": 17,
+        "id": "3c2522066f26",
+        "kind": "example",
+        "value": "$500",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 18,
+        "id": "72ac19719138",
+        "kind": "derived",
+        "value": "$2,100",
+        "status": "match",
+        "note": "Independent calculation: (3000 + 500) × 60% = 2100.0; post shows $2,100."
+      },
+      {
+        "index": 19,
+        "id": "277ff3b1b8ee",
+        "kind": "derived",
+        "value": "$1,400",
+        "status": "match",
+        "note": "Independent calculation: (3000 + 500) × 40% = 1400.0; post shows $1,400."
+      },
+      {
+        "index": 20,
+        "id": "0db620ae3b89",
+        "kind": "derived",
+        "value": "$3,900",
+        "status": "match",
+        "note": "Independent calculation: 6000 − (3000 + 500) × 60% = 3900.0; post shows $3,900."
+      },
+      {
+        "index": 21,
+        "id": "b66057d30916",
+        "kind": "derived",
+        "value": "$2,600",
+        "status": "match",
+        "note": "Independent calculation: 4000 − (3000 + 500) × 40% = 2600.0; post shows $2,600."
+      },
+      {
+        "index": 22,
+        "id": "f52c602353a7",
+        "kind": "example",
+        "value": "$800",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 23,
+        "id": "001b12cc47bf",
+        "kind": "example",
+        "value": "$500",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 24,
+        "id": "2a262141823f",
+        "kind": "example",
+        "value": "$450",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 25,
+        "id": "c5cc0c414157",
+        "kind": "derived",
+        "value": "$950,",
+        "status": "match",
+        "note": "Independent calculation: 500 + 450 = 950; post shows $950,."
+      },
+      {
+        "index": 26,
+        "id": "6442d2bf0750",
+        "kind": "derived",
+        "value": "$150",
+        "status": "match",
+        "note": "Independent calculation: 500 + 450 − 800 = 150; post shows $150."
+      },
+      {
+        "index": 27,
+        "id": "6c7e4687bf24",
+        "kind": "sourced",
+        "value": "$100,000",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: A set of owners (e.g., a couple) will receive $100,000 for all their joint accounts combined. For each set of different owners, they will receive an additional $100,000 in coverage."
+      },
+      {
+        "index": 28,
+        "id": "e824ca3f68ec",
+        "kind": "example",
+        "value": "$70,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 29,
+        "id": "a0bfcf6685bb",
+        "kind": "example",
+        "value": "$50,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 30,
+        "id": "c8bc00957ae8",
+        "kind": "derived",
+        "value": "$120,000",
+        "status": "match",
+        "note": "Independent calculation: 70000 + 50000 = 120000; post shows $120,000."
+      },
+      {
+        "index": 31,
+        "id": "7bd3b4610e86",
+        "kind": "sourced",
+        "value": "$100,000",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: A set of owners (e.g., a couple) will receive $100,000 for all their joint accounts combined. For each set of different owners, they will receive an additional $100,000 in coverage."
+      },
+      {
+        "index": 32,
+        "id": "1802f1289669",
+        "kind": "derived",
+        "value": "$20,000",
+        "status": "match",
+        "note": "Independent calculation: 70000 + 50000 − 100000 = 20000; post shows $20,000."
+      },
+      {
+        "index": 33,
+        "id": "c223fb66d802",
+        "kind": "example",
+        "value": "$40,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 34,
+        "id": "f99cbe9e2229",
+        "kind": "example",
+        "value": "$0",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 35,
+        "id": "2728abc068ad",
+        "kind": "example",
+        "value": "$30,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 36,
+        "id": "695354140f8a",
+        "kind": "example",
+        "value": "$0",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    ],
+    "switching-banks-canada": [
+      {
+        "index": 0,
+        "id": "dfc19480e97b",
+        "kind": "sourced",
+        "value": "30",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: The bank must do this at least 30 days before the change takes effect."
+      },
+      {
+        "index": 1,
+        "id": "b911f37f576b",
+        "kind": "example",
+        "value": "$16",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 2,
+        "id": "40a2fda86243",
+        "kind": "example",
+        "value": "$4",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 3,
+        "id": "8559e1c58b8b",
+        "kind": "example",
+        "value": "$20",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 4,
+        "id": "b5a0b02cfc31",
+        "kind": "derived",
+        "value": "$12",
+        "status": "match",
+        "note": "Independent calculation: 16 − 4 = 12; post shows $12."
+      },
+      {
+        "index": 5,
+        "id": "96f06f458167",
+        "kind": "derived",
+        "value": "$192",
+        "status": "match",
+        "note": "Independent calculation: 16 × 12 = 192; post shows $192."
+      },
+      {
+        "index": 6,
+        "id": "29533adcd49d",
+        "kind": "derived",
+        "value": "$48",
+        "status": "match",
+        "note": "Independent calculation: 16 × 3 = 48; post shows $48."
+      },
+      {
+        "index": 7,
+        "id": "db6048356135",
+        "kind": "derived",
+        "value": "$48",
+        "status": "match",
+        "note": "Independent calculation: 4 × 12 = 48; post shows $48."
+      },
+      {
+        "index": 8,
+        "id": "89d5a85e2a49",
+        "kind": "derived",
+        "value": "$116",
+        "status": "match",
+        "note": "Independent calculation: 16 × 3 + 4 × 12 + 20 = 116; post shows $116."
+      },
+      {
+        "index": 9,
+        "id": "e2cd22f23949",
+        "kind": "derived",
+        "value": "$76",
+        "status": "match",
+        "note": "Independent calculation: 16 × 12 − (16 × 3 + 4 × 12 + 20) = 76; post shows $76."
+      },
+      {
+        "index": 10,
+        "id": "eeb71c2ab265",
+        "kind": "derived",
+        "value": "$68,",
+        "status": "match",
+        "note": "Independent calculation: 4 × 12 + 20 = 68; post shows $68,."
+      },
+      {
+        "index": 11,
+        "id": "b29aa9f87160",
+        "kind": "example",
+        "value": "$48",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 12,
+        "id": "7891243a4387",
+        "kind": "sourced",
+        "value": "14",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Opened an account by phone? You have 14 business days to close it, free of charge."
+      },
+      {
+        "index": 13,
+        "id": "6059731afb17",
+        "kind": "sourced",
+        "value": "30",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: They usually take 30 to 90 days to update information on your credit report."
+      },
+      {
+        "index": 14,
+        "id": "30a591876145",
+        "kind": "sourced",
+        "value": "90",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: They usually take 30 to 90 days to update information on your credit report."
+      }
+    ],
+    "pre-authorized-debits-canada": [
+      {
+        "index": 0,
+        "id": "51613ff80f89",
+        "kind": "sourced",
+        "value": "90",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You usually have 90 calendar days from the date the funds come out of your account to report the problem."
+      },
+      {
+        "index": 1,
+        "id": "6c8859eec71a",
+        "kind": "sourced",
+        "value": "10",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: They must do this at least 10 days before the withdrawal unless you waive or shorten the notice period."
+      },
+      {
+        "index": 2,
+        "id": "6ac121b67ca9",
+        "kind": "example",
+        "value": "$1,600",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 3,
+        "id": "4a30b935920f",
+        "kind": "example",
+        "value": "$1,200",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 4,
+        "id": "836fa049255d",
+        "kind": "derived",
+        "value": "$400",
+        "status": "match",
+        "note": "Independent calculation: 1600 − 1200 = 400; post shows $400."
+      },
+      {
+        "index": 5,
+        "id": "66e2831b813f",
+        "kind": "example",
+        "value": "$145",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 6,
+        "id": "7f71bdf4b409",
+        "kind": "derived",
+        "value": "$255",
+        "status": "match",
+        "note": "Independent calculation: 1600 − 1200 − 145 = 255; post shows $255."
+      },
+      {
+        "index": 7,
+        "id": "d3deecedb02e",
+        "kind": "example",
+        "value": "$180",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 8,
+        "id": "d6620256c520",
+        "kind": "derived",
+        "value": "$75",
+        "status": "match",
+        "note": "Independent calculation: 1600 − 1200 − 145 − 180 = 75; post shows $75."
+      },
+      {
+        "index": 9,
+        "id": "92dd8bc6e13d",
+        "kind": "example",
+        "value": "$210",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 10,
+        "id": "1f173c50b688",
+        "kind": "example",
+        "value": "$145",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 11,
+        "id": "e8d772a767f5",
+        "kind": "derived",
+        "value": "$10",
+        "status": "match",
+        "note": "Independent calculation: 1600 − 1200 − 210 − 180 = 10; post shows $10."
+      },
+      {
+        "index": 12,
+        "id": "fc7cbd647b6b",
+        "kind": "example",
+        "value": "$40",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 13,
+        "id": "f77110a025ab",
+        "kind": "derived",
+        "value": "$30",
+        "status": "match",
+        "note": "Independent calculation: 1200 + 210 + 180 + 40 − 1600 = 30; post shows $30."
+      },
+      {
+        "index": 14,
+        "id": "467bcc06fc55",
+        "kind": "sourced",
+        "value": "$100,",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Your bank automatically sets this amount to $100."
+      },
+      {
+        "index": 15,
+        "id": "e4c23281f677",
+        "kind": "sourced",
+        "value": "$10,",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
+      },
+      {
+        "index": 16,
+        "id": "8e0baa49e517",
+        "kind": "sourced",
+        "value": "$10",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
+      },
+      {
+        "index": 17,
+        "id": "efa2a75b627e",
+        "kind": "sourced",
+        "value": "90",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You usually have 90 calendar days from the date the funds come out of your account to report the problem."
+      },
+      {
+        "index": 18,
+        "id": "9959fe696a25",
+        "kind": "example",
+        "value": "$320",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 19,
+        "id": "3d139720230a",
+        "kind": "example",
+        "value": "March 3, 2027",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 20,
+        "id": "d20ee0e905d3",
+        "kind": "example",
+        "value": "$230",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 21,
+        "id": "4ddc8433fda3",
+        "kind": "derived",
+        "value": "February 21, 2027",
+        "status": "match",
+        "note": "Independent calculation: March 3, 2027 − 10 days = February 21, 2027; post shows February 21, 2027."
+      },
+      {
+        "index": 22,
+        "id": "fdf62d1e0054",
+        "kind": "example",
+        "value": "March 3, 2027",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 23,
+        "id": "1385a4769a1e",
+        "kind": "derived",
+        "value": "June 1, 2027",
+        "status": "match",
+        "note": "Independent calculation: March 3, 2027 + 90 days = June 1, 2027; post shows June 1, 2027."
+      },
+      {
+        "index": 24,
+        "id": "00077972bb18",
+        "kind": "example",
+        "value": "$320",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 25,
+        "id": "eee0a5d9eb9f",
+        "kind": "example",
+        "value": "$230",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 26,
+        "id": "fe3a518f3110",
+        "kind": "derived",
+        "value": "$90",
+        "status": "match",
+        "note": "Independent calculation: 320 − 230 = 90; post shows $90."
+      },
+      {
+        "index": 27,
+        "id": "f61c16fd6fe4",
+        "kind": "sourced",
+        "value": "10",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: They must do this at least 10 days before the withdrawal unless you waive or shorten the notice period."
+      },
+      {
+        "index": 28,
+        "id": "37f4a1369df0",
+        "kind": "sourced",
+        "value": "90",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You usually have 90 calendar days from the date the funds come out of your account to report the problem."
+      }
+    ],
+    "bank-overdraft-canada": [
+      {
+        "index": 0,
+        "id": "288621f2ad31",
+        "kind": "sourced",
+        "value": "$10",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
+      },
+      {
+        "index": 1,
+        "id": "d953956b1d52",
+        "kind": "example",
+        "value": "January 2, 2027",
+        "status": "match",
+        "note": "Actual source-review date, not an illustrative financial amount. Confirmed against today's live source fetch timestamps."
+      },
+      {
+        "index": 2,
+        "id": "94ba64c2ddfd",
+        "kind": "sourced",
+        "value": "$5,",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Monthly fees are usually about $5. The maximum fee is generally $5."
+      },
+      {
+        "index": 3,
+        "id": "700b1036a6b6",
+        "kind": "sourced",
+        "value": "21%",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: The annual interest rate for overdraft protection is typically around 21% or 22%."
+      },
+      {
+        "index": 4,
+        "id": "1eebd4ef170a",
+        "kind": "sourced",
+        "value": "22%",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: The annual interest rate for overdraft protection is typically around 21% or 22%."
+      },
+      {
+        "index": 5,
+        "id": "c10ae5071dde",
+        "kind": "example",
+        "value": "$5",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 6,
+        "id": "3dff08a31e69",
+        "kind": "example",
+        "value": "$0",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 7,
+        "id": "a8a663fadc40",
+        "kind": "derived",
+        "value": "$60",
+        "status": "match",
+        "note": "Independent calculation: 5 × 12 = 60; post shows $60."
+      },
+      {
+        "index": 8,
+        "id": "508995c0b4a1",
+        "kind": "derived",
+        "value": "$15",
+        "status": "match",
+        "note": "Independent calculation: 5 × 3 = 15; post shows $15."
+      },
+      {
+        "index": 9,
+        "id": "fd2c4c475764",
+        "kind": "example",
+        "value": "$60",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 10,
+        "id": "1a320bc3ea30",
+        "kind": "derived",
+        "value": "$45",
+        "status": "match",
+        "note": "Independent calculation: 5 × 3 × 3 = 45; post shows $45."
+      },
+      {
+        "index": 11,
+        "id": "5791c52ba237",
+        "kind": "example",
+        "value": "$60",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 12,
+        "id": "dbf97be8f679",
+        "kind": "example",
+        "value": "$15",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 13,
+        "id": "36fc20637cac",
+        "kind": "derived",
+        "value": "$120",
+        "status": "match",
+        "note": "Independent calculation: 5 × 2 × 12 = 120; post shows $120."
+      },
+      {
+        "index": 14,
+        "id": "157cd079645b",
+        "kind": "example",
+        "value": "$60",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 15,
+        "id": "1c9c722dcc53",
+        "kind": "derived",
+        "value": "$240",
+        "status": "match",
+        "note": "Independent calculation: 5 × 4 × 12 = 240; post shows $240."
+      },
+      {
+        "index": 16,
+        "id": "9d36963e8635",
+        "kind": "example",
+        "value": "$60",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 17,
+        "id": "1ad988a35bab",
+        "kind": "example",
+        "value": "$300",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 18,
+        "id": "f032545a1164",
+        "kind": "example",
+        "value": "10",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 19,
+        "id": "a179e1dbbae1",
+        "kind": "example",
+        "value": "21%",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 20,
+        "id": "be03e127bc7e",
+        "kind": "example",
+        "value": "$5",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 21,
+        "id": "9a31dff7d969",
+        "kind": "example",
+        "value": "365",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 22,
+        "id": "4a0237313dd4",
+        "kind": "derived",
+        "value": "$1.73",
+        "status": "match",
+        "note": "Independent calculation: round(300 × 21% × 10 / 365) = 1.73; post shows $1.73."
+      },
+      {
+        "index": 23,
+        "id": "74f12571e3d4",
+        "kind": "example",
+        "value": "$5",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 24,
+        "id": "02b364f2ffea",
+        "kind": "derived",
+        "value": "$6.73",
+        "status": "match",
+        "note": "Independent calculation: round(300 × 21% × 10 / 365) + 5 = 6.73; post shows $6.73."
+      },
+      {
+        "index": 25,
+        "id": "f8ec7d6fb5ca",
+        "kind": "example",
+        "value": "$300",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 26,
+        "id": "48f51867b8d7",
+        "kind": "derived",
+        "value": "$63,",
+        "status": "match",
+        "note": "Independent calculation: 300 × 21% = 63.0; post shows $63,."
+      },
+      {
+        "index": 27,
+        "id": "4137477e55d0",
+        "kind": "sourced",
+        "value": "$10",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
+      },
+      {
+        "index": 28,
+        "id": "f015406d6b01",
+        "kind": "sourced",
+        "value": "18",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: 18 years old: Alberta, Saskatchewan, Manitoba, Ontario, Quebec and Prince Edward Island"
+      },
+      {
+        "index": 29,
+        "id": "7c9396b85d67",
+        "kind": "sourced",
+        "value": "19",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: 19 years old: British Columbia, New Brunswick, Nova Scotia, Newfoundland and Labrador, Yukon, Northwest Territories and Nunavut"
+      },
+      {
+        "index": 30,
+        "id": "1d9fd2f0832e",
+        "kind": "example",
+        "value": "$120",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 31,
+        "id": "82e26f0d23ca",
+        "kind": "example",
+        "value": "$1,400",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 32,
+        "id": "71ab0010bb17",
+        "kind": "derived",
+        "value": "$1,280",
+        "status": "match",
+        "note": "Independent calculation: 1400 − 120 = 1280; post shows $1,280."
+      },
+      {
+        "index": 33,
+        "id": "3430bfe45650",
+        "kind": "sourced",
+        "value": "$100",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Your bank automatically sets this amount to $100."
+      },
+      {
+        "index": 34,
+        "id": "c0a4256313a8",
+        "kind": "sourced",
+        "value": "56",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Banks must deal with your complaint and provide you with a written final response within 56 days after they receive it."
+      },
+      {
+        "index": 35,
+        "id": "2ca2e65b231f",
+        "kind": "sourced",
+        "value": "$10",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
+      }
+    ],
+    "prepaid-cards-canada": [
+      {
+        "index": 0,
+        "id": "c5a73a1e17ed",
+        "kind": "sourced",
+        "value": "$50",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: For example, suppose a $50 prepaid card has an activation fee of $4.95. The actual amount of money on the card is $45.05."
+      },
+      {
+        "index": 1,
+        "id": "ce6853172a32",
+        "kind": "sourced",
+        "value": "$4.95",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: For example, suppose a $50 prepaid card has an activation fee of $4.95. The actual amount of money on the card is $45.05."
+      },
+      {
+        "index": 2,
+        "id": "30dde409ea6e",
+        "kind": "sourced",
+        "value": "$45.05",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: For example, suppose a $50 prepaid card has an activation fee of $4.95. The actual amount of money on the card is $45.05."
+      },
+      {
+        "index": 3,
+        "id": "95bf1b031b9e",
+        "kind": "example",
+        "value": "$400",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 4,
+        "id": "068b17357d95",
+        "kind": "derived",
+        "value": "$2,400",
+        "status": "match",
+        "note": "Independent calculation: 400 × 6 = 2400; post shows $2,400."
+      },
+      {
+        "index": 5,
+        "id": "8409d2504c11",
+        "kind": "example",
+        "value": "$5",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 6,
+        "id": "d50208bf3c4c",
+        "kind": "example",
+        "value": "$3",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 7,
+        "id": "bee032c5060d",
+        "kind": "example",
+        "value": "$2",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 8,
+        "id": "745dd59ae128",
+        "kind": "derived",
+        "value": "$30",
+        "status": "match",
+        "note": "Independent calculation: 5 × 6 = 30; post shows $30."
+      },
+      {
+        "index": 9,
+        "id": "a512c0ff5d0f",
+        "kind": "derived",
+        "value": "$120",
+        "status": "match",
+        "note": "Independent calculation: 5 × 4 × 6 = 120; post shows $120."
+      },
+      {
+        "index": 10,
+        "id": "ecaabc2e8540",
+        "kind": "derived",
+        "value": "$18",
+        "status": "match",
+        "note": "Independent calculation: 3 × 6 = 18; post shows $18."
+      },
+      {
+        "index": 11,
+        "id": "d29c29f86088",
+        "kind": "derived",
+        "value": "$24",
+        "status": "match",
+        "note": "Independent calculation: 2 × 2 × 6 = 24; post shows $24."
+      },
+      {
+        "index": 12,
+        "id": "740df215a9ac",
+        "kind": "derived",
+        "value": "$48",
+        "status": "match",
+        "note": "Independent calculation: 5 × 6 + 3 × 6 = 48; post shows $48."
+      },
+      {
+        "index": 13,
+        "id": "868d61ea28ce",
+        "kind": "derived",
+        "value": "$162",
+        "status": "match",
+        "note": "Independent calculation: 5 × 4 × 6 + 3 × 6 + 2 × 2 × 6 = 162; post shows $162."
+      },
+      {
+        "index": 14,
+        "id": "433533361946",
+        "kind": "derived",
+        "value": "6.75%",
+        "status": "match",
+        "note": "Independent calculation: 162 / 2400 × 100 = 6.7500; post shows 6.75%."
+      },
+      {
+        "index": 15,
+        "id": "6d98b720943a",
+        "kind": "derived",
+        "value": "2%",
+        "status": "match",
+        "note": "Independent calculation: 48 / 2400 × 100 = 2.00; post shows 2%."
+      },
+      {
+        "index": 16,
+        "id": "33694d1bb590",
+        "kind": "sourced",
+        "value": "30",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: sending a notice to the most recent address provided at least 30 days before the change takes effect"
+      },
+      {
+        "index": 17,
+        "id": "dad66ba1fa7e",
+        "kind": "sourced",
+        "value": "60",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: displaying a notice on their website for at least 60 days before the change takes effect"
+      },
+      {
+        "index": 18,
+        "id": "a7c5e244fa3d",
+        "kind": "example",
+        "value": "$250",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 19,
+        "id": "e2fc1f65a7d2",
+        "kind": "example",
+        "value": "$100",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 20,
+        "id": "c581f655c7e4",
+        "kind": "derived",
+        "value": "$150",
+        "status": "match",
+        "note": "Independent calculation: 250 − 100 = 150; post shows $150."
+      },
+      {
+        "index": 21,
+        "id": "e833369bb4d5",
+        "kind": "example",
+        "value": "$120",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    ],
+    "debt-snowball-vs-avalanche-canada": [
+      {
+        "index": 0,
+        "id": "134e4d8e7e70",
+        "kind": "derived",
+        "value": "$249.66",
+        "status": "match",
+        "note": "Independent calculation: snowball total interest − avalanche total interest = 249.66; post shows $249.66."
+      },
+      {
+        "index": 1,
+        "id": "f80b8b161121",
+        "kind": "example",
+        "value": "$450",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 2,
+        "id": "c9ea0b11f573",
+        "kind": "example",
+        "value": "$1,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 3,
+        "id": "203056173742",
+        "kind": "example",
+        "value": "6%",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 4,
+        "id": "1d44408d5d98",
+        "kind": "derived",
+        "value": "0.5%",
+        "status": "match",
+        "note": "Independent calculation: 6 / 12 = 0.5; post shows 0.5%."
+      },
+      {
+        "index": 5,
+        "id": "e43092a67078",
+        "kind": "example",
+        "value": "$25",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 6,
+        "id": "906e1386c3d0",
+        "kind": "example",
+        "value": "$4,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 7,
+        "id": "604f2177e987",
+        "kind": "example",
+        "value": "24%",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 8,
+        "id": "058ff8729bac",
+        "kind": "derived",
+        "value": "2%",
+        "status": "match",
+        "note": "Independent calculation: 24 / 12 = 2; post shows 2%."
+      },
+      {
+        "index": 9,
+        "id": "b5ab3055feeb",
+        "kind": "example",
+        "value": "$100",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 10,
+        "id": "1ca6af2994cb",
+        "kind": "example",
+        "value": "$5,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 11,
+        "id": "ec6d1f528d32",
+        "kind": "example",
+        "value": "12%",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 12,
+        "id": "d5d7f13f9ac6",
+        "kind": "derived",
+        "value": "1%",
+        "status": "match",
+        "note": "Independent calculation: 12 / 12 = 1; post shows 1%."
+      },
+      {
+        "index": 13,
+        "id": "ceb33b3398ad",
+        "kind": "example",
+        "value": "$125",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 14,
+        "id": "85c93e2907de",
+        "kind": "derived",
+        "value": "$10,000",
+        "status": "match",
+        "note": "Independent calculation: 1000 + 4000 + 5000 = 10000; post shows $10,000."
+      },
+      {
+        "index": 15,
+        "id": "9dfcbc9f0729",
+        "kind": "derived",
+        "value": "$250",
+        "status": "match",
+        "note": "Independent calculation: 25 + 100 + 125 = 250; post shows $250."
+      },
+      {
+        "index": 16,
+        "id": "79f55a437b77",
+        "kind": "example",
+        "value": "12",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 17,
+        "id": "5347910ba31c",
+        "kind": "example",
+        "value": "$450",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 18,
+        "id": "651d2c2bc396",
+        "kind": "derived",
+        "value": "$5",
+        "status": "match",
+        "note": "Independent calculation: 1000 × 6% / 12 = 5.0; post shows $5."
+      },
+      {
+        "index": 19,
+        "id": "dc707623a7b1",
+        "kind": "derived",
+        "value": "$80",
+        "status": "match",
+        "note": "Independent calculation: 4000 × 24% / 12 = 80.0; post shows $80."
+      },
+      {
+        "index": 20,
+        "id": "d087c1cd57d2",
+        "kind": "derived",
+        "value": "$50",
+        "status": "match",
+        "note": "Independent calculation: 5000 × 12% / 12 = 50.0; post shows $50."
+      },
+      {
+        "index": 21,
+        "id": "7a5e6af96693",
+        "kind": "derived",
+        "value": "$200",
+        "status": "match",
+        "note": "Independent calculation: 450 − (25 + 100 + 125) = 200; post shows $200."
+      },
+      {
+        "index": 22,
+        "id": "5305cc547104",
+        "kind": "derived",
+        "value": "$225",
+        "status": "match",
+        "note": "Independent calculation: 25 + 200 = 225; post shows $225."
+      },
+      {
+        "index": 23,
+        "id": "f54ff5748d84",
+        "kind": "derived",
+        "value": "$780",
+        "status": "match",
+        "note": "Independent calculation: 1000 + 5 − 225 = 780; post shows $780."
+      },
+      {
+        "index": 24,
+        "id": "b699839d02b3",
+        "kind": "derived",
+        "value": "$3,980",
+        "status": "match",
+        "note": "Independent calculation: 4000 + 80 − 100 = 3980; post shows $3,980."
+      },
+      {
+        "index": 25,
+        "id": "6d9aac685a50",
+        "kind": "derived",
+        "value": "$300",
+        "status": "match",
+        "note": "Independent calculation: 100 + 200 = 300; post shows $300."
+      },
+      {
+        "index": 26,
+        "id": "a4155b279c4e",
+        "kind": "derived",
+        "value": "$3,780",
+        "status": "match",
+        "note": "Independent calculation: 4000 + 80 − 300 = 3780; post shows $3,780."
+      },
+      {
+        "index": 27,
+        "id": "2ccd8bdf4009",
+        "kind": "derived",
+        "value": "$980",
+        "status": "match",
+        "note": "Independent calculation: 1000 + 5 − 25 = 980; post shows $980."
+      },
+      {
+        "index": 28,
+        "id": "5f54ed633ffc",
+        "kind": "derived",
+        "value": "26",
+        "status": "match",
+        "note": "Independent calculation: avalanche simulation: store account cleared = 26; post shows 26."
+      },
+      {
+        "index": 29,
+        "id": "54a04e3b2657",
+        "kind": "derived",
+        "value": "19",
+        "status": "match",
+        "note": "Independent calculation: snowball simulation: credit card cleared = 19; post shows 19."
+      },
+      {
+        "index": 30,
+        "id": "973e3e8e2814",
+        "kind": "derived",
+        "value": "16",
+        "status": "match",
+        "note": "Independent calculation: avalanche simulation: credit card cleared = 16; post shows 16."
+      },
+      {
+        "index": 31,
+        "id": "720d33b65327",
+        "kind": "derived",
+        "value": "27",
+        "status": "match",
+        "note": "Independent calculation: snowball simulation: personal loan cleared = 27; post shows 27."
+      },
+      {
+        "index": 32,
+        "id": "2248f52f162f",
+        "kind": "derived",
+        "value": "25",
+        "status": "match",
+        "note": "Independent calculation: avalanche simulation: personal loan cleared = 25; post shows 25."
+      },
+      {
+        "index": 33,
+        "id": "c7f4c3f9710f",
+        "kind": "derived",
+        "value": "$13.94",
+        "status": "match",
+        "note": "Independent calculation: snowball simulation interest, debt 1 = 13.94; post shows $13.94."
+      },
+      {
+        "index": 34,
+        "id": "26e091f4d928",
+        "kind": "derived",
+        "value": "$95.98",
+        "status": "match",
+        "note": "Independent calculation: avalanche simulation interest, debt 1 = 95.98; post shows $95.98."
+      },
+      {
+        "index": 35,
+        "id": "5d804cca7551",
+        "kind": "derived",
+        "value": "$963.57",
+        "status": "match",
+        "note": "Independent calculation: snowball simulation interest, debt 2 = 963.57; post shows $963.57."
+      },
+      {
+        "index": 36,
+        "id": "8fc5af3e7ab1",
+        "kind": "derived",
+        "value": "$699.34",
+        "status": "match",
+        "note": "Independent calculation: avalanche simulation interest, debt 2 = 699.34; post shows $699.34."
+      },
+      {
+        "index": 37,
+        "id": "04112d8c61ba",
+        "kind": "derived",
+        "value": "$954.22",
+        "status": "match",
+        "note": "Independent calculation: snowball simulation interest, debt 3 = 954.22; post shows $954.22."
+      },
+      {
+        "index": 38,
+        "id": "1419c004d9e2",
+        "kind": "derived",
+        "value": "$886.75",
+        "status": "match",
+        "note": "Independent calculation: avalanche simulation interest, debt 3 = 886.75; post shows $886.75."
+      },
+      {
+        "index": 39,
+        "id": "dc345acbdb4a",
+        "kind": "derived",
+        "value": "$1,931.73",
+        "status": "match",
+        "note": "Independent calculation: sum of snowball interest = 1931.73; post shows $1,931.73."
+      },
+      {
+        "index": 40,
+        "id": "74344a39e40c",
+        "kind": "derived",
+        "value": "$1,682.07",
+        "status": "match",
+        "note": "Independent calculation: sum of avalanche interest = 1682.07; post shows $1,682.07."
+      },
+      {
+        "index": 41,
+        "id": "1e91518a8bfb",
+        "kind": "derived",
+        "value": "$11,931.73",
+        "status": "match",
+        "note": "Independent calculation: sum of snowball payments = 11931.73; post shows $11,931.73."
+      },
+      {
+        "index": 42,
+        "id": "e375d7d61bbd",
+        "kind": "derived",
+        "value": "$11,682.07",
+        "status": "match",
+        "note": "Independent calculation: sum of avalanche payments = 11682.07; post shows $11,682.07."
+      },
+      {
+        "index": 43,
+        "id": "086f8dab36b6",
+        "kind": "derived",
+        "value": "$249.66",
+        "status": "match",
+        "note": "Independent calculation: snowball total interest − avalanche total interest = 249.66; post shows $249.66."
+      },
+      {
+        "index": 44,
+        "id": "ea94d1d47b3c",
+        "kind": "example",
+        "value": "$450",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 45,
+        "id": "3221d7466cd4",
+        "kind": "example",
+        "value": "$550",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 46,
+        "id": "fe1fc397291b",
+        "kind": "derived",
+        "value": "21",
+        "status": "match",
+        "note": "Independent calculation: both simulations with $550 monthly budget = 21; post shows 21."
+      },
+      {
+        "index": 47,
+        "id": "d99c9253f9fc",
+        "kind": "derived",
+        "value": "$1,493.45",
+        "status": "match",
+        "note": "Independent calculation: snowball simulation interest with $550 monthly budget = 1493.45; post shows $1,493.45."
+      },
+      {
+        "index": 48,
+        "id": "f6891989efdc",
+        "kind": "derived",
+        "value": "$1,300.15",
+        "status": "match",
+        "note": "Independent calculation: avalanche simulation interest with $550 monthly budget = 1300.15; post shows $1,300.15."
+      },
+      {
+        "index": 49,
+        "id": "4c81fd322bc2",
+        "kind": "sourced",
+        "value": "18",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: This promotional rate only applies for a specific period, usually 6 to 18 months."
+      }
+    ],
+    "payday-loans-canada": [
+      {
+        "index": 0,
+        "id": "84afd016248b",
+        "kind": "sourced",
+        "value": "$14",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 1,
+        "id": "c418768a047b",
+        "kind": "sourced",
+        "value": "$100",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque"
+      },
+      {
+        "index": 2,
+        "id": "4fa8e341dc2f",
+        "kind": "sourced",
+        "value": "$1,500",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You may borrow up to $1,500 and you may have up to 62 days to pay it back."
+      },
+      {
+        "index": 3,
+        "id": "74ad7155c137",
+        "kind": "sourced",
+        "value": "62",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You may borrow up to $1,500 and you may have up to 62 days to pay it back."
+      },
+      {
+        "index": 4,
+        "id": "b2df73e65bd8",
+        "kind": "sourced",
+        "value": "$1,500",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You may borrow up to $1,500 and you may have up to 62 days to pay it back."
+      },
+      {
+        "index": 5,
+        "id": "e99d501ce2af",
+        "kind": "sourced",
+        "value": "62",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You may borrow up to $1,500 and you may have up to 62 days to pay it back."
+      },
+      {
+        "index": 6,
+        "id": "7e00cb4aff72",
+        "kind": "sourced",
+        "value": "$14",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 7,
+        "id": "f8f3bf8454b4",
+        "kind": "sourced",
+        "value": "$100",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque"
+      },
+      {
+        "index": 8,
+        "id": "72b4afae1b0a",
+        "kind": "sourced",
+        "value": "$20",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque"
+      },
+      {
+        "index": 9,
+        "id": "b03d220f2b46",
+        "kind": "sourced",
+        "value": "35%",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In other provinces and territories, the maximum cost of borrowing is equal to the criminal interest rate of 35%. This means if you borrow money for 2 weeks, it costs you approximately $1.35 for each $100."
+      },
+      {
+        "index": 10,
+        "id": "eccd5904dacc",
+        "kind": "sourced",
+        "value": "$1.35",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In other provinces and territories, the maximum cost of borrowing is equal to the criminal interest rate of 35%. This means if you borrow money for 2 weeks, it costs you approximately $1.35 for each $100."
+      },
+      {
+        "index": 11,
+        "id": "bd323c40abba",
+        "kind": "sourced",
+        "value": "$100",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In other provinces and territories, the maximum cost of borrowing is equal to the criminal interest rate of 35%. This means if you borrow money for 2 weeks, it costs you approximately $1.35 for each $100."
+      },
+      {
+        "index": 12,
+        "id": "d831ed4c46a6",
+        "kind": "example",
+        "value": "$14",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 13,
+        "id": "f5b33331d9c1",
+        "kind": "example",
+        "value": "$100",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 14,
+        "id": "e7a06b3fd5d0",
+        "kind": "example",
+        "value": "$1,800",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 15,
+        "id": "997f276df4e4",
+        "kind": "example",
+        "value": "$100",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 16,
+        "id": "6b15b2fd1739",
+        "kind": "sourced",
+        "value": "$14",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 17,
+        "id": "144f342755ee",
+        "kind": "derived",
+        "value": "$114",
+        "status": "match",
+        "note": "Independent calculation: 100 + 14 = 114; post shows $114."
+      },
+      {
+        "index": 18,
+        "id": "88b0821d8e39",
+        "kind": "derived",
+        "value": "0.78%",
+        "status": "match",
+        "note": "Independent calculation: 14 / 1800 × 100 = 0.78; post shows 0.78%."
+      },
+      {
+        "index": 19,
+        "id": "78d7a1be8a26",
+        "kind": "example",
+        "value": "$300",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 20,
+        "id": "d043b20af457",
+        "kind": "derived",
+        "value": "$42",
+        "status": "match",
+        "note": "Independent calculation: 300 / 100 × 14 = 42; post shows $42."
+      },
+      {
+        "index": 21,
+        "id": "3ae400266e26",
+        "kind": "derived",
+        "value": "$342",
+        "status": "match",
+        "note": "Independent calculation: 300 + 300 / 100 × 14 = 342; post shows $342."
+      },
+      {
+        "index": 22,
+        "id": "4bd767b856b1",
+        "kind": "derived",
+        "value": "2.33%",
+        "status": "match",
+        "note": "Independent calculation: 300 / 100 × 14 / 1800 × 100 = 2.33; post shows 2.33%."
+      },
+      {
+        "index": 23,
+        "id": "d406962c4ec6",
+        "kind": "example",
+        "value": "$500",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 24,
+        "id": "790fdf3b5151",
+        "kind": "derived",
+        "value": "$70",
+        "status": "match",
+        "note": "Independent calculation: 500 / 100 × 14 = 70; post shows $70."
+      },
+      {
+        "index": 25,
+        "id": "4d4ad09a3cdb",
+        "kind": "derived",
+        "value": "$570",
+        "status": "match",
+        "note": "Independent calculation: 500 + 500 / 100 × 14 = 570; post shows $570."
+      },
+      {
+        "index": 26,
+        "id": "005404945d92",
+        "kind": "derived",
+        "value": "3.89%",
+        "status": "match",
+        "note": "Independent calculation: 500 / 100 × 14 / 1800 × 100 = 3.89; post shows 3.89%."
+      },
+      {
+        "index": 27,
+        "id": "04b4ed6095ef",
+        "kind": "example",
+        "value": "$1,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 28,
+        "id": "88a46ed3917b",
+        "kind": "derived",
+        "value": "$140",
+        "status": "match",
+        "note": "Independent calculation: 1000 / 100 × 14 = 140; post shows $140."
+      },
+      {
+        "index": 29,
+        "id": "66ccefd6afc4",
+        "kind": "derived",
+        "value": "$1,140",
+        "status": "match",
+        "note": "Independent calculation: 1000 + 1000 / 100 × 14 = 1140; post shows $1,140."
+      },
+      {
+        "index": 30,
+        "id": "122f352d24f5",
+        "kind": "derived",
+        "value": "7.78%",
+        "status": "match",
+        "note": "Independent calculation: 1000 / 100 × 14 / 1800 × 100 = 7.78; post shows 7.78%."
+      },
+      {
+        "index": 31,
+        "id": "a192a7d7e75c",
+        "kind": "sourced",
+        "value": "$1,500",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You may borrow up to $1,500 and you may have up to 62 days to pay it back."
+      },
+      {
+        "index": 32,
+        "id": "67357870c2ad",
+        "kind": "derived",
+        "value": "$210",
+        "status": "match",
+        "note": "Independent calculation: 1500 / 100 × 14 = 210; post shows $210."
+      },
+      {
+        "index": 33,
+        "id": "e351ad050b47",
+        "kind": "derived",
+        "value": "$1,710",
+        "status": "match",
+        "note": "Independent calculation: 1500 + 1500 / 100 × 14 = 1710; post shows $1,710."
+      },
+      {
+        "index": 34,
+        "id": "fa948ae0443c",
+        "kind": "derived",
+        "value": "11.67%",
+        "status": "match",
+        "note": "Independent calculation: 1500 / 100 × 14 / 1800 × 100 = 11.67; post shows 11.67%."
+      },
+      {
+        "index": 35,
+        "id": "b28a79c92660",
+        "kind": "example",
+        "value": "$500",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 36,
+        "id": "f500bbc0135a",
+        "kind": "derived",
+        "value": "$570",
+        "status": "match",
+        "note": "Independent calculation: 500 + 500 × 14% = 570.0; post shows $570."
+      },
+      {
+        "index": 37,
+        "id": "c8485f59cfaa",
+        "kind": "sourced",
+        "value": "$300",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You need $300 for household repairs. You get a $300 payday loan for 2 weeks. Over the 2-week period, you’ll pay $42 in charges, which is equivalent to a yearly interest rate of 365%. You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 38,
+        "id": "5d64faf1bd64",
+        "kind": "sourced",
+        "value": "14",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 39,
+        "id": "bee96dc70264",
+        "kind": "sourced",
+        "value": "$42",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You need $300 for household repairs. You get a $300 payday loan for 2 weeks. Over the 2-week period, you’ll pay $42 in charges, which is equivalent to a yearly interest rate of 365%."
+      },
+      {
+        "index": 40,
+        "id": "57a6d1d79377",
+        "kind": "sourced",
+        "value": "365%",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You need $300 for household repairs. You get a $300 payday loan for 2 weeks. Over the 2-week period, you’ll pay $42 in charges, which is equivalent to a yearly interest rate of 365%. You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 41,
+        "id": "d7287fef0a15",
+        "kind": "example",
+        "value": "$500",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 42,
+        "id": "0a3ffc6ac1e1",
+        "kind": "example",
+        "value": "$70",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 43,
+        "id": "06beb3f5b474",
+        "kind": "example",
+        "value": "$1,800,",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 44,
+        "id": "482af8f4e244",
+        "kind": "example",
+        "value": "$1,650",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 45,
+        "id": "8557fae69257",
+        "kind": "derived",
+        "value": "$1,230",
+        "status": "match",
+        "note": "Independent calculation: 1800 − 570 = 1230; post shows $1,230."
+      },
+      {
+        "index": 46,
+        "id": "747ef301d089",
+        "kind": "derived",
+        "value": "$420",
+        "status": "match",
+        "note": "Independent calculation: 1650 − (1800 − 570) = 420; post shows $420."
+      },
+      {
+        "index": 47,
+        "id": "b12aed521be5",
+        "kind": "example",
+        "value": "$420",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 48,
+        "id": "aceb1b396b70",
+        "kind": "derived",
+        "value": "$58.80",
+        "status": "match",
+        "note": "Independent calculation: 420 / 100 × 14 = 58.8; post shows $58.80."
+      },
+      {
+        "index": 49,
+        "id": "4495256b1d7c",
+        "kind": "derived",
+        "value": "$128.80",
+        "status": "match",
+        "note": "Independent calculation: 70 + 420 / 100 × 14 = 128.8; post shows $128.80."
+      },
+      {
+        "index": 50,
+        "id": "439a54300c3c",
+        "kind": "sourced",
+        "value": "$300",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You need $300 for household repairs. You get a $300 payday loan for 2 weeks. Over the 2-week period, you’ll pay $42 in charges, which is equivalent to a yearly interest rate of 365%. You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 51,
+        "id": "58b44e8c791e",
+        "kind": "sourced",
+        "value": "14",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 52,
+        "id": "5cfb9d7a10b6",
+        "kind": "sourced",
+        "value": "$5.92",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Line of credit $5.92"
+      },
+      {
+        "index": 53,
+        "id": "ed4e7bf40d5b",
+        "kind": "sourced",
+        "value": "$7.42",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Overdraft protection on a chequing account $7.42"
+      },
+      {
+        "index": 54,
+        "id": "ff23bba51c8e",
+        "kind": "sourced",
+        "value": "$7.65",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Cash advance on a credit card $7.65"
+      },
+      {
+        "index": 55,
+        "id": "e1d20cded199",
+        "kind": "sourced",
+        "value": "$42.00",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Payday loan $42.00"
+      },
+      {
+        "index": 56,
+        "id": "005ef1800e01",
+        "kind": "sourced",
+        "value": "$10,",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: If you’re dealing with a federally regulated bank or credit union , they can’t charge you: more than $10 in NSF fees when your account doesn’t have enough money for a payment NSF fees more than once per account in a period of two business days NSF fees when the amount of your overdraft is less than $10"
+      },
+      {
+        "index": 57,
+        "id": "e016b8fc3c18",
+        "kind": "example",
+        "value": "$650,",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 58,
+        "id": "d6a73d95dc63",
+        "kind": "example",
+        "value": "$250",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 59,
+        "id": "c477a3f9b8cf",
+        "kind": "derived",
+        "value": "$400",
+        "status": "match",
+        "note": "Independent calculation: 650 − 250 = 400; post shows $400."
+      },
+      {
+        "index": 60,
+        "id": "7f2b65830f87",
+        "kind": "example",
+        "value": "$100",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 61,
+        "id": "040b06953238",
+        "kind": "derived",
+        "value": "$150",
+        "status": "match",
+        "note": "Independent calculation: 250 − 100 = 150; post shows $150."
+      },
+      {
+        "index": 62,
+        "id": "c3b652121bd1",
+        "kind": "sourced",
+        "value": "$14",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 63,
+        "id": "cca006c05868",
+        "kind": "sourced",
+        "value": "$100,",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: In provinces where there are payday loan regulations: the maximum cost of borrowing is $14 for each $100 you borrow the payday lender may charge a one-time fee of $20 for a dishonoured cheque In other provinces and territories, the maximum cost of borrowing is equal to the criminal interest rate of 35%. This means if you borrow money for 2 weeks, it costs you approximately $1.35 for each $100. You borrow $300 for 14 days. A payday loan costs $14 per $100 that you borrow. This is the same as an annual interest rate of approximately 365%."
+      },
+      {
+        "index": 64,
+        "id": "1c52cc909f02",
+        "kind": "example",
+        "value": "$150",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 65,
+        "id": "229ab44bff6b",
+        "kind": "derived",
+        "value": "$21,",
+        "status": "match",
+        "note": "Independent calculation: 150 / 100 × 14 = 21.0; post shows $21,."
+      },
+      {
+        "index": 66,
+        "id": "8ece3039da3f",
+        "kind": "derived",
+        "value": "$91",
+        "status": "match",
+        "note": "Independent calculation: 650 / 100 × 14 = 91.0; post shows $91."
+      },
+      {
+        "index": 67,
+        "id": "2f3014d0fc9e",
+        "kind": "sourced",
+        "value": "$1,500,",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You may borrow up to $1,500 and you may have up to 62 days to pay it back."
+      },
+      {
+        "index": 68,
+        "id": "4e98b0bf9a7d",
+        "kind": "sourced",
+        "value": "62",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: You may borrow up to $1,500 and you may have up to 62 days to pay it back."
+      }
+    ],
+    "debt-settlement-companies-canada": [
+      {
+        "index": 0,
+        "id": "1b53aa90ed21",
+        "kind": "example",
+        "value": "$12,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 1,
+        "id": "1fa38e0962ac",
+        "kind": "example",
+        "value": "$12,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 2,
+        "id": "95876eff2b23",
+        "kind": "example",
+        "value": "$0",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 3,
+        "id": "1b336a2222f8",
+        "kind": "example",
+        "value": "$1,200",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 4,
+        "id": "d180069d9d66",
+        "kind": "derived",
+        "value": "$7,200",
+        "status": "match",
+        "note": "Independent calculation: 12000 × 60% = 7200.0; post shows $7,200."
+      },
+      {
+        "index": 5,
+        "id": "0660de9e1048",
+        "kind": "derived",
+        "value": "$7,920",
+        "status": "match",
+        "note": "Independent calculation: (12000 + 1200) × 60% = 7920.0; post shows $7,920."
+      },
+      {
+        "index": 6,
+        "id": "85cca73b7d43",
+        "kind": "example",
+        "value": "$0",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 7,
+        "id": "4efe3fb84744",
+        "kind": "derived",
+        "value": "$2,400",
+        "status": "match",
+        "note": "Independent calculation: (12000 − 7200) / 2 = 2400; post shows $2,400."
+      },
+      {
+        "index": 8,
+        "id": "824ab13b520f",
+        "kind": "example",
+        "value": "$600",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 9,
+        "id": "f9397187ac32",
+        "kind": "example",
+        "value": "$0",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 10,
+        "id": "0c003ea41542",
+        "kind": "derived",
+        "value": "$13,200",
+        "status": "match",
+        "note": "Independent calculation: 12000 + 1200 = 13200; post shows $13,200."
+      },
+      {
+        "index": 11,
+        "id": "554b915ec04b",
+        "kind": "derived",
+        "value": "$9,600",
+        "status": "match",
+        "note": "Independent calculation: 12000 × 60% + 2400 = 9600.0; post shows $9,600."
+      },
+      {
+        "index": 12,
+        "id": "41ccd9f54d8b",
+        "kind": "derived",
+        "value": "$10,320",
+        "status": "match",
+        "note": "Independent calculation: (12000 + 1200) × 60% + 2400 = 10320.0; post shows $10,320."
+      },
+      {
+        "index": 13,
+        "id": "b69d15989003",
+        "kind": "derived",
+        "value": "$13,800",
+        "status": "match",
+        "note": "Independent calculation: 12000 + 1200 + 600 = 13800; post shows $13,800."
+      },
+      {
+        "index": 14,
+        "id": "eaf621caa338",
+        "kind": "derived",
+        "value": "$2,400",
+        "status": "match",
+        "note": "Independent calculation: 12000 − (7200 + 2400) = 2400; post shows $2,400."
+      },
+      {
+        "index": 15,
+        "id": "71b65723a22d",
+        "kind": "derived",
+        "value": "$1,680",
+        "status": "match",
+        "note": "Independent calculation: 12000 − (7920 + 2400) = 1680; post shows $1,680."
+      },
+      {
+        "index": 16,
+        "id": "7101e32821cf",
+        "kind": "example",
+        "value": "60%",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 17,
+        "id": "e0a6e4571c15",
+        "kind": "derived",
+        "value": "$4,800",
+        "status": "match",
+        "note": "Independent calculation: 12000 − 7200 = 4800; post shows $4,800."
+      },
+      {
+        "index": 18,
+        "id": "cd4cbb0c6215",
+        "kind": "example",
+        "value": "$400",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 19,
+        "id": "48a71d5013cd",
+        "kind": "example",
+        "value": "12",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 20,
+        "id": "333120199eb5",
+        "kind": "example",
+        "value": "$50",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 21,
+        "id": "5db06bb3fdbd",
+        "kind": "derived",
+        "value": "$4,800",
+        "status": "match",
+        "note": "Independent calculation: 400 × 12 = 4800; post shows $4,800."
+      },
+      {
+        "index": 22,
+        "id": "8cf291074e8e",
+        "kind": "derived",
+        "value": "$600",
+        "status": "match",
+        "note": "Independent calculation: 50 × 12 = 600; post shows $600."
+      },
+      {
+        "index": 23,
+        "id": "25a4dfe93f02",
+        "kind": "derived",
+        "value": "$5,400",
+        "status": "match",
+        "note": "Independent calculation: (400 + 50) × 12 = 5400; post shows $5,400."
+      },
+      {
+        "index": 24,
+        "id": "7a64d17d1c76",
+        "kind": "sourced",
+        "value": "$250,000,",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: If you are an individual and your total debts do not exceed $250,000 (not including debts such as a mortgage secured by your principal residence)"
+      }
+    ],
+    "rent-to-own-canada": [
+      {
+        "index": 0,
+        "id": "cf381c54613d",
+        "kind": "sourced",
+        "value": "$800",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: $800 at a retail store, or"
+      },
+      {
+        "index": 1,
+        "id": "36e60e648ea7",
+        "kind": "sourced",
+        "value": "$1,350",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: $1,350 with the “same as cash” option with a rent to own company"
+      },
+      {
+        "index": 2,
+        "id": "8753eb7fadaf",
+        "kind": "sourced",
+        "value": "$22",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Suppose they ask you to pay $22 per week for 104 weeks. In this case the sofa would cost you $2,288 ($22 × 104)."
+      },
+      {
+        "index": 3,
+        "id": "57b089e2535c",
+        "kind": "sourced",
+        "value": "104",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Suppose they ask you to pay $22 per week for 104 weeks. In this case the sofa would cost you $2,288 ($22 × 104)."
+      },
+      {
+        "index": 4,
+        "id": "dde006f718fb",
+        "kind": "sourced",
+        "value": "$2,288",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Suppose they ask you to pay $22 per week for 104 weeks. In this case the sofa would cost you $2,288 ($22 × 104)."
+      },
+      {
+        "index": 5,
+        "id": "743d3994e903",
+        "kind": "sourced",
+        "value": "$800",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: $800 at a retail store, or"
+      },
+      {
+        "index": 6,
+        "id": "c1bea6079c9b",
+        "kind": "example",
+        "value": "$0",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 7,
+        "id": "c31bdf4ca82f",
+        "kind": "sourced",
+        "value": "$1,350",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: $1,350 with the “same as cash” option with a rent to own company"
+      },
+      {
+        "index": 8,
+        "id": "03dfb249744e",
+        "kind": "derived",
+        "value": "$550",
+        "status": "match",
+        "note": "Independent calculation: 1350 − 800 = 550; post shows $550."
+      },
+      {
+        "index": 9,
+        "id": "5318f9307172",
+        "kind": "derived",
+        "value": "1.69",
+        "status": "match",
+        "note": "Independent calculation: 1350 / 800 = 1.69; post shows 1.69."
+      },
+      {
+        "index": 10,
+        "id": "1a9c9534493e",
+        "kind": "sourced",
+        "value": "$2,288",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: Suppose they ask you to pay $22 per week for 104 weeks. In this case the sofa would cost you $2,288 ($22 × 104)."
+      },
+      {
+        "index": 11,
+        "id": "6306f56e1bf9",
+        "kind": "derived",
+        "value": "$1,488",
+        "status": "match",
+        "note": "Independent calculation: 22 × 104 − 800 = 1488; post shows $1,488."
+      },
+      {
+        "index": 12,
+        "id": "51fcc69eb10c",
+        "kind": "derived",
+        "value": "2.86",
+        "status": "match",
+        "note": "Independent calculation: 22 × 104 / 800 = 2.86; post shows 2.86."
+      },
+      {
+        "index": 13,
+        "id": "31ea730e1437",
+        "kind": "example",
+        "value": "$30",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 14,
+        "id": "c125aac41a43",
+        "kind": "derived",
+        "value": "$1,560",
+        "status": "match",
+        "note": "Independent calculation: 30 × 52 = 1560; post shows $1,560."
+      },
+      {
+        "index": 15,
+        "id": "970fc67ce87b",
+        "kind": "derived",
+        "value": "$130",
+        "status": "match",
+        "note": "Independent calculation: 30 × 52 / 12 = 130.0; post shows $130."
+      },
+      {
+        "index": 16,
+        "id": "122e4bcf46f1",
+        "kind": "sourced",
+        "value": "90",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: This is normally within 90 or 120 days of your purchase."
+      },
+      {
+        "index": 17,
+        "id": "72b98a68ce1e",
+        "kind": "sourced",
+        "value": "120",
+        "status": "match",
+        "note": "Live primary source read 2027-01-02 states: This is normally within 90 or 120 days of your purchase."
+      },
+      {
+        "index": 18,
+        "id": "31a311756051",
+        "kind": "example",
+        "value": "$1,200",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 19,
+        "id": "0d0fe712fb41",
+        "kind": "derived",
+        "value": "$200",
+        "status": "match",
+        "note": "Independent calculation: 1200 / 6 = 200.0; post shows $200."
+      },
+      {
+        "index": 20,
+        "id": "14ccbba09fef",
+        "kind": "example",
+        "value": "$25",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 21,
+        "id": "ad9ebc58388d",
+        "kind": "example",
+        "value": "78",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 22,
+        "id": "fd95ac445a15",
+        "kind": "example",
+        "value": "$900",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 23,
+        "id": "20d003e87de5",
+        "kind": "example",
+        "value": "$350",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 24,
+        "id": "11cbf20ab946",
+        "kind": "derived",
+        "value": "$325",
+        "status": "match",
+        "note": "Independent calculation: 25 × 13 = 325; post shows $325."
+      },
+      {
+        "index": 25,
+        "id": "ca7bf0b8bd09",
+        "kind": "derived",
+        "value": "$900",
+        "status": "match",
+        "note": "Independent calculation: 25 × 36 = 900; post shows $900."
+      },
+      {
+        "index": 26,
+        "id": "a00705df6e16",
+        "kind": "derived",
+        "value": "$1,950",
+        "status": "match",
+        "note": "Independent calculation: 25 × 78 = 1950; post shows $1,950."
+      },
+      {
+        "index": 27,
+        "id": "0930d8529341",
+        "kind": "derived",
+        "value": "$1,050",
+        "status": "match",
+        "note": "Independent calculation: 25 × 78 − 900 = 1050; post shows $1,050."
+      },
+      {
+        "index": 28,
+        "id": "ebc9eb6dbdaa",
+        "kind": "example",
+        "value": "$25",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 29,
+        "id": "ae5117fc0a5d",
+        "kind": "example",
+        "value": "$350",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 30,
+        "id": "fb338acd7950",
+        "kind": "example",
+        "value": "13",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 31,
+        "id": "98edb052cc9f",
+        "kind": "example",
+        "value": "$325",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 32,
+        "id": "6b725461ff65",
+        "kind": "example",
+        "value": "26",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 33,
+        "id": "408872bf739e",
+        "kind": "derived",
+        "value": "$650",
+        "status": "match",
+        "note": "Independent calculation: 25 × 26 = 650; post shows $650."
+      },
+      {
+        "index": 34,
+        "id": "3dc3428706cb",
+        "kind": "example",
+        "value": "36",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 35,
+        "id": "524718f361b8",
+        "kind": "example",
+        "value": "$900",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 36,
+        "id": "8e30020c3517",
+        "kind": "example",
+        "value": "78",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 37,
+        "id": "dfb1b49d4412",
+        "kind": "example",
+        "value": "$1,950",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 38,
+        "id": "2bd9688b1116",
+        "kind": "example",
+        "value": "36",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 39,
+        "id": "4f348ce189b5",
+        "kind": "derived",
+        "value": "$1,050",
+        "status": "match",
+        "note": "Independent calculation: 25 × (78 − 36) = 1050; post shows $1,050."
+      },
+      {
+        "index": 40,
+        "id": "8c3f3f576b7a",
+        "kind": "example",
+        "value": "26",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 41,
+        "id": "1def2a674f70",
+        "kind": "example",
+        "value": "$650",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 42,
+        "id": "9fdaa65286f7",
+        "kind": "example",
+        "value": "$15",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 43,
+        "id": "b82a880f73c0",
+        "kind": "example",
+        "value": "26",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 44,
+        "id": "87b78830605a",
+        "kind": "derived",
+        "value": "$390",
+        "status": "match",
+        "note": "Independent calculation: 15 × 26 = 390; post shows $390."
+      }
+    ],
+    "negotiating-with-creditors-canada": [
+      {
+        "index": 0,
+        "id": "53dde6b4fbee",
+        "kind": "example",
+        "value": "$4,200",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 1,
+        "id": "e6141368609c",
+        "kind": "example",
+        "value": "$3,300",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 2,
+        "id": "b1b007abfa0f",
+        "kind": "example",
+        "value": "$2,850,",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 3,
+        "id": "b25d983b8e04",
+        "kind": "example",
+        "value": "$650",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 4,
+        "id": "8b7add3b4474",
+        "kind": "derived",
+        "value": "$1,350",
+        "status": "match",
+        "note": "Independent calculation: 4200 − 2850 = 1350; post shows $1,350."
+      },
+      {
+        "index": 5,
+        "id": "55dd7b01ed64",
+        "kind": "derived",
+        "value": "$450",
+        "status": "match",
+        "note": "Independent calculation: 3300 − 2850 = 450; post shows $450."
+      },
+      {
+        "index": 6,
+        "id": "ef298c2e24e0",
+        "kind": "example",
+        "value": "$650",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 7,
+        "id": "feb92f999f29",
+        "kind": "derived",
+        "value": "$200",
+        "status": "match",
+        "note": "Independent calculation: 650 − (3300 − 2850) = 200; post shows $200."
+      },
+      {
+        "index": 8,
+        "id": "39bf580f4bd7",
+        "kind": "example",
+        "value": "$200",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 9,
+        "id": "85eed9c60ef5",
+        "kind": "example",
+        "value": "$50",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 10,
+        "id": "6a11147b8ca1",
+        "kind": "derived",
+        "value": "$150",
+        "status": "match",
+        "note": "Independent calculation: 650 − (3300 − 2850) − 50 = 150; post shows $150."
+      },
+      {
+        "index": 11,
+        "id": "f00711b5d988",
+        "kind": "example",
+        "value": "$25",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 12,
+        "id": "2b9e171633a5",
+        "kind": "derived",
+        "value": "$175,",
+        "status": "match",
+        "note": "Independent calculation: 200 − 50 + 25 = 175; post shows $175,."
+      },
+      {
+        "index": 13,
+        "id": "42c39dd2fdc8",
+        "kind": "derived",
+        "value": "$475",
+        "status": "match",
+        "note": "Independent calculation: 650 − (200 − 50 + 25) = 475; post shows $475."
+      },
+      {
+        "index": 14,
+        "id": "ffd0708ee333",
+        "kind": "example",
+        "value": "$3,000",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 15,
+        "id": "b12f24476329",
+        "kind": "example",
+        "value": "24%",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 16,
+        "id": "61ce0bb2c291",
+        "kind": "derived",
+        "value": "$720",
+        "status": "match",
+        "note": "Independent calculation: 3000 × 24% × 1 = 720.00; post shows $720."
+      },
+      {
+        "index": 17,
+        "id": "fb711ae49a7e",
+        "kind": "derived",
+        "value": "$3,720",
+        "status": "match",
+        "note": "Independent calculation: 3000 + 3000 × 24% = 3720.00; post shows $3,720."
+      },
+      {
+        "index": 18,
+        "id": "dab475a0bd08",
+        "kind": "example",
+        "value": "12%",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 19,
+        "id": "5c49b07e68d0",
+        "kind": "derived",
+        "value": "$360",
+        "status": "match",
+        "note": "Independent calculation: 3000 × 12% × 1 = 360.00; post shows $360."
+      },
+      {
+        "index": 20,
+        "id": "f6b4441d4b38",
+        "kind": "derived",
+        "value": "$3,360",
+        "status": "match",
+        "note": "Independent calculation: 3000 + 3000 × 12% = 3360.00; post shows $3,360."
+      },
+      {
+        "index": 21,
+        "id": "8825d63f9bcd",
+        "kind": "example",
+        "value": "12%",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 22,
+        "id": "8fdc05e1acc9",
+        "kind": "derived",
+        "value": "$1,080",
+        "status": "match",
+        "note": "Independent calculation: 3000 × 12% × 3 = 1080.00; post shows $1,080."
+      },
+      {
+        "index": 23,
+        "id": "f1dff21b91e7",
+        "kind": "derived",
+        "value": "$4,320",
+        "status": "match",
+        "note": "Independent calculation: 3000 + 3000 × 12% × 3 + 240 = 4320.00; post shows $4,320."
+      },
+      {
+        "index": 24,
+        "id": "a5f096c5ca36",
+        "kind": "example",
+        "value": "$240",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 25,
+        "id": "b6d211d6dd94",
+        "kind": "example",
+        "value": "12",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 26,
+        "id": "e934edbc1a56",
+        "kind": "example",
+        "value": "$3,720",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 27,
+        "id": "b9787ff1978c",
+        "kind": "derived",
+        "value": "$310",
+        "status": "match",
+        "note": "Independent calculation: 3720 / 12 = 310.00; post shows $310."
+      },
+      {
+        "index": 28,
+        "id": "7ade96f500a3",
+        "kind": "example",
+        "value": "12",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 29,
+        "id": "320683ba3efd",
+        "kind": "example",
+        "value": "$3,360",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 30,
+        "id": "63f6a07a5c7a",
+        "kind": "derived",
+        "value": "$280",
+        "status": "match",
+        "note": "Independent calculation: 3360 / 12 = 280.00; post shows $280."
+      },
+      {
+        "index": 31,
+        "id": "2ff0984032b3",
+        "kind": "example",
+        "value": "36",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 32,
+        "id": "14c2673c8ff8",
+        "kind": "example",
+        "value": "$4,320",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 33,
+        "id": "b3d003160875",
+        "kind": "derived",
+        "value": "$120",
+        "status": "match",
+        "note": "Independent calculation: 4320 / 36 = 120.00; post shows $120."
+      },
+      {
+        "index": 34,
+        "id": "22d04d6970a1",
+        "kind": "derived",
+        "value": "$960",
+        "status": "match",
+        "note": "Independent calculation: 4320 − 3360 = 960.00; post shows $960."
+      },
+      {
+        "index": 35,
+        "id": "94a9840cee3c",
+        "kind": "example",
+        "value": "$120,",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      },
+      {
+        "index": 36,
+        "id": "f7435c8f3e0f",
+        "kind": "example",
+        "value": "$150",
+        "status": "match",
+        "note": "Illustrative input or repetition within a passage labelled as an example or illustration; disclaimer also identifies examples."
+      }
+    ]
+  }
+}
